@@ -45,6 +45,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/2ve2/hilal",
+    "npmPkg": "react-native-hilal",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/343max/testflight-dev-deploy",
     "npmPkg": "testflight-dev-deploy",
     "hasConfigPlugin": true,
@@ -187,6 +193,18 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/abadurrehman/react-native-kanban",
+    "npmPkg": "react-native-kanban",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/abadurrehman/react-native-vision-camera-mrz",
+    "npmPkg": "react-native-vision-camera-mrz",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/abdlrhmnnn/expo-tiktok-sdks",
     "npmPkg": "expo-tiktok-sdk",
     "hasConfigPlugin": false,
@@ -228,6 +246,36 @@
   {
     "githubUrl": "https://github.com/access-mindinventory/react-native-card-animation",
     "npmPkg": "@mindinventory/react-native-card-animation",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-bottom-tab-bar",
+    "npmPkg": "@acertijosapps/react-native-bottom-tab-bar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-fold",
+    "npmPkg": "@acertijosapps/react-native-fold",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-in-app-store-review",
+    "npmPkg": "@acertijosapps/react-native-in-app-store-review",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-md-document",
+    "npmPkg": "@acertijosapps/react-native-md-document",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-select-horizontal",
+    "npmPkg": "@acertijosapps/react-native-select-horizontal",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -324,6 +372,12 @@
   {
     "githubUrl": "https://github.com/adoobdoob71/react-native-add-calendar",
     "npmPkg": "react-native-add-calendar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/adrianczuczka/audio-stream-player-rn",
+    "npmPkg": "audio-stream-player-rn",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -431,6 +485,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/agent44-ai/agent44-react-native",
+    "npmPkg": "@agent44/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/agentcooper/react-native-hypertext",
     "npmPkg": "react-native-hypertext",
     "hasConfigPlugin": false,
@@ -470,6 +530,12 @@
   {
     "githubUrl": "https://github.com/ahmed-elmaki/react-native-signal-scorer-lite",
     "npmPkg": "react-native-signal-scorer-lite",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/ahmedashour/apparent-sdks/tree/main/expo",
+    "npmPkg": "apparent-expo",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1195,6 +1261,36 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/anishsapre/native-glass-button",
+    "npmPkg": "native-glass-button",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/anishsapre/native-liquid-glass",
+    "npmPkg": "native-liquid-glass",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/anishsapre/native-segmented-control",
+    "npmPkg": "native-segmented-control",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/anishsapre/native-slider",
+    "npmPkg": "native-slider",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/anishsapre/native-tab-bar",
+    "npmPkg": "native-tab-bar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/ankhorage/zora",
     "npmPkg": "@ankhorage/zora",
     "hasConfigPlugin": false,
@@ -1360,6 +1456,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/appandflow/react-native-reserved-regions",
+    "npmPkg": "react-native-reserved-regions",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/appandflow/react-native-safe-area-context",
     "npmPkg": "react-native-safe-area-context",
     "hasConfigPlugin": false,
@@ -1425,6 +1527,17 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/appy-to/react-native-appy",
+    "npmPkg": "react-native-appy",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-appy/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/appzung/expo-config-code-push",
     "npmPkg": "@appzung/expo-config-code-push",
     "hasConfigPlugin": true,
@@ -1479,6 +1592,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/aqeelkhokhar/react-native-layout-transfarmer",
+    "npmPkg": "react-native-layout-transfarmer",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/arabold/react-native-whirlwind",
     "npmPkg": "react-native-whirlwind",
     "hasConfigPlugin": false,
@@ -1493,6 +1612,12 @@
   {
     "githubUrl": "https://github.com/aravi365/react-native-edge-glow",
     "npmPkg": "react-native-edge-glow",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/aravi365/react-native-foldable-kit",
+    "npmPkg": "react-native-foldable-kit",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1585,6 +1710,54 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/bot-avatar",
+    "npmPkg": "@luce-ui/bot-avatar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/image-generator",
+    "npmPkg": "@luce-ui/image-generator",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/input-bar",
+    "npmPkg": "@luce-ui/input-bar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/listening-wave",
+    "npmPkg": "@luce-ui/listening-wave",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/magic-lasso",
+    "npmPkg": "@luce-ui/magic-lasso",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/shimmer-text",
+    "npmPkg": "@luce-ui/shimmer-text",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/stream-text",
+    "npmPkg": "@luce-ui/stream-text",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/working-glow",
+    "npmPkg": "@luce-ui/working-glow",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/armanatz/expo-hms-location",
     "npmPkg": "@armanatz/expo-hms-location",
     "hasConfigPlugin": true,
@@ -1598,6 +1771,12 @@
   {
     "githubUrl": "https://github.com/armanrma7/react-native-callkit-telecom",
     "npmPkg": "react-native-callkit-telecom",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/armata99/react-native-code-portal",
+    "npmPkg": "react-native-code-portal",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1657,8 +1836,20 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/arturkalach/react-native-a11y-state-patch",
+    "npmPkg": "react-native-a11y-state-patch",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/arturkalach/react-native-external-keyboard",
     "npmPkg": "react-native-external-keyboard",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/arturkalach/react-native-is-keyboard-connected",
+    "npmPkg": "react-native-is-keyboard-connected",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1743,6 +1934,12 @@
   {
     "githubUrl": "https://github.com/astroonauta/react-native-international-phone-number",
     "npmPkg": "react-native-international-phone-number",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/asyntai/react-native-asyntai-ai-chatbot",
+    "npmPkg": "react-native-asyntai-ai-chatbot",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1931,6 +2128,36 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/in-app-updates",
+    "npmPkg": "@axonpack/in-app-updates",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/preview",
+    "npmPkg": "@axonpack/preview",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@axonpack/preview/app.plugin.js",
+      "error": "Could not find a declaration file for module '@axonpack/preview/app.plugin.js'. 'node_modules/@axonpack/preview/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/axonpack__preview` if it exists or add a new declaration (.d.ts) file containing `declare module '@axonpack/preview/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-native-devtools-tab",
+    "npmPkg": "@axonpack/react-native-devtools-tab",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-pretty-print",
+    "npmPkg": "@axonpack/react-pretty-print",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/aykutkardas/react-icomoon",
     "npmPkg": "react-icomoon",
     "hasConfigPlugin": false,
@@ -1991,6 +2218,18 @@
   {
     "githubUrl": "https://github.com/azizak/react-native-detector",
     "npmPkg": "react-native-detector",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/azizbecha/expo-flashlight",
+    "npmPkg": "expo-flashlight",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/azizbecha/expo-foldables",
+    "npmPkg": "expo-foldables",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -2212,6 +2451,18 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/bayazetyan/react-native-intune",
+    "npmPkg": "react-native-intune",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-intune/app.plugin.js",
+      "error": "Could not find a declaration file for module 'react-native-intune/app.plugin.js'. 'node_modules/react-native-intune/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-intune` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-intune/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/bberak/react-native-game-engine",
     "npmPkg": "react-native-game-engine",
     "hasConfigPlugin": false,
@@ -2315,6 +2566,12 @@
   {
     "githubUrl": "https://github.com/benjamineruvieru/rn-text-touch-highlight",
     "npmPkg": "rn-text-touch-highlight",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/benjaminharringtonrose/react-native-learnkit",
+    "npmPkg": "react-native-learnkit",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -2649,6 +2906,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/bohdanshh/react-native-peek-menu",
+    "npmPkg": "react-native-peek-menu",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/boiboif/react-native-toast",
     "npmPkg": "@boiboif/react-native-toast",
     "hasConfigPlugin": false,
@@ -2866,8 +3129,26 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/bunnyway/bunny-stream-react-native",
+    "npmPkg": "@bunny.net/stream-react-native",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@bunny.net/stream-react-native/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/bur0/react-native-actions-sheet-picker",
     "npmPkg": "react-native-actions-sheet-picker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/burakkacmaz/expo-text-selectable",
+    "npmPkg": "expo-text-selectable",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -3136,6 +3417,42 @@
     "npmPkg": "rozenite",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/android",
+    "npmPkg": "@use-voltra/android",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/android-client",
+    "npmPkg": "@use-voltra/android-client",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@use-voltra/android-client/expo-plugin/build/types/types",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/ios",
+    "npmPkg": "@use-voltra/ios",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/ios-client",
+    "npmPkg": "@use-voltra/ios-client",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@use-voltra/ios-client/expo-plugin/build/types/types",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/voltra",
@@ -3432,6 +3749,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/chocky335/react-native-theme-reveal",
+    "npmPkg": "react-native-theme-reveal",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/choderalab/command-center/tree/main/monitor/js",
     "origin": "gitHub",
     "ignore": true
@@ -3549,6 +3872,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/churtech/react-native-flight-recorder",
+    "npmPkg": "react-native-flight-recorder",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/chvvkrishnakumar/react-native-metrify",
     "npmPkg": "react-native-metrify",
     "hasConfigPlugin": false,
@@ -3564,6 +3893,18 @@
     "npmPkg": "react-native-spotify-remote",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/clancywist/expo-picture-in-picture/tree/main/packages/expo-picture-in-picture",
+    "npmPkg": "expo-picture-in-picture",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-picture-in-picture/app.plugin",
+      "error": "Could not find a declaration file for module 'expo-picture-in-picture/app.plugin'. 'node_modules/expo-picture-in-picture/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/expo-picture-in-picture` if it exists or add a new declaration (.d.ts) file containing `declare module 'expo-picture-in-picture/app.plugin';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/clasptv/vizbee-receiver-sdk-expo-plugin",
@@ -3674,6 +4015,12 @@
   {
     "githubUrl": "https://github.com/codearcade-io/expo-markdown",
     "npmPkg": "@codearcade/expo-markdown",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/codebymanan/react-native-photo-editor",
+    "npmPkg": "@codebymanan/react-native-photo-editor",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -4042,6 +4389,24 @@
   {
     "githubUrl": "https://github.com/crazycodeboy/react-native-splash-screen",
     "npmPkg": "react-native-splash-screen",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/cri-middleware/ssplayerforreactnative/tree/develop/packages/react-native-spritestudio",
+    "npmPkg": "react-native-spritestudio",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-spritestudio/plugin/withSpriteStudio",
+      "error": "Could not find a declaration file for module 'react-native-spritestudio/plugin/withSpriteStudio'. 'node_modules/react-native-spritestudio/plugin/withSpriteStudio.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-spritestudio` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-spritestudio/plugin/withSpriteStudio';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/cri-middleware/ssplayerforreactnative/tree/develop/packages/react-native-spritestudio-ui",
+    "npmPkg": "react-native-spritestudio-ui",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -4855,6 +5220,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/devsilk-software/react-native-ble-bonded",
+    "npmPkg": "react-native-ble-bonded",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/devusimple/ytdlp-react-native",
     "npmPkg": "ytdlp-react-native",
     "hasConfigPlugin": false,
@@ -4870,6 +5241,12 @@
     "githubUrl": "https://github.com/devwinner-sek/php_docker/tree/main/Traefik_pro/js",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/dharmveerofficial/react-native-all-video-player",
+    "npmPkg": "react-native-all-video-player",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/dhruvpatel374/react-native-nitro-html-pdf",
@@ -4921,6 +5298,12 @@
   {
     "githubUrl": "https://github.com/dimaportenko/react-native-shadow-view",
     "npmPkg": "@dimaportenko/react-native-shadow-view",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/dimkol-dm/react-native-social-auth",
+    "npmPkg": "react-native-social-auth",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -5070,6 +5453,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/doko-demo-doa/nitro-pdf-editor/tree/main/packages/react-native-pdf-editor",
+    "npmPkg": "@doko/react-native-pdf-editor",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/doko-demo-doa/react-native-pdf-editor",
     "npmPkg": "@doko/react-native-pdf-editor",
     "hasConfigPlugin": false,
@@ -5077,6 +5466,12 @@
   },
   {
     "githubUrl": "https://github.com/doko-demo-doa/react-native-shake",
+    "npmPkg": "react-native-shake",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/doko-demo-doa/react-native-shake/tree/main/packages/react-native-shake",
     "npmPkg": "react-native-shake",
     "hasConfigPlugin": false,
     "origin": "directory"
@@ -5156,6 +5551,12 @@
   {
     "githubUrl": "https://github.com/dorianmazur/react-native-screen-choreography",
     "npmPkg": "react-native-screen-choreography",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/dotenvx/react-native-dotenv",
+    "npmPkg": "react-native-dotenv",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -5330,6 +5731,21 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/dual-ninja-llc/metricraven-react-native",
+    "npmPkg": "@metricraven/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/ducdinh-codehub/rn-easy-ai/tree/main/packages/rn-easy-ai",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/ducdinh-codehub/rn-easy-ai/tree/master/packages/rn-easy-ai",
+    "npmPkg": "rn-easy-ai",
+    "hasConfigPlugin": false
+  },
+  {
     "githubUrl": "https://github.com/dudigital/react-native-zoomable-view",
     "npmPkg": "@dudigital/react-native-zoomable-view",
     "hasConfigPlugin": false,
@@ -5348,6 +5764,12 @@
   },
   {
     "githubUrl": "https://github.com/duguyihou/react-native-turbo-image",
+    "npmPkg": "react-native-turbo-image",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/duguyihou/react-native-turbo-image/tree/main/packages/react-native-turbo-image",
     "npmPkg": "react-native-turbo-image",
     "hasConfigPlugin": false,
     "origin": "directory"
@@ -5602,6 +6024,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/elik56a/react-native-pickers",
+    "npmPkg": "@elik56a/react-native-pickers",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/elitewise/react-native-ranking-leaderboard",
     "npmPkg": "react-native-ranking-leaderboard",
     "hasConfigPlugin": false,
@@ -5658,6 +6086,12 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/endograph/redux-persist",
+    "npmPkg": "redux-persist",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/enesozturk/react-native-hold-menu",
@@ -5737,6 +6171,12 @@
   {
     "githubUrl": "https://github.com/epoberezkin/fast-deep-equal",
     "npmPkg": "fast-deep-equal",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/equationalapplications/expo-two-way-audio",
+    "npmPkg": "@equationalapplications/expo-two-way-audio",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -6068,6 +6508,12 @@
     "unmaintained": true
   },
   {
+    "githubUrl": "https://github.com/expo/explore",
+    "npmPkg": "@expo/explore",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/expo/expo-2d-context",
     "npmPkg": "expo-2d-context",
     "hasConfigPlugin": false,
@@ -6154,6 +6600,10 @@
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-app-integrity",
     "npmPkg": "@expo/app-integrity",
     "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-app-intents",
     "origin": "directory"
   },
   {
@@ -6256,6 +6706,18 @@
     "origin": "directory",
     "types": {
       "path": "expo-brightness/plugin/build/withBrightness",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-brownfield",
+    "npmPkg": "expo-brownfield",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-brownfield/plugin/build/withBrownfield",
+      "packageExport": true,
       "valid": true,
       "exportName": "default"
     }
@@ -6408,6 +6870,12 @@
   {
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-haptics",
     "npmPkg": "expo-haptics",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-hinge",
+    "npmPkg": "expo-hinge",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -6585,6 +7053,10 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-observe",
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-print",
@@ -6832,6 +7304,16 @@
     "hasConfigPlugin": false
   },
   {
+    "githubUrl": "https://github.com/expo/expo/tree/master/packages/expo-app-intents",
+    "npmPkg": "expo-app-intents",
+    "hasConfigPlugin": true,
+    "types": {
+      "path": "expo-app-intents/plugin/build/withAppIntents",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/expo/expo/tree/master/packages/expo-apple-authentication",
     "npmPkg": "expo-apple-authentication",
     "hasConfigPlugin": true,
@@ -6897,6 +7379,17 @@
     "hasConfigPlugin": true,
     "types": {
       "path": "expo-notifications/plugin/build/withNotifications",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/master/packages/expo-observe",
+    "npmPkg": "expo-observe",
+    "hasConfigPlugin": true,
+    "types": {
+      "path": "expo-observe/plugin/build/withObserve",
+      "packageExport": true,
       "valid": true,
       "exportName": "default"
     }
@@ -7017,6 +7510,12 @@
   {
     "githubUrl": "https://github.com/expo/vector-icons",
     "npmPkg": "@expo/vector-icons",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/expokit/expokit/tree/main/packages/charts",
+    "npmPkg": "expo-charts",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -7172,6 +7671,18 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/fahme94/react-native-media-picker-kit",
+    "npmPkg": "react-native-media-picker-kit",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-media-picker-kit/plugin/withMediaPicker",
+      "error": "Could not find a declaration file for module 'react-native-media-picker-kit/plugin/withMediaPicker'. 'node_modules/react-native-media-picker-kit/plugin/withMediaPicker.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-media-picker-kit` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-media-picker-kit/plugin/withMediaPicker';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/faizalshap/react-native-otp-verify",
     "npmPkg": "react-native-otp-verify",
     "hasConfigPlugin": false,
@@ -7231,6 +7742,44 @@
     "npmPkg": "react-native-google-places-autocomplete",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/expo-dynamic-app-icon",
+    "npmPkg": "@howincodes/expo-dynamic-app-icon",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@howincodes/expo-dynamic-app-icon/plugin/build/withDynamicIcon",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/react-native-bg-timer-plus",
+    "npmPkg": "react-native-bg-timer-plus",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-bg-timer-plus/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/react-native-push-doctor/tree/main/packages/react-native-push-doctor",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/react-native-push-doctor/tree/master/packages/react-native-push-doctor",
+    "npmPkg": "react-native-push-doctor",
+    "hasConfigPlugin": true,
+    "types": {
+      "path": "react-native-push-doctor/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/fasky-software/react-native-widgetkit",
@@ -7346,6 +7895,12 @@
       "error": "Could not find a declaration file for module '@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js'. 'node_modules/@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/fingerprintjs__fingerprintjs-pro-react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js';`",
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/firashmedi/afterdb",
+    "npmPkg": "@pomwik/afterdb",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/firofame/react-native-compass-heading",
@@ -7677,6 +8232,24 @@
     "npmPkg": "@forward-software/react-native-toolbox",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/founden-bot/muscle-map",
+    "npmPkg": "muscle-map",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/fourlyn/apple-foundation-models",
+    "npmPkg": "@fourlyn/apple-foundation-models",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@fourlyn/apple-foundation-models/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/fr3em1nd/react-native-unified-modal",
@@ -8089,6 +8662,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/getsettalk/react-native-liveness-detection",
+    "npmPkg": "react-native-liveness-detection",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/getsettalk/react-native-qr-kit/tree/main/package",
     "npmPkg": "react-native-qr-kit",
     "hasConfigPlugin": false,
@@ -8329,6 +8908,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/gleapsdk/reactnative-sdk",
+    "npmPkg": "react-native-gleapsdk",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/glee2u/laravel/tree/main/public/js/layout",
     "origin": "gitHub",
     "ignore": true
@@ -8370,6 +8955,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/gmanole01/react-native-nitro-node",
+    "npmPkg": "react-native-nitro-node",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/gmi-software/react-native-better-clustering/tree/main/package",
     "npmPkg": "react-native-better-clustering",
     "hasConfigPlugin": false,
@@ -8386,6 +8977,12 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/gmi-software/react-native-better-pdf/tree/main/package",
+    "npmPkg": "react-native-better-pdf",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/gmi-software/react-native-pay/tree/main/package",
@@ -8440,6 +9037,24 @@
       "error": "Could not find a declaration file for module '@beyondidentity/bi-sdk-react-native/app.plugin'. 'node_modules/@beyondidentity/bi-sdk-react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/beyondidentity__bi-sdk-react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@beyondidentity/bi-sdk-react-native/app.plugin';`",
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/goliajp/sentori-selfhosted/tree/master/sdk/expo",
+    "npmPkg": "@goliapkg/sentori-expo",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@goliapkg/sentori-expo/app.plugin.js",
+      "error": "Could not find a declaration file for module '@goliapkg/sentori-expo/app.plugin.js'. 'node_modules/@goliapkg/sentori-expo/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/goliapkg__sentori-expo` if it exists or add a new declaration (.d.ts) file containing `declare module '@goliapkg/sentori-expo/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/goliajp/sentori-selfhosted/tree/master/sdk/react-native",
+    "npmPkg": "@goliapkg/sentori-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/goliajp/sentori/tree/master/sdk/expo",
@@ -8598,6 +9213,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/griddynamics-archive/react-native-barricade",
+    "npmPkg": "@mutualmobile/react-native-barricade",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/gronxb/hot-updater/tree/main/packages/react-native",
     "npmPkg": "@hot-updater/react-native",
     "hasConfigPlugin": true,
@@ -8620,6 +9241,42 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/animation",
+    "npmPkg": "@flare-engine/animation",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/dialogue",
+    "npmPkg": "@flare-engine/dialogue",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/dynamics",
+    "npmPkg": "@flare-engine/dynamics",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/particles",
+    "npmPkg": "@flare-engine/particles",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/progression",
+    "npmPkg": "@flare-engine/progression",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/react",
+    "npmPkg": "@flare-engine/react",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/gs-akhan/react-native-chooser",
@@ -8742,6 +9399,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/gustavo-em/react-native-location-confidence",
+    "npmPkg": "react-native-location-confidence",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/guzmanygomez/speech-recognition",
     "origin": "gitHub",
     "ignore": true
@@ -8815,6 +9478,12 @@
   {
     "githubUrl": "https://github.com/hashtagsmile/react-native-quick-preview/tree/main/packages/react-native-quick-preview",
     "npmPkg": "react-native-quick-preview",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hassaan68/react-native-agent-guard",
+    "npmPkg": "react-native-agent-guard",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -9174,6 +9843,23 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/hotcodepush-team/expo-ota-updates",
+    "npmPkg": "@hotcodepush/expo-ota-updates",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hotcodepush/expo-ota-updates/dist/plugin/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hotcodepush-team/react-native-code-push",
+    "npmPkg": "@hotcodepush/react-native-code-push",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/houdunwang/v2015/tree/main/thinkphp5_auth/doc/%E5%90%8E%E5%8F%B0%E6%A8%A1%E6%9D%BF/admin.ui/js",
     "origin": "gitHub",
     "ignore": true
@@ -9487,6 +10173,138 @@
     }
   },
   {
+    "githubUrl": "https://github.com/hzblj/crypto-airgap/tree/main/packages/crypto-airgap",
+    "npmPkg": "@hzblj/crypto-airgap",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-clear-sign/tree/main/packages/crypto-clear-sign",
+    "npmPkg": "@hzblj/crypto-clear-sign",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-recovery/tree/main/packages/crypto-recovery",
+    "npmPkg": "@hzblj/crypto-recovery",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-vault/tree/main/packages/crypto-vault",
+    "npmPkg": "@hzblj/crypto-vault",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-app-icons/tree/main/packages/expo-app-icons",
+    "npmPkg": "@hzblj/expo-app-icons",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/expo-app-icons/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-flags-kit/tree/main/packages/expo-flags-kit",
+    "npmPkg": "@hzblj/expo-flags-kit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-install-attribution/tree/main/packages/expo-install-attribution",
+    "npmPkg": "@hzblj/expo-install-attribution",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-native-icons/tree/main/packages/expo-native-icons",
+    "npmPkg": "@hzblj/expo-native-icons",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/expo-native-icons/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-paypal/tree/main/packages/expo-paypal",
+    "npmPkg": "@hzblj/expo-paypal",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/expo-paypal/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-rich-haptics/tree/main/packages/expo-rich-haptics",
+    "npmPkg": "@hzblj/expo-rich-haptics",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-speech/tree/main/packages/expo-speech",
+    "npmPkg": "@hzblj/expo-speech",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/expo-speech/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-translation/tree/main/packages/expo-translation",
+    "npmPkg": "@hzblj/expo-translation",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/expo-translation/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-waveform/tree/main/packages/expo-waveform",
+    "npmPkg": "@hzblj/expo-waveform",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-zoom-transition/tree/main/packages/expo-zoom-transition",
+    "npmPkg": "@hzblj/expo-zoom-transition",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/kara-ui/tree/main/packages/kara-ui",
+    "npmPkg": "@hzblj/kara-ui",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hzblj/kara-ui/app.plugin.js",
+      "error": "Could not find a declaration file for module '@hzblj/kara-ui/app.plugin.js'. 'node_modules/@hzblj/kara-ui/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/hzblj__kara-ui` if it exists or add a new declaration (.d.ts) file containing `declare module '@hzblj/kara-ui/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/nitro-crypto/tree/main/packages/nitro-crypto",
+    "npmPkg": "@hzblj/nitro-crypto",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/hzblj/zyplot/tree/main/packages/zyplot",
     "npmPkg": "@hzblj/zyplot",
     "hasConfigPlugin": false,
@@ -9542,6 +10360,12 @@
   {
     "githubUrl": "https://github.com/iamolegga/react-native-launch-arguments",
     "npmPkg": "react-native-launch-arguments",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/iamrio/react-native-multicolumn-modal-picker",
+    "npmPkg": "react-native-multicolumn-modal-picker",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -10522,6 +11346,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/janis-ai/janis-mobile",
+    "npmPkg": "janis-mobile",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/jansneeuw/expo-motion-detector",
     "npmPkg": "expo-motion-detector",
     "hasConfigPlugin": true,
@@ -10827,6 +11657,12 @@
   {
     "githubUrl": "https://github.com/jmzp/react-native-smart-keyboard-view",
     "npmPkg": "react-native-smart-keyboard-view",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/jnsdrssn/lucide-uniwind",
+    "npmPkg": "lucide-uniwind",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -11184,6 +12020,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/jupiterspins/stork-live/tree/main/sdk/react-native",
+    "npmPkg": "stork-live-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/justinjefferson/surgistretch/tree/main/packages/asset-pack-delivery",
     "origin": "gitHub",
     "ignore": true
@@ -11248,6 +12090,18 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/kapilislive/react-native-esc-tsc-printer",
+    "npmPkg": "react-native-esc-tsc-printer",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/kapooraryan/react-native-system-contact-picker",
+    "npmPkg": "@kapooraryan/react-native-contact-picker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/karam14/expo-floating-bubble",
     "npmPkg": "expo-floating-bubble",
     "hasConfigPlugin": true,
@@ -11303,6 +12157,12 @@
     "hasConfigPlugin": false,
     "origin": "directory",
     "unmaintained": true
+  },
+  {
+    "githubUrl": "https://github.com/keeplay20/deep-link-doctor/tree/main/packages/deep-link-doctor",
+    "npmPkg": "deeplink-doctor-cli",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/keiver/expo-tvos-search",
@@ -11595,6 +12455,12 @@
   {
     "githubUrl": "https://github.com/kirankalyan5/react-native-segmented-control-tab",
     "npmPkg": "react-native-segmented-control-tab",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/kirill3333/react-native-trading-charts",
+    "npmPkg": "react-native-trading-charts",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -12161,6 +13027,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/lassiecoder/rn-build-doctor",
+    "npmPkg": "rn-build-doctor",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/launchdarkly/react-client-sdk",
     "npmPkg": "launchdarkly-react-client-sdk",
     "hasConfigPlugin": false,
@@ -12437,6 +13309,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/linkhopp/react-native-sdk",
+    "npmPkg": "linkhopp-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/linkrunner-labs/expo-linkrunner",
     "npmPkg": "expo-linkrunner",
     "hasConfigPlugin": false,
@@ -12630,6 +13508,12 @@
   {
     "githubUrl": "https://github.com/lodev09/react-native-true-sheet",
     "npmPkg": "@lodev09/react-native-true-sheet",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/logbrewco/sdk/tree/main/js/logbrew-react-native",
+    "npmPkg": "@logbrew/react-native",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -12867,6 +13751,18 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/lucaswitch/react-native-oauth-essentials",
+    "npmPkg": "react-native-oauth-essentials",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-oauth-essentials/app.plugin.js",
+      "error": "Could not find a declaration file for module 'react-native-oauth-essentials/app.plugin.js'. 'node_modules/react-native-oauth-essentials/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-oauth-essentials` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-oauth-essentials/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/lucide-icons/lucide/tree/main/packages/lucide-react-native",
     "npmPkg": "lucide-react-native",
     "hasConfigPlugin": false,
@@ -12983,6 +13879,24 @@
     "githubUrl": "https://github.com/lukmccall/config-plugin-demo/tree/main/plugin",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/lumioui/cli",
+    "npmPkg": "@lumioui/cli",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/lumpen-mya/react-native-safe-area-colors",
+    "npmPkg": "react-native-safe-area-colors",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/lumpen-mya/react-native-webview-native-feel",
+    "npmPkg": "react-native-webview-native-feel",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/lunatiquecoder/expo-notifee-plugin",
@@ -13203,6 +14117,17 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/magrinj/expo-screen-time",
+    "npmPkg": "expo-screen-time",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-screen-time/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/magrinj/hermes-intl",
     "npmPkg": "hermes-intl",
     "hasConfigPlugin": false,
@@ -13276,6 +14201,12 @@
   },
   {
     "githubUrl": "https://github.com/majornutcracker-dev/react-native-selectable-text",
+    "npmPkg": "@majornutcracker/react-native-selectable-text",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/majornutcracker/react-native-selectable-text",
     "npmPkg": "@majornutcracker/react-native-selectable-text",
     "hasConfigPlugin": false,
     "origin": "directory"
@@ -13661,6 +14592,24 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx-vision-camera",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/master/packages/react-native-tgfx",
+    "npmPkg": "react-native-tgfx",
+    "hasConfigPlugin": false
+  },
+  {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/master/packages/react-native-tgfx-vision-camera",
+    "npmPkg": "react-native-tgfx-vision-camera",
+    "hasConfigPlugin": false
+  },
+  {
     "githubUrl": "https://github.com/margelo/react-native-vision-camera/tree/main/packages/react-native-vision-camera",
     "npmPkg": "react-native-vision-camera",
     "hasConfigPlugin": true,
@@ -13970,6 +14919,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/maxmb15/quietmark/tree/main/packages/react-native",
+    "npmPkg": "@quietmark/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/maxs15/react-native-modalbox",
     "npmPkg": "react-native-modalbox",
     "hasConfigPlugin": false,
@@ -14080,6 +15035,18 @@
   {
     "githubUrl": "https://github.com/mehcode/rn-splash-screen",
     "npmPkg": "rn-splash-screen",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/mehul214/react-native-flash-toast",
+    "npmPkg": "@mehul214/react-native-flash-toast",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/mehul214/rn-build-doctor",
+    "npmPkg": "@mehul214/rn-build-doctor",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -14494,6 +15461,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/mironlive/swipe-select",
+    "npmPkg": "@mironlive/react-native-swipe-select",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/mistermunchkin/expo-video-thumbref",
     "npmPkg": "expo-video-thumbref",
     "hasConfigPlugin": false,
@@ -14637,6 +15610,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/mohammadumer526/expo-app-force-update",
+    "npmPkg": "expo-app-force-update",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/mohd-bilal-exe/motion-on-native",
     "origin": "directory",
     "ignore": true
@@ -14682,6 +15661,18 @@
     "npmPkg": "react-native-ratings",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/moonetix/moonetix-react-native",
+    "npmPkg": "@moonetix/react-native-offerwall",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@moonetix/react-native-offerwall/plugin/withMoonetix",
+      "error": "Could not find a declaration file for module '@moonetix/react-native-offerwall/plugin/withMoonetix'. 'node_modules/@moonetix/react-native-offerwall/plugin/withMoonetix.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/moonetix__react-native-offerwall` if it exists or add a new declaration (.d.ts) file containing `declare module '@moonetix/react-native-offerwall/plugin/withMoonetix';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/morenoh149/react-native-contacts",
@@ -14733,6 +15724,12 @@
   {
     "githubUrl": "https://github.com/mouselangelo/react-native-actions-shortcuts",
     "npmPkg": "react-native-actions-shortcuts",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/movekit-dev/muscle-map",
+    "npmPkg": "@movekit-dev/muscle-map",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -15003,6 +16000,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/muhammadkamran8586/react-native-media-transformer",
+    "npmPkg": "react-native-media-transformer",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/muhammadomer/learning-management-system/tree/main/HUC.Web/_Content/Scale/js",
     "origin": "gitHub",
     "ignore": true
@@ -15196,6 +16199,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/mybigday/whisper.rn",
+    "npmPkg": "whisper.rn",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/mykin-ai/expo-audio-stream",
     "npmPkg": "@mykin-ai/expo-audio-stream",
     "hasConfigPlugin": true,
@@ -15286,6 +16295,12 @@
   {
     "githubUrl": "https://github.com/n4kz/react-native-pages",
     "npmPkg": "react-native-pages",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/nabrila/nabrila-react-native",
+    "npmPkg": "@nabrila/react-native",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -15725,6 +16740,35 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/nguyenhoangphucvnm/react-native-image-editor",
+    "npmPkg": "@phucprime/react-native-image-editor",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/nguyenphutrong/expo-accessory-setup",
+    "npmPkg": "expo-accessory-setup",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-accessory-setup/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/nguyenvanphituoc/react-native-cache-video",
+    "npmPkg": "react-native-cache-video",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-cache-video/app.plugin",
+      "error": "Could not find a declaration file for module 'react-native-cache-video/app.plugin'. 'node_modules/react-native-cache-video/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-cache-video` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-cache-video/app.plugin';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/nhiranz/react-native-kenburns-view",
     "npmPkg": "react-native-kenburns-view",
     "hasConfigPlugin": false,
@@ -15794,6 +16838,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/ninadsutrave/react-native-shrinking-tab-bar",
+    "npmPkg": "react-native-shrinking-tab-bar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/niondigital/cleverpush-expo-config-plugin",
     "npmPkg": "@niondigital/cleverpush-expo-config-plugin",
     "hasConfigPlugin": true,
@@ -15848,6 +16898,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/nitinshukla413/react-native-nitro-html-to-pdf",
+    "npmPkg": "react-native-nitro-html-to-pdf",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/nitrogenzlab/react-native-multiple-image-picker",
     "npmPkg": "@baronha/react-native-multiple-image-picker",
     "hasConfigPlugin": false,
@@ -15894,6 +16950,17 @@
     }
   },
   {
+    "githubUrl": "https://github.com/no1225/expo-media-control/tree/main/packages/expo-media-control-car",
+    "npmPkg": "expo-media-control-car",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-media-control-car/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/no1225/expo-media-control/tree/master/packages/expo-media-control",
     "npmPkg": "expo-media-control",
     "hasConfigPlugin": true,
@@ -15902,6 +16969,12 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/nobodywho-ooo/nobodywho/tree/main/nobodywho/js",
+    "npmPkg": "react-native-nobodywho",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/nobodywho-ooo/nobodywho/tree/main/nobodywho/react-native",
@@ -16187,6 +17260,18 @@
     "types": {
       "path": "react-native-keys/lib/typescript/plugin/src/index",
       "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/nuredin-kurtovic/long-ping-background-location-plugin",
+    "npmPkg": "react-native-long-ping",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-long-ping/app.plugin",
+      "error": "Could not find a declaration file for module 'react-native-long-ping/app.plugin'. 'node_modules/react-native-long-ping/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-long-ping` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-long-ping/app.plugin';`",
+      "valid": false,
       "exportName": "default"
     }
   },
@@ -16671,6 +17756,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/orestlue/react-native-image-encoder",
+    "npmPkg": "react-native-image-encoder",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/orion-arm-ai/react-native-collapse-tabs",
     "npmPkg": "@orionarm/react-native-collapse-tabs",
     "hasConfigPlugin": false,
@@ -16757,6 +17848,12 @@
     "githubUrl": "https://github.com/otahri/smq/tree/main/site%20mamp/proj3.2/js",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/otf-kit/sdk/tree/main/packages/ui-native",
+    "npmPkg": "@otfdashkit/ui-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/ouroboroscoding/react-native-picker",
@@ -16887,6 +17984,18 @@
     "npmPkg": "expo-location-picker",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/parkr-app/react-native-alpr",
+    "npmPkg": "react-native-alpr",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-alpr/app.plugin.js",
+      "error": "Could not find a declaration file for module 'react-native-alpr/app.plugin.js'. 'node_modules/react-native-alpr/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-alpr` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-alpr/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/parse-community/parse-sdk-js",
@@ -17023,6 +18132,18 @@
     "types": {
       "valid": true,
       "path": "expo-alternate-app-icons/plugin/build/index",
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/pe1ros/react-native-glyph-ocr",
+    "npmPkg": "react-native-glyph-ocr",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-glyph-ocr/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
       "exportName": "default"
     }
   },
@@ -17255,6 +18376,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/pioner92/react-native-columnar",
+    "npmPkg": "react-native-columnar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/pioner92/react-native-config-jsi",
     "npmPkg": "react-native-config-jsi",
     "hasConfigPlugin": false,
@@ -17267,8 +18394,26 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/pioner92/react-native-sync-tasks",
+    "npmPkg": "react-native-sync-tasks",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-text-stream/tree/master/packages/react-native-text-stream",
+    "npmPkg": "react-native-text-stream",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/pioner92/react-native-ulid-jsi",
     "npmPkg": "react-native-ulid-jsi",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-ultra-base64",
+    "npmPkg": "react-native-ultra-base64",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -17320,6 +18465,42 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/carousel",
+    "npmPkg": "@plocks/carousel",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/charts",
+    "npmPkg": "@plocks/charts",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/emoji-picker",
+    "npmPkg": "@plocks/emoji-picker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/media",
+    "npmPkg": "@plocks/media",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/qrcode",
+    "npmPkg": "@plocks/qrcode",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/ui",
+    "npmPkg": "@plocks/ui",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/platform-blocks/react-ui-library/tree/main/packages/charts",
@@ -17559,6 +18740,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/prateekchachra/react-native-audio-effects",
+    "npmPkg": "react-native-audio-effects",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/preeternal/react-native-cookie-manager",
     "npmPkg": "@preeternal/react-native-cookie-manager",
     "hasConfigPlugin": false,
@@ -17717,6 +18904,12 @@
   {
     "githubUrl": "https://github.com/prscx/react-native-styled-dialogs",
     "npmPkg": "react-native-styled-dialogs",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/psingh2907/bareship/tree/main/packages/create-bareship",
+    "npmPkg": "create-bareship",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -18042,6 +19235,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/rahimwws/shotik-react-native",
+    "npmPkg": "@shotik/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/rahul-jalandhra/react-native-transferkit",
     "npmPkg": "react-native-transferkit",
     "hasConfigPlugin": false,
@@ -18154,6 +19353,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/rakadoank/bcrypt.rn/tree/main/package",
+    "npmPkg": "bcrypt.rn",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/rakadoank/carbon-react-native/tree/main/packages/carbon-react-native",
     "npmPkg": "@audira/carbon-react-native",
     "hasConfigPlugin": false,
@@ -18259,6 +19464,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/rasmuskard/react-native-minimal-webview",
+    "npmPkg": "react-native-minimal-webview",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/raulpesilva/re-state",
     "npmPkg": "@raulpesilva/re-state",
     "hasConfigPlugin": false,
@@ -18327,6 +19538,12 @@
   {
     "githubUrl": "https://github.com/react-keycloak/react-native-keycloak",
     "npmPkg": "@react-keycloak/native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/react-native-ama/react-native-ama/tree/main/packages/core",
+    "npmPkg": "@react-native-ama/core",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -18733,6 +19950,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/react-native-webview/react-native-webview/tree/master/packages/react-native-webview",
+    "npmPkg": "react-native-webview",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/react-navigation/react-native-safe-area-view",
     "npmPkg": "react-native-safe-area-view",
     "hasConfigPlugin": false,
@@ -18823,6 +20046,15 @@
     "npmPkg": "expo-ui-kit",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/react/metro/tree/main/packages/metro",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/react/metro/tree/master/packages/metro",
+    "npmPkg": "metro",
+    "hasConfigPlugin": false
   },
   {
     "githubUrl": "https://github.com/reactive/data-client/tree/master/packages/react",
@@ -19029,6 +20261,12 @@
   },
   {
     "githubUrl": "https://github.com/retyui/react-native-bundle-discovery/tree/main/_serializer",
+    "npmPkg": "react-native-bundle-discovery",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/retyui/react-native-bundle-discovery/tree/main/packages/serializer",
     "npmPkg": "react-native-bundle-discovery",
     "hasConfigPlugin": false,
     "origin": "directory"
@@ -19253,6 +20491,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/rit3zh/toastiva/tree/main/packages/toastiva",
+    "npmPkg": "toastiva",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/riteshshukla04/kiosk-mode-react-native",
     "npmPkg": "kiosk-react-native",
     "hasConfigPlugin": false,
@@ -19414,6 +20658,18 @@
     }
   },
   {
+    "githubUrl": "https://github.com/rnmapbox/navigation",
+    "npmPkg": "@rnmapbox/navigation",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@rnmapbox/navigation/app.plugin.js",
+      "error": "Could not find a declaration file for module '@rnmapbox/navigation/app.plugin.js'. 'node_modules/@rnmapbox/navigation/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/rnmapbox__navigation` if it exists or add a new declaration (.d.ts) file containing `declare module '@rnmapbox/navigation/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/rnpack/location",
     "npmPkg": "@rnpack/location",
     "hasConfigPlugin": false,
@@ -19452,7 +20708,8 @@
     "githubUrl": "https://github.com/robertsasak/react-native-openalpr",
     "npmPkg": "react-native-openalpr",
     "hasConfigPlugin": false,
-    "origin": "directory"
+    "origin": "directory",
+    "unmaintained": true
   },
   {
     "githubUrl": "https://github.com/robertsasak/react-native-stripe-apple-pay",
@@ -19776,6 +21033,36 @@
     "unmaintained": true
   },
   {
+    "githubUrl": "https://github.com/rootnative/impulse/tree/main/packages/core",
+    "npmPkg": "@rootnative/impulse",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/inertia/tree/main/packages/core",
+    "npmPkg": "@rootnative/inertia",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/loupe/tree/main/packages/loupe",
+    "npmPkg": "@rootnative/loupe",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/ui/tree/main/packages/components",
+    "npmPkg": "@rootnative/components",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/web/tree/main/packages/web",
+    "npmPkg": "@rootnative/web",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/rootstrap/react-native-use-styles",
     "npmPkg": "react-native-use-styles",
     "hasConfigPlugin": false,
@@ -19802,6 +21089,12 @@
   {
     "githubUrl": "https://github.com/roshab007/reacto-loader",
     "npmPkg": "reacto-loader",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/roshankrsoni/react-native-check-scan-micr",
+    "npmPkg": "react-native-check-scan-micr",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -19938,6 +21231,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/runherald/herald-react-native",
+    "npmPkg": "@runherald/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/runomeow/jpush-expo-config-plugin",
     "npmPkg": "jpush-expo-config-plugin",
     "hasConfigPlugin": true,
@@ -20059,6 +21358,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/sagarkhengat/react-native-offline-game",
+    "npmPkg": "react-native-offline-game",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/sagawrr/react-native-nitro-vision-kit",
     "npmPkg": "react-native-nitro-vision-kit",
     "hasConfigPlugin": false,
@@ -20135,6 +21440,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/sandeeptribond/notifysphere",
+    "npmPkg": "react-native-notify-sphere",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/sanyogs/whatpanel/tree/main/public/js",
     "origin": "gitHub",
     "ignore": true
@@ -20204,6 +21515,36 @@
     }
   },
   {
+    "githubUrl": "https://github.com/sbaiahmed1/dockside/tree/main/packages/mcp",
+    "npmPkg": "dockside-mcp",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/dockside/tree/main/packages/preview",
+    "npmPkg": "dockside-preview",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/expo-ble-kit",
+    "npmPkg": "expo-ble-kit",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-ble-kit/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/expo-tantivy",
+    "npmPkg": "expo-tantivy",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/sbaiahmed1/react-native-biometrics",
     "npmPkg": "@sbaiahmed1/react-native-biometrics",
     "hasConfigPlugin": false,
@@ -20238,6 +21579,18 @@
   {
     "githubUrl": "https://github.com/sbaiahmed1/react-native-menus",
     "npmPkg": "react-native-menus",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/react-native-modal",
+    "npmPkg": "@sbaiahmed1/react-native-modal",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/rozenite-i18n-devtools/tree/main/packages/rozenite-i18n-devtools",
+    "npmPkg": "rozenite-i18n-devtools",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -20290,6 +21643,17 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/scdales/opuslib",
+    "npmPkg": "opuslib",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "opuslib/plugin/build/withOpuslib",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/scriptx-com/everframe/tree/main/packages/sdk-react-native",
     "npmPkg": "@everframe/react-native",
     "hasConfigPlugin": false,
@@ -20304,6 +21668,30 @@
   {
     "githubUrl": "https://github.com/sectiontn/otp-input",
     "npmPkg": "@sectiontn/otp-input",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sectiontn/react-native-codepad",
+    "npmPkg": "react-native-codepad",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sectiontn/react-native-flume",
+    "npmPkg": "react-native-flume",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sectiontn/react-native-inkpad",
+    "npmPkg": "react-native-inkpad",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/sectiontn/react-native-otpkit",
+    "npmPkg": "react-native-otpkit",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -20392,6 +21780,18 @@
     "githubUrl": "https://github.com/sevnote/sevnote-console/tree/main/javascript/public/js",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/seyedmostafahasani/react-native-splash-motion",
+    "npmPkg": "react-native-splash-motion",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-splash-motion/lib/plugin/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/sfourdrinier/unified-ble-manager",
@@ -20779,6 +22179,18 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/signops-dev/signops-react-native",
+    "npmPkg": "@signops/react-native",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@signops/react-native/app.plugin",
+      "error": "Could not find a declaration file for module '@signops/react-native/app.plugin'. 'node_modules/@signops/react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/signops__react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@signops/react-native/app.plugin';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/silentcloud/react-native-page-control",
     "npmPkg": "react-native-page-control",
     "hasConfigPlugin": false,
@@ -20921,6 +22333,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/sipral/sipral/tree/main/bindings/react-native",
+    "npmPkg": "sipral-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/situmtech/react-native/tree/master/plugin",
     "npmPkg": "@situm/react-native",
     "hasConfigPlugin": false,
@@ -20936,6 +22354,12 @@
   {
     "githubUrl": "https://github.com/sivantha96/react-native-trays",
     "npmPkg": "react-native-trays",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/siyo-ch/expo-stacked-sheets/tree/main/packages/stacked-sheets",
+    "npmPkg": "expo-stacked-sheets",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -21415,6 +22839,18 @@
     "unmaintained": true
   },
   {
+    "githubUrl": "https://github.com/solutionforest/androidhealthconnect",
+    "npmPkg": "@solutionforest/android-health-connect",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@solutionforest/android-health-connect/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/somewhere-somehow-cal/expo-image-picker",
     "origin": "gitHub",
     "ignore": true
@@ -21573,6 +23009,12 @@
   {
     "githubUrl": "https://github.com/stacknide/expo-cloudflared/tree/main/package",
     "npmPkg": "expo-cloudflared",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/stainsmjohnson/react-native-network-lens",
+    "npmPkg": "react-native-network-lens",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -21794,6 +23236,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/strait-link/strait-sdk-react-native",
+    "npmPkg": "@straitlink/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/streem/react-native-select-contact",
     "npmPkg": "react-native-select-contact",
     "hasConfigPlugin": false,
@@ -21931,6 +23379,12 @@
   {
     "githubUrl": "https://github.com/surajitsarkar19/react-native-radial-gradient",
     "npmPkg": "react-native-radial-gradient",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/surajprasad13/react-native-alarms",
+    "npmPkg": "react-native-alarms",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -22081,6 +23535,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/tadeumelembe/react-native-intl-phone",
+    "npmPkg": "react-native-intl-phone",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/tadeumelembe/react-native-kanban-dnd",
     "npmPkg": "react-native-kanban-dnd",
     "hasConfigPlugin": false,
@@ -22163,6 +23623,12 @@
   {
     "githubUrl": "https://github.com/tamagui/tamagui/tree/main/code/core/animations-react-native",
     "npmPkg": "@tamagui/animations-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/tamagui/tamagui/tree/main/code/core/animations-reanimated",
+    "npmPkg": "@tamagui/animations-reanimated",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -22499,8 +23965,20 @@
     }
   },
   {
+    "githubUrl": "https://github.com/thedev204/react-native-flash-reels",
+    "npmPkg": "react-native-flash-reels",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/thedev204/react-native-lumen",
     "npmPkg": "react-native-lumen",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/thedev204/react-native-silk-dropdown",
+    "npmPkg": "react-native-silk-dropdown",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -22846,6 +24324,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/tolinku/react-native-sdk",
+    "npmPkg": "@tolinku/react-native-sdk",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/tolu360/react-native-google-places",
     "npmPkg": "react-native-google-places",
     "hasConfigPlugin": false,
@@ -22996,6 +24480,12 @@
   },
   {
     "githubUrl": "https://github.com/toss/es-toolkit",
+    "npmPkg": "es-toolkit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/toss/es-toolkit/tree/main/packages/es-toolkit",
     "npmPkg": "es-toolkit",
     "hasConfigPlugin": false,
     "origin": "directory"
@@ -23180,6 +24670,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/tsubotax/melta-app",
+    "npmPkg": "melta-app",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/ttdung11t2/react-native-confirmation-code-input",
     "npmPkg": "react-native-confirmation-code-input",
     "hasConfigPlugin": false,
@@ -23258,8 +24754,26 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/uday8373/expo-app-functions",
+    "npmPkg": "expo-app-functions",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-app-functions/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/uemura1114/react-native-ll-calendar",
     "npmPkg": "react-native-ll-calendar",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/ufortstephen/localize-dev",
+    "npmPkg": "localize-dev",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -23486,6 +25000,15 @@
     }
   },
   {
+    "githubUrl": "https://github.com/valeriobelli/react-native-use-dom/tree/main/packages/react-native-use-dom",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/valeriobelli/react-native-use-dom/tree/master/packages/react-native-use-dom",
+    "npmPkg": "react-native-use-dom",
+    "hasConfigPlugin": false
+  },
+  {
     "githubUrl": "https://github.com/vantuan88291/react-native-ota-hot-update",
     "npmPkg": "react-native-ota-hot-update",
     "hasConfigPlugin": true,
@@ -23566,6 +25089,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/veris-lab/veris-react-native-capture",
+    "npmPkg": "@verisinfra/react-native-capture",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/versatica/mediasoup-client",
     "npmPkg": "mediasoup-client",
     "hasConfigPlugin": false,
@@ -23628,6 +25157,17 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/vidursaini/hailbell-react-native",
+    "npmPkg": "@hailbell/react-native",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@hailbell/react-native/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/vietmap-company/vietmap-gl-react-native",
     "npmPkg": "@vietmap/vietmap-gl-react-native",
     "hasConfigPlugin": true,
@@ -23683,6 +25223,12 @@
   {
     "githubUrl": "https://github.com/vinzscam/react-native-file-viewer",
     "npmPkg": "react-native-file-viewer",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/vioku/react-native-escpos",
+    "npmPkg": "@vioku/react-native-escpos",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -23765,6 +25311,23 @@
   {
     "githubUrl": "https://github.com/vladyslavmartynov10/react-native-nitro-event-kit",
     "npmPkg": "react-native-nitro-event-kit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/vmichael1999/expo-floating-bubble-overlay",
+    "npmPkg": "expo-floating-bubble-overlay",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-floating-bubble-overlay/plugin/build/index",
+      "valid": true,
+      "exportName": "default"
+    }
+  },
+  {
+    "githubUrl": "https://github.com/vmichael1999/expo-reanimated-side-menu",
+    "npmPkg": "expo-reanimated-side-menu",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -24007,6 +25570,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/wcandillon/react-native-skia/tree/main/packages/skia",
+    "npmPkg": "react-native-skia",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/wcandillon/react-native-webgpu/tree/main/packages/webgpu",
     "npmPkg": "react-native-wgpu",
     "hasConfigPlugin": false,
@@ -24196,6 +25765,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/wiroai/reactnative-quickstart/tree/main/packages/wiro-react-native",
+    "npmPkg": "@wiro-ai/wiro-react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/withpaceio/react-native-nacl-jsi",
     "npmPkg": "react-native-nacl-jsi",
     "hasConfigPlugin": false,
@@ -24347,6 +25922,12 @@
   {
     "githubUrl": "https://github.com/wneel/react-native-native-select",
     "npmPkg": "react-native-native-select",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/wneel/react-native-reload-widget",
+    "npmPkg": "react-native-reload-widget",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -24578,6 +26159,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/xget7/splatkit/tree/main/packages/react-native-splatkit",
+    "npmPkg": "@splatkit/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/xgfe/react-native-datepicker",
     "npmPkg": "react-native-datepicker",
     "hasConfigPlugin": false,
@@ -24788,6 +26375,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/yindeish/expo-styles",
+    "npmPkg": "expo-styles",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/yjose/input-otp-native",
     "npmPkg": "input-otp-native",
     "hasConfigPlugin": false,
@@ -24802,6 +26395,12 @@
     "githubUrl": "https://github.com/ynniv/expo-ios-app-intents",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/yogesh2902/react-native-ai-chat-kit",
+    "npmPkg": "react-native-ai-chat-kit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/yonahforst/react-native-emoji-picker",
@@ -24998,6 +26597,12 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/zaynsaul/rn-keyboard-form",
+    "npmPkg": "@saulzayn/rn-keyboard-form",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/zbtang/react-native-viewpager",

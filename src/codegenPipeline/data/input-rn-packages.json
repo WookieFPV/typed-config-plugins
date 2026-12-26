@@ -86,7 +86,6 @@
     "npmPkg": "stream-chat-react-native",
     "examples": [
       "https://github.com/GetStream/stream-chat-react-native/tree/develop/examples/ExpoMessaging",
-      "https://github.com/GetStream/stream-chat-react-native/tree/develop/examples/TypeScriptMessaging",
       "https://github.com/GetStream/stream-chat-react-native/tree/develop/examples/SampleApp",
       "https://github.com/GetStream/react-native-samples/tree/develop/projects/SlackClone",
       "https://github.com/GetStream/react-native-samples/tree/develop/projects/WhatsAppClone",
@@ -378,19 +377,6 @@
     "githubUrl": "https://github.com/prscX/react-native-popover-menu",
     "ios": true,
     "android": true
-  },
-  {
-    "githubUrl": "https://github.com/peterpme/react-native-face-pile",
-    "ios": true,
-    "android": true,
-    "expoGo": true
-  },
-  {
-    "githubUrl": "https://github.com/peterpme/react-native-asyncstorage",
-    "ios": true,
-    "android": true,
-    "expoGo": true,
-    "unmaintained": true
   },
   {
     "githubUrl": "https://github.com/prscX/react-native-shine-button",
@@ -765,7 +751,8 @@
     "expoGo": true,
     "harmony": "@react-native-oh-tpl/react-native-snap-carousel",
     "vegaos": true,
-    "fireos": true
+    "fireos": true,
+    "alternatives": ["react-native-reanimated-carousel"]
   },
   {
     "githubUrl": "https://github.com/mmazzarolo/react-native-modal-datetime-picker",
@@ -1322,6 +1309,13 @@
   },
   {
     "githubUrl": "https://github.com/crazycodeboy/react-native-easy-toast",
+    "examples": [
+      "https://github.com/crazycodeboy/react-native-easy-toast/tree/master/examples"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/crazycodeboy/react-native-easy-toast/master/examples/Screenshots/expo-modal.png",
+      "https://raw.githubusercontent.com/crazycodeboy/react-native-easy-toast/master/examples/Screenshots/expo-positions.png"
+    ],
     "ios": true,
     "android": true,
     "expoGo": true,
@@ -1715,7 +1709,7 @@
     "configPlugin": "https://github.com/expo/config-plugins/tree/main/packages/react-native-branch"
   },
   {
-    "githubUrl": "https://github.com/xxsnakerxx/react-native-social-auth",
+    "githubUrl": "https://github.com/dimkol-dm/react-native-social-auth",
     "ios": true,
     "android": true
   },
@@ -2408,14 +2402,6 @@
     "android": true,
     "newArchitecture": true,
     "configPlugin": true
-  },
-  {
-    "githubUrl": "https://github.com/invertase/react-native-firebase/tree/main/packages/ml",
-    "npmPkg": "@react-native-firebase/ml",
-    "ios": true,
-    "tvos": true,
-    "android": true,
-    "newArchitecture": true
   },
   {
     "githubUrl": "https://github.com/invertase/react-native-firebase/tree/main/packages/perf",
@@ -3354,17 +3340,6 @@
     "fireos": true
   },
   {
-    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-video-thumbnails",
-    "examples": [
-      "https://docs.expo.dev/versions/latest/sdk/video-thumbnails/#usage"
-    ],
-    "ios": true,
-    "android": true,
-    "tvos": true,
-    "expoGo": true,
-    "newArchitecture": true
-  },
-  {
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-web-browser",
     "examples": ["https://docs.expo.dev/versions/latest/sdk/webbrowser/#usage"],
     "ios": true,
@@ -3480,7 +3455,7 @@
     "githubUrl": "https://github.com/fjmorant/react-native-nested-listview",
     "examples": [
       "https://github.com/fjmorant/react-native-nested-listview-examples",
-      "https://github.com/fjmorant/-react-native-nested-listview-examples-expo"
+      "https://github.com/fjmorant/react-native-nested-listview-examples-expo"
     ],
     "ios": true,
     "android": true,
@@ -3599,7 +3574,7 @@
     "visionos": true,
     "vegaos": "@amazon-devices/react-native-reanimated",
     "harmony": "@react-native-ohos/react-native-reanimated",
-    "newArchitecture": true
+    "newArchitecture": "new-arch-only"
   },
   {
     "githubUrl": "https://github.com/osdnk/react-native-reanimated-bottom-sheet",
@@ -3765,7 +3740,7 @@
     "fireos": true
   },
   {
-    "githubUrl": "https://github.com/react-native-webview/react-native-webview",
+    "githubUrl": "https://github.com/react-native-webview/react-native-webview/tree/master/packages/react-native-webview",
     "ios": true,
     "android": true,
     "expoGo": true,
@@ -3971,12 +3946,12 @@
   {
     "githubUrl": "https://github.com/callstack/react-native-pager-view",
     "examples": [
-      "https://github.com/callstack/react-native-pager-view/tree/master/example"
+      "https://github.com/callstack/react-native-pager-view/tree/main/example"
     ],
     "images": [
-      "https://raw.githubusercontent.com/callstack/react-native-pager-view/master/img/vp-carousel.gif",
-      "https://raw.githubusercontent.com/callstack/react-native-pager-view/master/img/android-viewpager-vertical.gif",
-      "https://raw.githubusercontent.com/callstack/react-native-pager-view/master/img/ios-viewpager-vertical.gif"
+      "https://raw.githubusercontent.com/callstack/react-native-pager-view/main/img/vp-carousel.gif",
+      "https://raw.githubusercontent.com/callstack/react-native-pager-view/main/img/android-viewpager-vertical.gif",
+      "https://raw.githubusercontent.com/callstack/react-native-pager-view/main/img/ios-viewpager-vertical.gif"
     ],
     "ios": true,
     "android": true,
@@ -4161,6 +4136,8 @@
     "githubUrl": "https://github.com/react-native-webrtc/react-native-webrtc",
     "ios": true,
     "android": true,
+    "newArchitecture": true,
+    "newArchitectureNote": "Supported through the interop layer for legacy native modules and views (React Native 0.82+ is New Architecture only).",
     "configPlugin": "https://github.com/expo/config-plugins/tree/main/packages/react-native-webrtc"
   },
   {
@@ -4355,9 +4332,6 @@
       "https://github.com/software-mansion/react-native-svg/tree/main/apps/fabric-example",
       "https://github.com/software-mansion/react-native-svg/tree/main/apps/fabric-macos-example",
       "https://github.com/software-mansion/react-native-svg/tree/main/apps/fabric-windows-example",
-      "https://github.com/software-mansion/react-native-svg/tree/main/apps/paper-example",
-      "https://github.com/software-mansion/react-native-svg/tree/main/apps/paper-macos-example",
-      "https://github.com/software-mansion/react-native-svg/tree/main/apps/paper-windows-example",
       "https://github.com/software-mansion/react-native-svg/tree/main/apps/tests-example",
       "https://github.com/software-mansion/react-native-svg/tree/main/apps/web-example"
     ],
@@ -4808,12 +4782,6 @@
   },
   {
     "githubUrl": "https://github.com/Richard-Cao/react-native-exceptions-manager",
-    "ios": true,
-    "android": true,
-    "unmaintained": true
-  },
-  {
-    "githubUrl": "https://github.com/yorkie/react-native-wechat",
     "ios": true,
     "android": true,
     "unmaintained": true
@@ -5433,7 +5401,7 @@
   {
     "githubUrl": "https://github.com/mCodex/react-native-sensitive-info",
     "examples": [
-      "https://github.com/mCodex/react-native-sensitive-info/tree/master/example"
+      "https://github.com/mCodex/react-native-sensitive-info/tree/main/example"
     ],
     "ios": true,
     "android": true,
@@ -5572,7 +5540,7 @@
     "examples": [
       "https://github.com/callstack/react-native-slider/tree/main/example"
     ],
-    "npmPkg": "@react-native-community/slider",
+    "npmPkg": "@callstack/slider",
     "images": [
       "https://i.postimg.cc/dQTYzGD5/Screenshot-2019-03-25-at-11-24-59.png",
       "https://i.postimg.cc/CKdtbVqc/Screenshot-2019-03-25-at-11-26-54.png"
@@ -5633,7 +5601,7 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/goatandsheep/react-native-dotenv",
+    "githubUrl": "https://github.com/dotenvx/react-native-dotenv",
     "ios": true,
     "android": true,
     "expoGo": true,
@@ -5986,8 +5954,8 @@
     "githubUrl": "https://github.com/octopitus/rn-sliding-up-panel",
     "examples": ["https://codesandbox.io/s/3440ox733m"],
     "images": [
-      "https://github.com/octopitus/rn-sliding-up-panel/raw/master/demo/sliding_panel.gif",
-      "https://github.com/octopitus/rn-sliding-up-panel/raw/master/demo/bottom_sheet.gif"
+      "https://raw.githubusercontent.com/octopitus/rn-sliding-up-panel/master/demo/bottom_sheet.gif",
+      "https://raw.githubusercontent.com/octopitus/rn-sliding-up-panel/master/demo/sliding_panel.gif"
     ],
     "ios": true,
     "android": true,
@@ -6093,8 +6061,8 @@
   {
     "githubUrl": "https://github.com/Kishanjvaghela/react-native-cardview",
     "images": [
-      "https://github.com/Kishanjvaghela/react-native-cardview/raw/master/docs/Example-Snapshot.png",
-      "https://github.com/Kishanjvaghela/react-native-cardview/raw/master/docs/ezgif-4-b87dbfaf72.gif"
+      "https://raw.githubusercontent.com/Kishanjvaghela/react-native-cardview/master/docs/Example-Snapshot.png",
+      "https://raw.githubusercontent.com/Kishanjvaghela/react-native-cardview/master/docs/ezgif-4-b87dbfaf72.gif"
     ],
     "examples": [
       "https://github.com/Kishanjvaghela/react-native-cardview/tree/master/example"
@@ -6105,7 +6073,7 @@
   {
     "githubUrl": "https://github.com/wonsikin/react-native-barcode-builder",
     "images": [
-      "https://github.com/wonsikin/react-native-barcode-builder/raw/master/images/example.png"
+      "https://raw.githubusercontent.com/wonsikin/react-native-barcode-builder/master/images/example.png"
     ],
     "examples": [
       "https://github.com/wonsikin/react-native-barcode-builder/tree/master/Example"
@@ -6413,7 +6381,7 @@
   {
     "githubUrl": "https://github.com/Gustash/react-native-siri-shortcut",
     "examples": [
-      "https://github.com/Gustash/react-native-siri-shortcut/tree/master/example"
+      "https://github.com/Gustash/react-native-siri-shortcut/tree/main/example"
     ],
     "ios": true,
     "configPlugin": "https://github.com/expo/config-plugins/tree/main/packages/react-native-siri-shortcut"
@@ -6421,7 +6389,7 @@
   {
     "githubUrl": "https://github.com/Gustash/react-native-image-keyboard",
     "examples": [
-      "https://github.com/Gustash/react-native-image-keyboard/tree/master/example"
+      "https://github.com/Gustash/react-native-image-keyboard/tree/main/example"
     ],
     "ios": true,
     "android": true,
@@ -6495,9 +6463,9 @@
       "https://github.com/rosskhanas/react-qr-code/tree/master/demo"
     ],
     "images": [
-      "https://github.com/rosskhanas/react-qr-code/raw/master/demo-android.png",
-      "https://github.com/rosskhanas/react-qr-code/raw/master/demo-ios.png",
-      "https://github.com/rosskhanas/react-qr-code/raw/master/demo-web.png"
+      "https://raw.githubusercontent.com/rosskhanas/react-qr-code/master/demo-android.png",
+      "https://raw.githubusercontent.com/rosskhanas/react-qr-code/master/demo-ios.png",
+      "https://raw.githubusercontent.com/rosskhanas/react-qr-code/master/demo-web.png"
     ],
     "ios": true,
     "android": true,
@@ -6846,7 +6814,7 @@
     "android": true
   },
   {
-    "githubUrl": "https://github.com/rt2zz/redux-persist",
+    "githubUrl": "https://github.com/endograph/redux-persist",
     "ios": true,
     "android": true,
     "fireos": true,
@@ -7938,7 +7906,6 @@
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/lean-back.gif",
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/immersive.gif",
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/sticky-immersive.gif",
-      "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/low-profile.gif",
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/navigation-color.gif",
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/divider-color.gif",
       "https://raw.githubusercontent.com/kadiraydinli/react-native-system-navigation-bar/master/screenshots/bar-mode.gif",
@@ -8766,7 +8733,9 @@
       "https://user-images.githubusercontent.com/10334791/27850595-62dc852e-615e-11e7-875c-57a017dbb28c.gif"
     ],
     "ios": true,
-    "android": true
+    "android": true,
+    "unmaintained": true,
+    "alternatives": ["react-native-alpr"]
   },
   {
     "githubUrl": "https://github.com/alex-melnyk/react-native-multibar",
@@ -8866,7 +8835,7 @@
     "ios": true
   },
   {
-    "githubUrl": "https://github.com/Doko-Demo-Doa/react-native-shake",
+    "githubUrl": "https://github.com/Doko-Demo-Doa/react-native-shake/tree/main/packages/react-native-shake",
     "ios": true,
     "android": true
   },
@@ -9082,17 +9051,18 @@
   {
     "githubUrl": "https://github.com/dohooo/react-native-reanimated-carousel",
     "examples": [
-      "https://github.com/dohooo/react-native-reanimated-carousel/tree/main/example"
+      "https://github.com/dohooo/react-native-reanimated-carousel/tree/main/example",
+      "https://rn-carousel.dev/Examples/summary"
     ],
     "images": [
-      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/normal-horizontal.gif",
-      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/normal-vertical.gif",
-      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/parallax-horizontal.gif",
-      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/parallax-vertical.gif",
-      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/stack-horizontal-right.gif"
+      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/scenes/flavor-switcher.webp",
+      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/scenes/stories-cube.webp",
+      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/scenes/date-wheel.webp",
+      "https://raw.githubusercontent.com/dohooo/react-native-reanimated-carousel/main/assets/scenes/map-explorer.webp"
     ],
     "ios": true,
     "android": true,
+    "web": true,
     "expoGo": true,
     "fireos": true
   },
@@ -9108,17 +9078,6 @@
     "ios": true,
     "android": true,
     "expoGo": true
-  },
-  {
-    "githubUrl": "https://github.com/shipt/osmosis/tree/development/osmosis",
-    "npmPkg": "@shipt/osmosis",
-    "examples": ["https://github.com/shipt/osmosis/tree/master/examples"],
-    "ios": true,
-    "android": true,
-    "web": true,
-    "expoGo": true,
-    "vegaos": true,
-    "fireos": true
   },
   {
     "githubUrl": "https://github.com/FormidableLabs/react-native-owl",
@@ -9504,26 +9463,15 @@
     "githubUrl": "https://github.com/forwardsoftware/react-auth/tree/main/lib",
     "npmPkg": "@forward-software/react-auth",
     "examples": [
-      "https://github.com/Forward-Software/react-auth/tree/main/examples/base",
-      "https://github.com/Forward-Software/react-auth/tree/main/examples/refresh-token",
-      "https://github.com/Forward-Software/react-auth/tree/main/examples/reqres"
+      "https://github.com/forwardsoftware/react-auth/tree/main/examples/base",
+      "https://github.com/forwardsoftware/react-auth/tree/main/examples/refresh-token",
+      "https://github.com/forwardsoftware/react-auth/tree/main/examples/reqres"
     ],
     "ios": true,
     "android": true,
     "web": true,
     "fireos": true,
     "vegaos": true
-  },
-  {
-    "githubUrl": "https://github.com/erksch/react-native-wheely",
-    "images": [
-      "https://raw.githubusercontent.com/erksch/react-native-wheely/master/screenshots/design_5_gray.jpg",
-      "https://raw.githubusercontent.com/erksch/react-native-wheely/master/screenshots/design_5_blue.jpg"
-    ],
-    "ios": true,
-    "android": true,
-    "web": true,
-    "expoGo": true
   },
   {
     "githubUrl": "https://github.com/iamolegga/react-native-launch-arguments",
@@ -9600,20 +9548,6 @@
     "githubUrl": "https://github.com/KjellConnelly/react-native-shared-group-preferences",
     "ios": true,
     "android": true
-  },
-  {
-    "githubUrl": "https://github.com/shipt/segmented-arc-for-react-native",
-    "npmPkg": "@shipt/segmented-arc-for-react-native",
-    "examples": [
-      "https://github.com/shipt/segmented-arc-for-react-native/tree/master/example"
-    ],
-    "images": [
-      "https://raw.githubusercontent.com/shipt/segmented-arc-for-react-native/development/example.gif"
-    ],
-    "ios": true,
-    "android": true,
-    "expoGo": true,
-    "fireos": true
   },
   {
     "githubUrl": "https://github.com/Bur0/react-native-actions-sheet-picker",
@@ -9774,12 +9708,10 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/Shopify/react-native-skia/tree/main/packages/skia",
-    "npmPkg": "@shopify/react-native-skia",
+    "githubUrl": "https://github.com/wcandillon/react-native-skia/tree/main/packages/skia",
+    "npmPkg": "react-native-skia",
     "examples": [
-      "https://github.com/Shopify/react-native-skia/tree/main/apps/example",
-      "https://github.com/Shopify/react-native-skia/tree/main/apps/headless",
-      "https://github.com/Shopify/react-native-skia/tree/main/apps/remotion"
+      "https://github.com/wcandillon/react-native-skia/tree/main/apps/example"
     ],
     "android": true,
     "ios": true,
@@ -9800,7 +9732,7 @@
     "expoGo": true,
     "vegaos": "@amazon-devices/shopify__flash-list",
     "harmony": "@react-native-ohos/flash-list",
-    "newArchitectureNote": "Compiles and runs, but behavior may not be as expected."
+    "newArchitecture": "new-arch-only"
   },
   {
     "githubUrl": "https://github.com/callstack/reassure/tree/main/packages/reassure",
@@ -9990,12 +9922,12 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/FormidableLabs/react-native-ama/tree/main/packages/core",
+    "githubUrl": "https://github.com/react-native-ama/react-native-ama/tree/main/packages/core",
     "npmPkg": "@react-native-ama/core",
     "examples": [
-      "https://github.com/FormidableLabs/react-native-ama/tree/main/examples/bare",
-      "https://github.com/FormidableLabs/react-native-ama/tree/main/examples/expo",
-      "https://github.com/FormidableLabs/react-native-ama/tree/main/examples/shared"
+      "https://github.com/react-native-ama/react-native-ama/tree/main/examples/bare",
+      "https://github.com/react-native-ama/react-native-ama/tree/main/examples/expo",
+      "https://github.com/react-native-ama/react-native-ama/tree/main/examples/shared"
     ],
     "ios": true,
     "android": true,
@@ -11097,13 +11029,13 @@
     "fireos": true
   },
   {
-    "githubUrl": "https://github.com/mutualmobile/react-native-barricade",
+    "githubUrl": "https://github.com/griddynamics-archive/react-native-barricade",
     "npmPkg": "@mutualmobile/react-native-barricade",
     "examples": [
-      "https://github.com/mutualmobile/react-native-barricade/tree/main/example"
+      "https://github.com/griddynamics-archive/react-native-barricade/tree/main/example"
     ],
     "images": [
-      "https://github.com/mutualmobile/react-native-barricade/raw/main/docs/media/demo.gif"
+      "https://raw.githubusercontent.com/griddynamics-archive/react-native-barricade/main/docs/media/demo.gif"
     ],
     "ios": true,
     "android": true
@@ -11883,7 +11815,7 @@
     "android": true,
     "web": true,
     "harmony": "@react-native-ohos/react-native-unistyles",
-    "newArchitecture": true
+    "newArchitecture": "new-arch-only"
   },
   {
     "githubUrl": "https://github.com/WadhahEssam/react-native-theme-switch-animation",
@@ -11896,15 +11828,18 @@
   {
     "githubUrl": "https://github.com/hoanglam10499/react-native-drop-shadow",
     "examples": [
-      "https://github.com/hoanglam10499/react-native-drop-shadow/tree/master/example"
+      "https://github.com/hoanglam10499/react-native-drop-shadow/tree/master/examples/modern",
+      "https://github.com/hoanglam10499/react-native-drop-shadow/tree/master/examples/web"
     ],
     "images": [
       "https://raw.githubusercontent.com/hoanglam10499/react-native-drop-shadow/master/img/main.png"
     ],
     "ios": true,
     "android": true,
+    "web": true,
     "fireos": true,
-    "vegaos": true
+    "vegaos": true,
+    "newArchitecture": true
   },
   {
     "githubUrl": "https://github.com/AppAndFlow/expo-camera-characteristics",
@@ -12285,7 +12220,8 @@
     "expoGo": true,
     "android": true,
     "web": true,
-    "fireos": true
+    "fireos": true,
+    "swiftPM": true
   },
   {
     "githubUrl": "https://github.com/andrew-levy/swiftui-react-native",
@@ -12372,14 +12308,6 @@
     "dev": true,
     "newArchitecture": true,
     "configPlugin": true
-  },
-  {
-    "githubUrl": "https://github.com/rn-elementary/react-native-loader-collection",
-    "images": [
-      "https://raw.githubusercontent.com/rn-elementary/react-native-loader-collection/main/demo/player_GJBbstqXvs.gif"
-    ],
-    "ios": true,
-    "android": true
   },
   {
     "githubUrl": "https://github.com/rn-elementary/menu",
@@ -12489,10 +12417,7 @@
   },
   {
     "githubUrl": "https://github.com/Temzasse/react-modal-sheet",
-    "examples": [
-      "https://github.com/Temzasse/react-modal-sheet/tree/main/example",
-      "https://github.com/Temzasse/react-modal-sheet/tree/main/example-ssr"
-    ],
+    "examples": ["https://temzasse.github.io/react-modal-sheet/examples/"],
     "images": [
       "https://raw.githubusercontent.com/Temzasse/react-modal-sheet/main/media/example-apple-maps.gif",
       "https://raw.githubusercontent.com/Temzasse/react-modal-sheet/main/media/example-apple-music.gif",
@@ -12745,25 +12670,6 @@
     "fireos": true
   },
   {
-    "githubUrl": "https://github.com/SectionTN/otp-input",
-    "npmPkg": "@sectiontn/otp-input",
-    "examples": [
-      "https://github.com/SectionTN/otp-input-example",
-      "https://snack.expo.dev/@sectiontn/otptextinput-advanced-example"
-    ],
-    "images": [
-      "https://github.com/SectionTN/otp-input/blob/main/assets/screenshot_one.jpg",
-      "https://github.com/SectionTN/otp-input/blob/main/assets/advanced.gif",
-      "https://github.com/SectionTN/otp-input/blob/main/assets/web.gif"
-    ],
-    "ios": true,
-    "android": true,
-    "web": true,
-    "expoGo": true,
-    "fireos": true,
-    "vegaos": true
-  },
-  {
     "githubUrl": "https://github.com/BartoszKlonowski/react-native-windows-hello",
     "images": [
       "https://raw.githubusercontent.com/BartoszKlonowski/react-native-windows-hello/main/.github/Resources/RNW-Hello-FullExample.gif"
@@ -12891,7 +12797,7 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/duguyihou/react-native-turbo-image",
+    "githubUrl": "https://github.com/duguyihou/react-native-turbo-image/tree/main/packages/react-native-turbo-image",
     "images": [
       "https://github.com/duguyihou/react-native-turbo-image/blob/main/example/assets/ios.gif"
     ],
@@ -13189,7 +13095,7 @@
   {
     "githubUrl": "https://github.com/BeTomorrow/react-native-file-logger",
     "examples": [
-      "https://github.com/BeTomorrow/react-native-file-logger/tree/master/example"
+      "https://github.com/BeTomorrow/react-native-file-logger/tree/main/example"
     ],
     "android": true,
     "ios": true,
@@ -14582,16 +14488,6 @@
     "examples": ["https://tamagui.dev"],
     "android": true,
     "ios": true,
-    "web": true,
-    "expoGo": true,
-    "newArchitecture": true,
-    "fireos": true
-  },
-  {
-    "githubUrl": "https://github.com/tamagui/tamagui/tree/main/code/core/animations-moti",
-    "npmPkg": "@tamagui/animations-moti",
-    "ios": true,
-    "android": true,
     "web": true,
     "expoGo": true,
     "newArchitecture": true,
@@ -18283,8 +18179,16 @@
   {
     "githubUrl": "https://github.com/anuj-kumary/react-native-toastify",
     "npmPkg": "react-native-toastify-expo",
+    "examples": [
+      "https://snack.expo.dev/@git/github.com/anuj-kumary/react-native-toastify:example",
+      "https://github.com/anuj-kumary/react-native-toastify/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/anuj-kumary/react-native-toastify/main/assets/ios-demo.gif"
+    ],
     "ios": true,
     "android": true,
+    "web": true,
     "expoGo": true,
     "newArchitecture": true
   },
@@ -18505,7 +18409,6 @@
   },
   {
     "githubUrl": "https://github.com/drizzle-team/drizzle-orm/tree/main/drizzle-zod",
-    "examples": ["https://github.com/Minori-ty/directory-examples"],
     "ios": true,
     "android": true,
     "web": true,
@@ -18517,7 +18420,6 @@
   {
     "githubUrl": "https://github.com/drizzle-team/drizzle-studio-expo",
     "npmPkg": "expo-drizzle-studio-plugin",
-    "examples": ["https://github.com/Minori-ty/directory-examples"],
     "ios": true,
     "android": true,
     "web": true,
@@ -18526,7 +18428,6 @@
   },
   {
     "githubUrl": "https://github.com/shijistar/enum-plus",
-    "examples": ["https://github.com/Minori-ty/directory-examples"],
     "ios": true,
     "android": true,
     "web": true,
@@ -18764,9 +18665,6 @@
   {
     "githubUrl": "https://github.com/launchdarkly/react-client-sdk",
     "npmPkg": "launchdarkly-react-client-sdk",
-    "examples": [
-      "https://github.com/launchdarkly/react-client-sdk/tree/main/examples"
-    ],
     "android": true,
     "ios": true,
     "newArchitecture": true
@@ -18831,7 +18729,7 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/toss/es-toolkit",
+    "githubUrl": "https://github.com/toss/es-toolkit/tree/main/packages/es-toolkit",
     "ios": true,
     "android": true,
     "web": true,
@@ -19101,7 +18999,7 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/retyui/react-native-bundle-discovery/tree/main/_serializer",
+    "githubUrl": "https://github.com/retyui/react-native-bundle-discovery/tree/main/packages/serializer",
     "npmPkg": "react-native-bundle-discovery",
     "images": [
       "https://raw.githubusercontent.com/retyui/react-native-bundle-discovery/main/assets/img.png"
@@ -19973,6 +19871,8 @@
   },
   {
     "githubUrl": "https://github.com/FFGlobal/expo-onboarding",
+    "android": true,
+    "ios": true,
     "web": true,
     "expoGo": true,
     "fireos": true,
@@ -20025,7 +19925,8 @@
     "npmPkg": "@atproto/oauth-client-expo",
     "ios": true,
     "android": true,
-    "web": true
+    "web": true,
+    "newArchitecture": true
   },
   {
     "githubUrl": "https://github.com/rit3zh/expo-ios-visual-blur",
@@ -20042,7 +19943,7 @@
   {
     "githubUrl": "https://github.com/whidrubeld/react-native-reanimated-modal",
     "examples": [
-      "https://github.com/whidrubeld/react-native-reanimated-modal/tree/main/example"
+      "https://github.com/whidrubeld/react-native-reanimated-modal/tree/master/example"
     ],
     "android": true,
     "ios": true,
@@ -20321,7 +20222,7 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/facebook/metro/tree/main/packages/metro",
+    "githubUrl": "https://github.com/react/metro/tree/main/packages/metro",
     "ios": true,
     "android": true,
     "macos": true,
@@ -20900,6 +20801,11 @@
     "examples": [
       "https://github.com/wneel/react-native-native-select/tree/main/tests"
     ],
+    "images": [
+      "https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/ios-dropdown.gif",
+      "https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/ios-dialog.gif",
+      "https://raw.githubusercontent.com/wneel/react-native-native-select/main/screenshots/android.gif"
+    ],
     "ios": true,
     "android": true,
     "newArchitecture": true,
@@ -21137,6 +21043,7 @@
   },
   {
     "githubUrl": "https://github.com/XBigTK13X/expo-libmpv",
+    "npmPkg": "@snowsuite/expo-libmpv",
     "examples": [
       "https://github.com/XBigTK13X/expo-libmpv/tree/master/example"
     ],
@@ -21312,10 +21219,7 @@
   {
     "githubUrl": "https://github.com/TomWq/expo-gaode-map/tree/main/packages/core",
     "npmPkg": "expo-gaode-map",
-    "examples": [
-      "https://github.com/TomWq/expo-gaode-map/tree/main/example",
-      "https://github.com/TomWq/expo-gaode-map-example"
-    ],
+    "examples": ["https://github.com/TomWq/expo-gaode-map/tree/main/example"],
     "ios": true,
     "android": true,
     "newArchitecture": true
@@ -21717,11 +21621,7 @@
   {
     "githubUrl": "https://github.com/TomWq/expo-gaode-map/tree/main/packages/navigation",
     "npmPkg": "expo-gaode-map-navigation",
-    "examples": [
-      "https://github.com/TomWq/expo-gaode-map/tree/main/example",
-      "https://github.com/TomWq/expo-gaode-map-example",
-      "https://github.com/TomWq/expo-gaode-map-navigation-example"
-    ],
+    "examples": ["https://github.com/TomWq/expo-gaode-map/tree/main/example"],
     "ios": true,
     "android": true,
     "newArchitecture": true
@@ -22052,12 +21952,6 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/callstackincubator/ai/tree/main/packages/mlc",
-    "npmPkg": "@react-native-ai/mlc",
-    "ios": true,
-    "newArchitecture": true
-  },
-  {
     "githubUrl": "https://github.com/callstackincubator/ai/tree/main/packages/dev-tools",
     "npmPkg": "@react-native-ai/dev-tools",
     "images": [
@@ -22117,7 +22011,8 @@
       "https://raw.githubusercontent.com/keiver/expo-tvos-search/refs/heads/main/screenshots/demo-05.webp"
     ],
     "tvos": true,
-    "newArchitecture": true
+    "newArchitecture": true,
+    "swiftPM": false
   },
   {
     "githubUrl": "https://github.com/TronNatthakorn/react-native-wheel-pick",
@@ -23081,8 +22976,8 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/platform-blocks/react-ui-library/tree/main/packages/ui",
-    "npmPkg": "@platform-blocks/react-ui-library",
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/ui",
+    "npmPkg": "@plocks/ui",
     "ios": true,
     "android": true,
     "web": true,
@@ -23142,15 +23037,6 @@
     "images": [
       "https://raw.githubusercontent.com/dariyd/react-native-document-scanner/main/assets/android_demo.gif",
       "https://raw.githubusercontent.com/dariyd/react-native-document-scanner/main/assets/ios_demo.gif"
-    ],
-    "ios": true,
-    "android": true,
-    "newArchitecture": true
-  },
-  {
-    "githubUrl": "https://github.com/damix00/expo-screen-corner-radius",
-    "examples": [
-      "https://github.com/damix00/expo-screen-corner-radius/tree/main/example"
     ],
     "ios": true,
     "android": true,
@@ -23358,13 +23244,6 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/voltra",
-    "ios": true,
-    "android": true,
-    "newArchitecture": true,
-    "configPlugin": true
-  },
-  {
     "githubUrl": "https://github.com/mbpictures/react-native-media-notification",
     "examples": [
       "https://github.com/mbpictures/react-native-media-notification/tree/main/example"
@@ -23405,14 +23284,9 @@
       "https://github.com/chocky335/react-native-swipeable-actions/tree/main/example"
     ],
     "ios": true,
-    "android": true
-  },
-  {
-    "githubUrl": "https://github.com/OxyHQ/Bloom",
-    "npmPkg": "@oxy.so/bloom",
-    "ios": true,
     "android": true,
-    "web": true
+    "newArchitecture": "new-arch-only",
+    "swiftPM": false
   },
   {
     "githubUrl": "https://github.com/JubaKitiashvili/expo-pretext",
@@ -24712,13 +24586,13 @@
     "android": true
   },
   {
-    "githubUrl": "https://github.com/goliajp/sentori/tree/master/sdk/react-native",
+    "githubUrl": "https://github.com/goliajp/sentori-selfhosted/tree/master/sdk/react-native",
     "npmPkg": "@goliapkg/sentori-react-native",
     "ios": true,
     "android": true
   },
   {
-    "githubUrl": "https://github.com/goliajp/sentori/tree/master/sdk/expo",
+    "githubUrl": "https://github.com/goliajp/sentori-selfhosted/tree/master/sdk/expo",
     "npmPkg": "@goliapkg/sentori-expo",
     "ios": true,
     "android": true
@@ -25158,18 +25032,6 @@
     "vegaos": true
   },
   {
-    "githubUrl": "https://github.com/alimirzayev/react-native-background-timer",
-    "npmPkg": "@alimirzayev/react-native-background-timer",
-    "examples": [
-      "https://github.com/alimirzayev/react-native-background-timer/tree/main/examples/bare",
-      "https://github.com/alimirzayev/react-native-background-timer/tree/main/examples/expo"
-    ],
-    "newArchitecture": "new-arch-only",
-    "ios": true,
-    "android": true,
-    "web": true
-  },
-  {
     "githubUrl": "https://github.com/phaelor/react-native-app-inspector",
     "examples": [
       "https://github.com/phaelor/react-native-app-inspector/tree/HEAD/example"
@@ -25325,10 +25187,10 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/Doko-Demo-Doa/react-native-pdf-editor",
+    "githubUrl": "https://github.com/Doko-Demo-Doa/nitro-pdf-editor/tree/main/packages/react-native-pdf-editor",
     "npmPkg": "@doko/react-native-pdf-editor",
     "examples": [
-      "https://github.com/Doko-Demo-Doa/react-native-pdf-editor/tree/HEAD/example"
+      "https://github.com/Doko-Demo-Doa/nitro-pdf-editor/tree/main/apps/example-rn"
     ],
     "ios": true,
     "android": true
@@ -25806,7 +25668,7 @@
   },
   {
     "githubUrl": "https://github.com/byrizki/rusto-rs/tree/main/packages/react-native",
-    "npmPkg": "react-native-rusto",
+    "npmPkg": "@rustors/react-native",
     "newArchitecture": true,
     "ios": true,
     "android": true
@@ -26022,8 +25884,8 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/platform-blocks/react-ui-library/tree/main/packages/charts",
-    "npmPkg": "@platform-blocks/charts",
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/charts",
+    "npmPkg": "@plocks/charts",
     "ios": true,
     "android": true,
     "web": true,
@@ -26155,14 +26017,14 @@
     "expoGo": true
   },
   {
-    "githubUrl": "https://github.com/phucprime/react-native-image-editor",
+    "githubUrl": "https://github.com/nguyenhoangphucvnm/react-native-image-editor",
     "npmPkg": "@phucprime/react-native-image-editor",
     "examples": [
-      "https://github.com/phucprime/react-native-image-editor/tree/master/Example"
+      "https://github.com/nguyenhoangphucvnm/react-native-image-editor/tree/master/Example"
     ],
     "images": [
-      "https://raw.githubusercontent.com/phucprime/react-native-image-editor/master/assets/ios.gif",
-      "https://raw.githubusercontent.com/phucprime/react-native-image-editor/master/assets/android.gif"
+      "https://raw.githubusercontent.com/nguyenhoangphucvnm/react-native-image-editor/master/assets/ios.gif",
+      "https://raw.githubusercontent.com/nguyenhoangphucvnm/react-native-image-editor/master/assets/android.gif"
     ],
     "ios": true,
     "android": true,
@@ -26185,10 +26047,11 @@
     "android": true
   },
   {
-    "githubUrl": "https://github.com/nobodywho-ooo/nobodywho/tree/main/nobodywho/react-native",
+    "githubUrl": "https://github.com/nobodywho-ooo/nobodywho/tree/main/nobodywho/js",
     "npmPkg": "react-native-nobodywho",
     "examples": [
-      "https://github.com/nobodywho-ooo/react-native-starter-example"
+      "https://github.com/nobodywho-ooo/react-native-starter-example",
+      "https://github.com/nobodywho-ooo/nobodywho/tree/main/nobodywho/testing-apps/react-native"
     ],
     "images": [
       "https://raw.githubusercontent.com/nobodywho-ooo/react-native-starter-example/main/preview.png"
@@ -26205,14 +26068,14 @@
     "newArchitecture": true
   },
   {
-    "githubUrl": "https://github.com/majornutcracker-dev/react-native-selectable-text",
+    "githubUrl": "https://github.com/majornutcracker/react-native-selectable-text",
     "npmPkg": "@majornutcracker/react-native-selectable-text",
     "examples": [
       "https://snack.expo.dev/@majornutcracker/selectabletext",
-      "https://github.com/majornutcracker-dev/react-native-selectable-text/tree/main/example"
+      "https://github.com/majornutcracker/react-native-selectable-text/tree/main/example"
     ],
     "images": [
-      "https://github.com/majornutcracker-dev/react-native-selectable-text/raw/main/assets/ios.gif"
+      "https://github.com/majornutcracker/react-native-selectable-text/raw/main/assets/ios.gif"
     ],
     "ios": true,
     "android": true,
@@ -26358,14 +26221,6 @@
     "ios": true,
     "android": true,
     "expoGo": true
-  },
-  {
-    "githubUrl": "https://github.com/huextrat/expo-inline-video",
-    "examples": [
-      "https://github.com/huextrat/expo-inline-video/tree/main/example"
-    ],
-    "ios": true,
-    "tvos": true
   },
   {
     "githubUrl": "https://github.com/Code-Axolot-Team/devreply-react-native",
@@ -26524,7 +26379,6 @@
   },
   {
     "githubUrl": "https://github.com/munimtechnologies/munim-maps/tree/main/packages/munim-maps",
-    "npmPkg": "munim-maps",
     "examples": [
       "https://github.com/munimtechnologies/munim-maps/tree/HEAD/example"
     ],
@@ -26629,5 +26483,2052 @@
     "ios": true,
     "android": true,
     "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/tamagui/tamagui/tree/main/code/core/animations-reanimated",
+    "npmPkg": "@tamagui/animations-reanimated",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "newArchitecture": true,
+    "fireos": true
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/emoji-picker",
+    "npmPkg": "@plocks/emoji-picker",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/carousel",
+    "npmPkg": "@plocks/carousel",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/qrcode",
+    "npmPkg": "@plocks/qrcode",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/platform-blocks/plocks/tree/main/packages/media",
+    "npmPkg": "@plocks/media",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/NO1225/expo-media-control/tree/main/packages/expo-media-control-car",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/tadeumelembe/react-native-intl-phone",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "newArchitecture": true,
+    "examples": [
+      "https://github.com/tadeumelembe/react-native-intl-phone/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/tadeumelembe/react-native-intl-phone/main/assets/screenshot-android.png"
+    ]
+  },
+  {
+    "githubUrl": "https://github.com/bayazetyan/react-native-intune",
+    "examples": [
+      "https://github.com/bayazetyan/react-native-intune/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/SectionTN/react-native-inkpad",
+    "examples": [
+      "https://github.com/SectionTN/react-native-inkpad/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/SectionTN/react-native-inkpad/main/.github/assets/inkpad-showcase.gif",
+      "https://raw.githubusercontent.com/SectionTN/react-native-inkpad/main/.github/assets/inkpad-web.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-observe",
+    "examples": ["https://docs.expo.dev/versions/latest/sdk/observe/#usage"],
+    "ios": true,
+    "android": true,
+    "tvos": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/azizbecha/expo-foldables",
+    "examples": [
+      "https://github.com/azizbecha/expo-foldables/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/azizbecha/expo-foldables/refs/heads/main/.github/assets/iphone-duo.png",
+      "https://raw.githubusercontent.com/azizbecha/expo-foldables/refs/heads/main/.github/assets/pixel-fold.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-hinge",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-brownfield",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-app-intents",
+    "ios": true,
+    "macos": true,
+    "tvos": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/valeriobelli/react-native-use-dom/tree/main/packages/react-native-use-dom",
+    "examples": [
+      "https://github.com/valeriobelli/react-native-use-dom/tree/main/examples/bare-0.87",
+      "https://github.com/valeriobelli/react-native-use-dom/tree/main/examples/expo-57"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/valeriobelli/react-native-use-dom/main/docs/assets/native-bridge.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/lucaswitch/react-native-oauth-essentials",
+    "examples": [
+      "https://github.com/lucaswitch/react-native-oauth-essentials/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/aqeelkhokhar/react-native-layout-transfarmer",
+    "examples": [
+      "https://github.com/aqeelkhokhar/react-native-layout-transfarmer/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/aqeelkhokhar/react-native-layout-transfarmer/main/docs/assets/hero.gif",
+      "https://raw.githubusercontent.com/aqeelkhokhar/react-native-layout-transfarmer/main/docs/assets/canvas.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/otf-kit/sdk/tree/main/packages/ui-native",
+    "npmPkg": "@otfdashkit/ui-native",
+    "ios": true,
+    "android": true,
+    "web": true
+  },
+  {
+    "githubUrl": "https://github.com/appandflow/react-native-reserved-regions",
+    "examples": [
+      "https://github.com/appandflow/react-native-reserved-regions/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/jnsdrssn/lucide-uniwind",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/dharmveerofficial/react-native-all-video-player",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/kapilislive/react-native-esc-tsc-printer",
+    "examples": [
+      "https://github.com/kapilislive/react-native-esc-tsc-printer/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/lassiecoder/rn-build-doctor",
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/fourlyn/apple-foundation-models",
+    "npmPkg": "@fourlyn/apple-foundation-models",
+    "examples": [
+      "https://github.com/fourlyn/apple-foundation-models/tree/main/example"
+    ],
+    "ios": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/SandeepTribond/NotifySphere",
+    "npmPkg": "react-native-notify-sphere",
+    "examples": [
+      "https://github.com/SandeepTribond/NotifySphere/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/azizbecha/expo-flashlight",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/asyntai/react-native-asyntai-ai-chatbot",
+    "examples": [
+      "https://github.com/asyntai/react-native-asyntai-ai-chatbot/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/asyntai/react-native-asyntai-ai-chatbot/main/doc/screenshot.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/thedev204/react-native-flash-reels",
+    "examples": [
+      "https://github.com/thedev204/react-native-flash-reels/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/thedev204/react-native-flash-reels/main/assets/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/VMichael1999/expo-floating-bubble-overlay",
+    "examples": [
+      "https://github.com/VMichael1999/expo-floating-bubble-overlay/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/VMichael1999/expo-floating-bubble-overlay/main/docs/screenshots/02-background.webp",
+      "https://raw.githubusercontent.com/VMichael1999/expo-floating-bubble-overlay/main/docs/screenshots/03-drag-to-dismiss.webp"
+    ],
+    "android": true,
+    "configPlugin": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/SectionTN/react-native-codepad",
+    "examples": [
+      "https://github.com/SectionTN/react-native-codepad/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/SectionTN/react-native-codepad/main/.github/assets/codepad-showcase.gif"
+    ],
+    "newArchitecture": "new-arch-only",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/kara-ui/tree/main/packages/kara-ui",
+    "npmPkg": "@hzblj/kara-ui",
+    "examples": ["https://github.com/hzblj/kara-ui/tree/main/apps/example"],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/kara-ui/main/apps/website/public/media/ios/light/form.webp",
+      "https://raw.githubusercontent.com/hzblj/kara-ui/main/apps/website/public/media/android/light/form.webp"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-app-icons/tree/main/packages/expo-app-icons",
+    "npmPkg": "@hzblj/expo-app-icons",
+    "examples": [
+      "https://github.com/hzblj/expo-app-icons/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-flags-kit/tree/main/packages/expo-flags-kit",
+    "npmPkg": "@hzblj/expo-flags-kit",
+    "examples": [
+      "https://github.com/hzblj/expo-flags-kit/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-native-icons/tree/main/packages/expo-native-icons",
+    "npmPkg": "@hzblj/expo-native-icons",
+    "examples": [
+      "https://github.com/hzblj/expo-native-icons/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-paypal/tree/main/packages/expo-paypal",
+    "npmPkg": "@hzblj/expo-paypal",
+    "examples": ["https://github.com/hzblj/expo-paypal/tree/main/apps/example"],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/expo-paypal/main/media/ios/checkout-light.png",
+      "https://raw.githubusercontent.com/hzblj/expo-paypal/main/media/android/buttons-light.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-rich-haptics/tree/main/packages/expo-rich-haptics",
+    "npmPkg": "@hzblj/expo-rich-haptics",
+    "examples": [
+      "https://github.com/hzblj/expo-rich-haptics/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-speech/tree/main/packages/expo-speech",
+    "npmPkg": "@hzblj/expo-speech",
+    "examples": ["https://github.com/hzblj/expo-speech/tree/main/apps/example"],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/expo-speech/main/media/ios-playing.png",
+      "https://raw.githubusercontent.com/hzblj/expo-speech/main/media/android-lab.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-translation/tree/main/packages/expo-translation",
+    "npmPkg": "@hzblj/expo-translation",
+    "examples": [
+      "https://github.com/hzblj/expo-translation/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-waveform/tree/main/packages/expo-waveform",
+    "npmPkg": "@hzblj/expo-waveform",
+    "examples": [
+      "https://github.com/hzblj/expo-waveform/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-zoom-transition/tree/main/packages/expo-zoom-transition",
+    "npmPkg": "@hzblj/expo-zoom-transition",
+    "examples": [
+      "https://github.com/hzblj/expo-zoom-transition/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/ZaynSaul/rn-keyboard-form",
+    "npmPkg": "@saulzayn/rn-keyboard-form",
+    "examples": [
+      "https://github.com/ZaynSaul/rn-keyboard-form/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/ZaynSaul/rn-keyboard-form/main/docs/iphone-form.png",
+      "https://raw.githubusercontent.com/ZaynSaul/rn-keyboard-form/main/docs/android-form.png"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/nitinshukla413/react-native-nitro-html-to-pdf",
+    "examples": [
+      "https://github.com/nitinshukla413/react-native-nitro-html-to-pdf/tree/main/example"
+    ],
+    "newArchitecture": "new-arch-only",
+    "android": true,
+    "ios": true
+  },
+  {
+    "githubUrl": "https://github.com/ExpoKit/ExpoKit/tree/main/packages/charts",
+    "npmPkg": "expo-charts",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/surajprasad13/react-native-alarms",
+    "examples": [
+      "https://github.com/surajprasad13/react-native-alarms/blob/main/src/screens/AlarmDemo.tsx"
+    ],
+    "images": [
+      "https://github.com/surajprasad13/react-native-alarms/raw/main/src/assets/sample-1.png",
+      "https://github.com/surajprasad13/react-native-alarms/raw/main/src/assets/sample-2.png",
+      "https://github.com/surajprasad13/react-native-alarms/raw/main/src/assets/sample-3.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/codebymanan/react-native-photo-editor",
+    "npmPkg": "@codebymanan/react-native-photo-editor",
+    "examples": [
+      "https://github.com/codebymanan/react-native-photo-editor/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/codebymanan/react-native-photo-editor/main/docs/images/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/stainsmjohnson/react-native-network-lens",
+    "examples": [
+      "https://github.com/stainsmjohnson/react-native-network-lens/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/stainsmjohnson/react-native-network-lens/main/docs/ios-list.png",
+      "https://raw.githubusercontent.com/stainsmjohnson/react-native-network-lens/main/docs/ios-tree.png",
+      "https://raw.githubusercontent.com/stainsmjohnson/react-native-network-lens/main/docs/android-tree.png"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/gmanole01/react-native-nitro-node",
+    "newArchitecture": "new-arch-only",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/muhammadkamran8586/react-native-media-transformer",
+    "examples": [
+      "https://github.com/muhammadkamran8586/react-native-media-transformer/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/elik56a/react-native-pickers",
+    "npmPkg": "@elik56a/react-native-pickers",
+    "examples": [
+      "https://github.com/elik56a/react-native-pickers/tree/master/example",
+      "https://react-native-pickers.dev/docs/getting-started/quick-start"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/elik56a/react-native-pickers/master/website/static/img/showcase-light.png",
+      "https://raw.githubusercontent.com/elik56a/react-native-pickers/master/website/static/img/showcase-dark.png",
+      "https://raw.githubusercontent.com/elik56a/react-native-pickers/master/website/static/img/social-card.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/VMichael1999/expo-reanimated-side-menu",
+    "examples": [
+      "https://github.com/VMichael1999/expo-reanimated-side-menu/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/VMichael1999/expo-reanimated-side-menu/main/docs/screenshots/overlay.png",
+      "https://raw.githubusercontent.com/VMichael1999/expo-reanimated-side-menu/main/docs/screenshots/cards.png",
+      "https://raw.githubusercontent.com/VMichael1999/expo-reanimated-side-menu/main/docs/screenshots/rail.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/nitro-crypto/tree/main/packages/nitro-crypto",
+    "npmPkg": "@hzblj/nitro-crypto",
+    "examples": [
+      "https://github.com/hzblj/nitro-crypto/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/nitro-crypto/main/media/ios-wallet.png",
+      "https://raw.githubusercontent.com/hzblj/nitro-crypto/main/media/android-wallet.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-vault/tree/main/packages/crypto-vault",
+    "npmPkg": "@hzblj/crypto-vault",
+    "examples": [
+      "https://github.com/hzblj/crypto-vault/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/crypto-vault/main/media/ios-vault.png",
+      "https://raw.githubusercontent.com/hzblj/crypto-vault/main/media/android-vault.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-recovery/tree/main/packages/crypto-recovery",
+    "npmPkg": "@hzblj/crypto-recovery",
+    "examples": [
+      "https://github.com/hzblj/crypto-recovery/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/crypto-recovery/main/media/ios-recovery.png",
+      "https://raw.githubusercontent.com/hzblj/crypto-recovery/main/media/android-recovery.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-airgap/tree/main/packages/crypto-airgap",
+    "npmPkg": "@hzblj/crypto-airgap",
+    "examples": [
+      "https://github.com/hzblj/crypto-airgap/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/crypto-airgap/main/media/ios-pair.png",
+      "https://raw.githubusercontent.com/hzblj/crypto-airgap/main/media/ios-review.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/nuredin-kurtovic/long-ping-background-location-plugin",
+    "npmPkg": "react-native-long-ping",
+    "examples": [
+      "https://github.com/nuredin-kurtovic/long-ping-background-location-plugin/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/pe1ros/react-native-glyph-ocr",
+    "examples": [
+      "https://github.com/pe1ros/react-native-glyph-ocr/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/pe1ros/react-native-glyph-ocr/main/docs/assets/android-photo.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/crypto-clear-sign/tree/main/packages/crypto-clear-sign",
+    "npmPkg": "@hzblj/crypto-clear-sign",
+    "examples": [
+      "https://github.com/hzblj/crypto-clear-sign/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/crypto-clear-sign/main/media/ios-review.png",
+      "https://raw.githubusercontent.com/hzblj/crypto-clear-sign/main/media/android-review.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hzblj/expo-install-attribution/tree/main/packages/expo-install-attribution",
+    "npmPkg": "@hzblj/expo-install-attribution",
+    "examples": [
+      "https://github.com/hzblj/expo-install-attribution/tree/main/apps/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/hzblj/expo-install-attribution/main/media/ios-attribution.png",
+      "https://raw.githubusercontent.com/hzblj/expo-install-attribution/main/media/android-attribution.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/psingh2907/bareship/tree/main/packages/create-bareship",
+    "images": [
+      "https://www.praveensingh.co.in/blog/introducing-bareship/offline-sync.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only",
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/AhmedAshour/apparent-sdks/tree/main/expo",
+    "npmPkg": "apparent-expo",
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/wneel/react-native-reload-widget",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/Fahme94/react-native-media-picker-kit",
+    "examples": [
+      "https://github.com/Fahme94/react-native-media-picker-kit/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/Fahme94/react-native-media-picker-kit/main/docs/media/pick-ios.gif",
+      "https://raw.githubusercontent.com/Fahme94/react-native-media-picker-kit/main/docs/media/crop-ios.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-fold",
+    "npmPkg": "@acertijosapps/react-native-fold",
+    "examples": [
+      "https://github.com/acertijosapps/react-native-fold/tree/main/example"
+    ],
+    "images": [
+      "https://unpkg.com/@acertijosapps/react-native-fold/media/ios-book.png",
+      "https://unpkg.com/@acertijosapps/react-native-fold/media/android-tabletop.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-bottom-tab-bar",
+    "npmPkg": "@acertijosapps/react-native-bottom-tab-bar",
+    "examples": [
+      "https://github.com/acertijosapps/react-native-bottom-tab-bar/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/acertijosapps/react-native-bottom-tab-bar/main/docs/images/bottom-tab-bar-light.png"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/SectionTN/react-native-otpkit",
+    "examples": [
+      "https://github.com/SectionTN/react-native-otpkit/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/SectionTN/react-native-otpkit/main/.github/assets/otpkit-showcase.gif",
+      "https://raw.githubusercontent.com/SectionTN/react-native-otpkit/main/.github/assets/otpkit-looks.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/parkr-app/react-native-alpr",
+    "examples": [
+      "https://github.com/parkr-app/react-native-alpr/tree/main/example"
+    ],
+    "images": [
+      "https://alpr.parkr.app/screenshots/ios-scan-bmw-i3.webp",
+      "https://alpr.parkr.app/screenshots/ios-photo-tesla-model-s.webp",
+      "https://alpr.parkr.app/screenshots/android-scan-nissan-e-nv200.webp"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/appy-to/react-native-appy",
+    "examples": [
+      "https://github.com/appy-to/react-native-appy/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/rnmapbox/navigation",
+    "npmPkg": "@rnmapbox/navigation",
+    "examples": [
+      "https://github.com/rnmapbox/navigation/tree/main/example",
+      "https://github.com/rnmapbox/navigation/tree/main/expo-example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rnmapbox/navigation/main/assets/navigation-demo.webp"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only",
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-text-stream/tree/master/packages/react-native-text-stream",
+    "examples": [
+      "https://github.com/pioner92/react-native-text-stream/tree/master/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-sync-tasks",
+    "examples": [
+      "https://github.com/pioner92/react-native-sync-tasks/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-columnar",
+    "examples": [
+      "https://github.com/pioner92/react-native-columnar/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/pioner92/react-native-ultra-base64",
+    "examples": [
+      "https://github.com/pioner92/react-native-ultra-base64/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/thedev204/react-native-silk-dropdown",
+    "examples": [
+      "https://github.com/thedev204/react-native-silk-dropdown/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/thedev204/react-native-silk-dropdown/refs/heads/main/assets/full.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/preview",
+    "npmPkg": "@axonpack/preview",
+    "examples": [
+      "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/preview/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/preview/docs/screenshots/list-header-servers.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/preview/docs/screenshots/list-published-previews.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/in-app-updates",
+    "npmPkg": "@axonpack/in-app-updates",
+    "examples": [
+      "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/in-app-updates/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/in-app-updates/docs/screenshots/soft.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/in-app-updates/docs/screenshots/forced.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/in-app-updates/docs/screenshots/dark.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/in-app-updates/docs/screenshots/brand.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/in-app-updates/docs/screenshots/custom.png"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-pretty-print",
+    "npmPkg": "@axonpack/react-pretty-print",
+    "examples": [
+      "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-pretty-print/example-native",
+      "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-pretty-print/example-web"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/react-pretty-print/docs/screenshots/json-tree.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/react-pretty-print/docs/screenshots/xml-tree.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/react-pretty-print/docs/screenshots/code-highlight.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-native-devtools-tab",
+    "npmPkg": "@axonpack/react-native-devtools-tab",
+    "examples": [
+      "https://github.com/axonpack/axonpack/tree/HEAD/packages/%40axonpack/react-native-devtools-tab/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/react-native-devtools-tab/docs/screenshots/database-tab.png",
+      "https://raw.githubusercontent.com/axonpack/axonpack/main/packages/%40axonpack/react-native-devtools-tab/docs/screenshots/counter-tab.png"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/mybigday/whisper.rn",
+    "examples": ["https://github.com/mybigday/whisper.rn/tree/main/example"],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/rit3zh/toastiva/tree/main/packages/toastiva",
+    "examples": ["https://github.com/rit3zh/toastiva/tree/main/example"],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-md-document",
+    "npmPkg": "@acertijosapps/react-native-md-document",
+    "examples": [
+      "https://github.com/acertijosapps/react-native-md-document/tree/main/example"
+    ],
+    "images": [
+      "https://unpkg.com/@acertijosapps/react-native-md-document/media/showcase-light.png",
+      "https://unpkg.com/@acertijosapps/react-native-md-document/media/book-landscape-light.png"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/strait-link/strait-sdk-react-native",
+    "npmPkg": "@straitlink/react-native",
+    "examples": [
+      "https://github.com/strait-link/strait-sdk-react-native/tree/main/examples/expo"
+    ],
+    "ios": true,
+    "android": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/SagarKhengat/react-native-offline-game",
+    "images": [
+      "https://raw.githubusercontent.com/SagarKhengat/react-native-offline-game/master/docs/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/BunnyWay/bunny-stream-react-native",
+    "npmPkg": "@bunny.net/stream-react-native",
+    "examples": [
+      "https://github.com/BunnyWay/bunny-stream-react-native/tree/main/example",
+      "https://github.com/BunnyWay/bunny-stream-react-native/tree/main/example-expo"
+    ],
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/iamRio/react-native-multicolumn-modal-picker",
+    "examples": ["https://playground.getfores.com/"],
+    "images": [
+      "https://raw.githubusercontent.com/iamRio/react-native-multicolumn-modal-picker/main/assets/features-overview.png",
+      "https://raw.githubusercontent.com/iamRio/react-native-multicolumn-modal-picker/main/assets/picker-android.gif",
+      "https://raw.githubusercontent.com/iamRio/react-native-multicolumn-modal-picker/main/assets/picker-ios.gif",
+      "https://raw.githubusercontent.com/iamRio/react-native-multicolumn-modal-picker/main/assets/picker-web.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/hotcodepush-team/react-native-code-push",
+    "npmPkg": "@hotcodepush/react-native-code-push",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/hotcodepush-team/expo-ota-updates",
+    "npmPkg": "@hotcodepush/expo-ota-updates",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/react",
+    "npmPkg": "@flare-engine/react",
+    "examples": [
+      "https://github.com/grzott/flare-engine/tree/main/packages/create/templates/blank",
+      "https://github.com/grzott/flare-engine/tree/main/packages/create/templates/topdown"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/grzott/flare-engine/main/docs/assets/readme/showcases.gif"
+    ],
+    "android": true,
+    "web": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/progression",
+    "npmPkg": "@flare-engine/progression",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/dynamics",
+    "npmPkg": "@flare-engine/dynamics",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-in-app-store-review",
+    "npmPkg": "@acertijosapps/react-native-in-app-store-review",
+    "examples": [
+      "https://github.com/acertijosapps/react-native-in-app-store-review/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/acertijosapps/react-native-in-app-store-review/main/assets/demo.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true,
+    "newArchitectureNote": "Legacy bridge module that runs on the New Architecture through the interop layer (tested with React Native 0.86)."
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/particles",
+    "npmPkg": "@flare-engine/particles",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/animation",
+    "npmPkg": "@flare-engine/animation",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/grzott/flare-engine/tree/main/packages/dialogue",
+    "npmPkg": "@flare-engine/dialogue",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/Mehul214/react-native-flash-toast",
+    "npmPkg": "@mehul214/react-native-flash-toast",
+    "newArchitecture": true,
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/Mehul214/rn-build-doctor",
+    "npmPkg": "@mehul214/rn-build-doctor",
+    "android": true,
+    "ios": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/Yindeish/expo-styles",
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/acertijosapps/react-native-select-horizontal",
+    "npmPkg": "@acertijosapps/react-native-select-horizontal",
+    "examples": [
+      "https://github.com/acertijosapps/react-native-select-horizontal/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/acertijosapps/react-native-select-horizontal/main/assets/preview.png"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/chocky335/react-native-theme-reveal",
+    "examples": [
+      "https://github.com/chocky335/react-native-theme-reveal/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/chocky335/react-native-theme-reveal/main/docs/media/hero-star-reveal.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/BohdanShh/react-native-peek-menu",
+    "examples": [
+      "https://github.com/BohdanShh/react-native-peek-menu/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/BohdanShh/react-native-peek-menu/main/.github/demo-messages.gif",
+      "https://raw.githubusercontent.com/BohdanShh/react-native-peek-menu/main/.github/demo-photos.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/FirasHmedi/afterdb",
+    "npmPkg": "@pomwik/afterdb",
+    "examples": [
+      "https://github.com/FirasHmedi/afterdb/tree/main/example",
+      "https://github.com/FirasHmedi/afterdb/tree/main/examples/expo-58"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx",
+    "examples": [
+      "https://github.com/margelo/react-native-tgfx/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx-vision-camera",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/nguyenphutrong/expo-accessory-setup",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/kirill3333/react-native-trading-charts",
+    "examples": [
+      "https://github.com/kirill3333/react-native-trading-charts/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/ufortstephen/localize-dev",
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/Hassaan68/react-native-agent-guard",
+    "examples": [
+      "https://github.com/Hassaan68/react-native-agent-guard/tree/main/examples"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/equationalapplications/expo-two-way-audio",
+    "npmPkg": "@equationalapplications/expo-two-way-audio",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/magrinj/expo-screen-time",
+    "examples": [
+      "https://github.com/magrinj/expo-screen-time/tree/main/example"
+    ],
+    "newArchitecture": true,
+    "configPlugin": true,
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/ArturKalach/react-native-a11y-state-patch",
+    "newArchitecture": true,
+    "ios": true
+  },
+  {
+    "githubUrl": "https://github.com/ArturKalach/react-native-is-keyboard-connected",
+    "examples": [
+      "https://github.com/ArturKalach/react-native-is-keyboard-connected/tree/develop/example"
+    ],
+    "newArchitecture": true,
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/expo/explore",
+    "npmPkg": "@expo/explore",
+    "images": [
+      "https://github.com/expo/explore/blob/main/docs/screenshots/readme-screens-light.png"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/vidursaini/hailbell-react-native",
+    "npmPkg": "@hailbell/react-native",
+    "examples": [
+      "https://github.com/vidursaini/hailbell-react-native/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/SIPRAL/sipral/tree/main/bindings/react-native",
+    "npmPkg": "sipral-react-native",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/Mironlive/swipe-select",
+    "npmPkg": "@mironlive/react-native-swipe-select",
+    "examples": ["https://github.com/Mironlive/swipe-select/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/Mironlive/swipe-select/main/docs/media/hero.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/signOps-dev/signops-react-native",
+    "npmPkg": "@signops/react-native",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/SectionTN/react-native-flume",
+    "examples": [
+      "https://github.com/SectionTN/react-native-flume/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/gustavo-em/react-native-location-confidence",
+    "examples": [
+      "https://github.com/gustavo-em/react-native-location-confidence/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/gustavo-em/react-native-location-confidence/main/docs/demo/signal-lost-vs-standing-still.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/cri-middleware/SSPlayerForReactNative/tree/develop/packages/react-native-spritestudio",
+    "examples": [
+      "https://github.com/cri-middleware/SSPlayerForReactNative/tree/develop/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/cri-middleware/SSPlayerForReactNative/HEAD/docs/public/ios-and-android.webp"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/cri-middleware/SSPlayerForReactNative/tree/develop/packages/react-native-spritestudio-ui",
+    "examples": [
+      "https://github.com/cri-middleware/SSPlayerForReactNative/tree/develop/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/cri-middleware/SSPlayerForReactNative/HEAD/docs/assets/ui-button.webp"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/ios",
+    "npmPkg": "@use-voltra/ios",
+    "ios": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/ios-client",
+    "npmPkg": "@use-voltra/ios-client",
+    "ios": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/android",
+    "npmPkg": "@use-voltra/android",
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/callstackincubator/voltra/tree/main/packages/android-client",
+    "npmPkg": "@use-voltra/android-client",
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/seyedmostafahasani/react-native-splash-motion",
+    "examples": [
+      "https://github.com/seyedmostafahasani/react-native-splash-motion/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/seyedmostafahasani/react-native-splash-motion/main/docs/demo-ios.gif",
+      "https://raw.githubusercontent.com/seyedmostafahasani/react-native-splash-motion/main/docs/demo-android.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/AnishSapre/native-glass-button",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/AnishSapre/native-segmented-control",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/AnishSapre/native-slider",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/AnishSapre/native-tab-bar",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/GleapSDK/ReactNative-SDK",
+    "npmPkg": "react-native-gleapsdk",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/Dual-Ninja-LLC/metricraven-react-native",
+    "npmPkg": "@metricraven/react-native",
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/gmi-software/react-native-better-pdf/tree/main/package",
+    "npmPkg": "react-native-better-pdf",
+    "examples": [
+      "https://github.com/gmi-software/react-native-better-pdf/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/gmi-software/react-native-better-pdf/main/assets/montage.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/2ve2/hilal",
+    "npmPkg": "react-native-hilal",
+    "examples": ["https://github.com/2ve2/hilal/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/2ve2/hilal/main/docs/assets/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/siyo-ch/expo-stacked-sheets/tree/main/packages/stacked-sheets",
+    "npmPkg": "expo-stacked-sheets",
+    "examples": ["https://snack.expo.dev/qGk1n9NXS3PwXTsShAxbf"],
+    "images": [
+      "https://raw.githubusercontent.com/siyo-ch/expo-stacked-sheets/main/assets/demo/notes-demo-cover.jpg"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/aravi365/react-native-foldable-kit",
+    "newArchitecture": true,
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/Janis-ai/janis-mobile",
+    "examples": ["https://github.com/Janis-ai/janis-mobile/tree/main/example"],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/burakkacmaz/expo-text-selectable",
+    "images": [
+      "https://raw.githubusercontent.com/burakkacmaz/expo-text-selectable/063421a/docs/ios-selection.gif"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/solutionforest/AndroidHealthConnect",
+    "npmPkg": "@solutionforest/android-health-connect",
+    "examples": [
+      "https://github.com/solutionforest/AndroidHealthConnect/tree/main/example"
+    ],
+    "android": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/linkhopp/react-native-sdk",
+    "npmPkg": "linkhopp-react-native",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-react-native",
+    "npmPkg": "@logbrew/react-native",
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/moonetix/moonetix-react-native",
+    "npmPkg": "@moonetix/react-native-offerwall",
+    "ios": true,
+    "android": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/ninadsutrave/react-native-shrinking-tab-bar",
+    "images": [
+      "https://raw.githubusercontent.com/ninadsutrave/react-native-shrinking-tab-bar/main/docs/customise.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/AbadurRehman/react-native-kanban",
+    "examples": [
+      "https://github.com/AbadurRehman/react-native-kanban/tree/main/example-expo",
+      "https://abadurrehman.github.io/react-native-kanban/"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/AbadurRehman/react-native-kanban/main/docs/images/drag.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/ducdinh-codehub/rn-easy-ai/tree/main/packages/rn-easy-ai",
+    "examples": [
+      "https://github.com/ducdinh-codehub/rn-easy-ai/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/rahimwws/shotik-react-native",
+    "npmPkg": "@shotik/react-native",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/AbadurRehman/react-native-vision-camera-mrz",
+    "examples": [
+      "https://github.com/AbadurRehman/react-native-vision-camera-mrz/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/AbadurRehman/react-native-vision-camera-mrz/main/docs/demo.gif"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/nabrila/nabrila-react-native",
+    "npmPkg": "@nabrila/react-native",
+    "examples": [
+      "https://github.com/nabrila/nabrila-react-native/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/yogesh2902/react-native-ai-chat-kit",
+    "examples": [
+      "https://github.com/yogesh2902/react-native-ai-chat-kit/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/yogesh2902/react-native-ai-chat-kit/main/docs/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/uday8373/expo-app-functions",
+    "examples": [
+      "https://github.com/uday8373/expo-app-functions/tree/main/example"
+    ],
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/jupiterspins/stork-live/tree/main/sdk/react-native",
+    "npmPkg": "stork-live-react-native",
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/kapooraryan/react-native-system-contact-picker",
+    "npmPkg": "@kapooraryan/react-native-contact-picker",
+    "examples": [
+      "https://github.com/kapooraryan/react-native-system-contact-picker/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true
+  },
+  {
+    "githubUrl": "https://github.com/AnishSapre/native-liquid-glass",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/tsubotax/melta-app",
+    "examples": ["https://app.melta.tsubotax.com"],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/RasmusKard/react-native-minimal-webview",
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/GetStream/stream-video-js/tree/main/packages/react-native-sdk",
+    "npmPkg": "@stream-io/video-react-native-sdk",
+    "examples": [
+      "https://github.com/GetStream/stream-video-js/tree/main/sample-apps/react-native/expo-video-sample",
+      "https://github.com/GetStream/stream-video-js/tree/main/sample-apps/react-native/ringing-tutorial",
+      "https://github.com/GetStream/stream-video-js/tree/main/sample-apps/react-native/dogfood"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/GetStream/stream-video-js/main/sample-apps/react-native/dogfood/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/GetStream/stream-video-js/main/sample-apps/react-native/dogfood/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/keeplay20/deep-link-doctor/tree/main/packages/deep-link-doctor",
+    "npmPkg": "deeplink-doctor-cli",
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/movekit-dev/muscle-map",
+    "npmPkg": "@movekit-dev/muscle-map",
+    "images": [
+      "https://raw.githubusercontent.com/movekit-dev/muscle-map/main/assets/muscle-map-preview.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/react-native-push-doctor/tree/main/packages/react-native-push-doctor",
+    "examples": [
+      "https://github.com/farisbasha/react-native-push-doctor/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/farisbasha/react-native-push-doctor/main/design/screens/android-light-problems.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/react-native-bg-timer-plus",
+    "examples": [
+      "https://github.com/farisbasha/react-native-bg-timer-plus/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/Xget7/splatkit/tree/main/packages/react-native-splatkit",
+    "npmPkg": "@splatkit/react-native",
+    "examples": [
+      "https://github.com/Xget7/splatkit/tree/main/apps/react-native"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/Xget7/splatkit/main/docs/media/example-walk.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/farisbasha/expo-dynamic-app-icon",
+    "npmPkg": "@howincodes/expo-dynamic-app-icon",
+    "examples": [
+      "https://github.com/farisbasha/expo-dynamic-app-icon/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/farisbasha/expo-dynamic-app-icon/main/.github/assets/screens/picker-light.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/Churtech/react-native-flight-recorder",
+    "examples": [
+      "https://github.com/Churtech/react-native-flight-recorder/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/wiroai/ReactNative-QuickStart/tree/main/packages/wiro-react-native",
+    "npmPkg": "@wiro-ai/wiro-react-native",
+    "examples": [
+      "https://github.com/wiroai/ReactNative-QuickStart/tree/main/apps/example"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/prateekchachra/react-native-audio-effects",
+    "examples": [
+      "https://github.com/prateekchachra/react-native-audio-effects/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/prateekchachra/react-native-audio-effects/main/assets/scope-chord-1.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only",
+    "swiftPM": true
+  },
+  {
+    "githubUrl": "https://github.com/devsilk-software/react-native-ble-bonded",
+    "examples": [
+      "https://github.com/devsilk-software/react-native-ble-bonded/tree/master/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/nguyenvanphituoc/react-native-cache-video",
+    "examples": [
+      "https://github.com/nguyenvanphituoc/react-native-cache-video/tree/HEAD/example",
+      "https://github.com/nguyenvanphituoc/react-native-cache-video/tree/HEAD/example-expo"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only",
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/MaxMB15/Quietmark/tree/main/packages/react-native",
+    "npmPkg": "@quietmark/react-native",
+    "examples": [
+      "https://github.com/MaxMB15/Quietmark/tree/main/packages/react-native/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/agent44-ai/agent44-react-native",
+    "npmPkg": "@agent44/react-native",
+    "examples": [
+      "https://github.com/agent44-ai/agent44-react-native/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/Roshankrsoni/react-native-check-scan-micr",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/tolinku/react-native-sdk",
+    "npmPkg": "@tolinku/react-native-sdk",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/benjaminharringtonrose/react-native-learnkit",
+    "examples": [
+      "https://github.com/benjaminharringtonrose/react-native-learnkit/tree/main/example",
+      "https://github.com/benjaminharringtonrose/react-native-learnkit/tree/main/example-expo"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/ui/tree/main/packages/components",
+    "npmPkg": "@rootnative/components",
+    "examples": [
+      "https://github.com/rootnative/ui/tree/main/example",
+      "https://rootnative.org/ui/demo/"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rootnative/ui/main/assets/docs/screenshots/phone-navigation-bar-light.jpg",
+      "https://raw.githubusercontent.com/rootnative/ui/main/assets/docs/screenshots/web-home-light.jpg"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/inertia/tree/main/packages/core",
+    "npmPkg": "@rootnative/inertia",
+    "examples": [
+      "https://github.com/rootnative/inertia/tree/main/example",
+      "https://rootnative.org/inertia/example/"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rootnative/inertia/main/assets/docs/screenshots/phone-layout.gif",
+      "https://raw.githubusercontent.com/rootnative/inertia/main/assets/docs/screenshots/phone-path-morph.gif",
+      "https://raw.githubusercontent.com/rootnative/inertia/main/assets/docs/screenshots/phone-shared-element.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/impulse/tree/main/packages/core",
+    "npmPkg": "@rootnative/impulse",
+    "examples": [
+      "https://github.com/rootnative/impulse/tree/main/example",
+      "https://rootnative.org/impulse/example/"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rootnative/impulse/main/assets/docs/screenshots/phone-double-tap.gif",
+      "https://raw.githubusercontent.com/rootnative/impulse/main/assets/docs/screenshots/phone-drag.gif",
+      "https://raw.githubusercontent.com/rootnative/impulse/main/assets/docs/screenshots/phone-long-press.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/web/tree/main/packages/web",
+    "npmPkg": "@rootnative/web",
+    "examples": [
+      "https://github.com/rootnative/web/tree/main/packages/expo-demo",
+      "https://rootnative.org/ui/demo/"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rootnative/web/main/assets/docs/demo-in-browser.gif"
+    ],
+    "web": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/rootnative/loupe/tree/main/packages/loupe",
+    "npmPkg": "@rootnative/loupe",
+    "examples": [
+      "https://github.com/rootnative/loupe/tree/main/apps/probe-app"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/rootnative/loupe/main/assets/docs/sweep-contact-sheet.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/OrestLue/react-native-image-encoder",
+    "examples": [
+      "https://github.com/OrestLue/react-native-image-encoder/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/OrestLue/react-native-image-encoder/main/docs/benchmark.png"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/adrianczuczka/audio-stream-player-rn",
+    "examples": [
+      "https://github.com/adrianczuczka/audio-stream-player-rn/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/adrianczuczka/audio-stream-player-rn/main/doc/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/react-native-modal",
+    "npmPkg": "@sbaiahmed1/react-native-modal",
+    "examples": [
+      "https://github.com/sbaiahmed1/react-native-modal/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/sbaiahmed1/react-native-modal/main/docs/assets/promo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/expo-ble-kit",
+    "examples": [
+      "https://github.com/sbaiahmed1/expo-ble-kit/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/expo-tantivy",
+    "examples": [
+      "https://github.com/sbaiahmed1/expo-tantivy/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/rozenite-i18n-devtools/tree/main/packages/rozenite-i18n-devtools",
+    "examples": [
+      "https://github.com/sbaiahmed1/rozenite-i18n-devtools/tree/main/examples/demo"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/sbaiahmed1/rozenite-i18n-devtools/main/docs/screenshots/issues.png"
+    ],
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/dockside/tree/main/packages/preview",
+    "npmPkg": "dockside-preview",
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/sbaiahmed1/dockside/tree/main/packages/mcp",
+    "npmPkg": "dockside-mcp",
+    "ios": true,
+    "android": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/RakaDoank/bcrypt.rn/tree/main/package",
+    "npmPkg": "bcrypt.rn",
+    "examples": ["https://github.com/RakaDoank/bcrypt.rn/tree/main/example"],
+    "android": true,
+    "ios": true,
+    "macos": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/lumpen-mya/react-native-webview-native-feel",
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/lumpen-mya/react-native-safe-area-colors",
+    "ios": true,
+    "android": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/armata99/react-native-code-portal",
+    "examples": [
+      "https://github.com/armata99/react-native-code-portal/tree/main/example"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only",
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/lumioui/cli",
+    "npmPkg": "@lumioui/cli",
+    "examples": [
+      "https://github.com/lumioui/lumioui/tree/main/apps/playground"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/lumioui/lumioui/main/.github/assets/components.png"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true,
+    "dev": true
+  },
+  {
+    "githubUrl": "https://github.com/portone-io/react-native-sdk",
+    "npmPkg": "@portone/react-native-sdk",
+    "examples": [
+      "https://github.com/portone-io/portone-sample/tree/main/react-native",
+      "https://github.com/portone-io/portone-sample/tree/main/react-native-expo"
+    ],
+    "ios": true,
+    "android": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/MohammadUmer526/expo-app-force-update",
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/shimmer-text",
+    "npmPkg": "@luce-ui/shimmer-text",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/shimmer-text.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/listening-wave",
+    "npmPkg": "@luce-ui/listening-wave",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/listening-wave.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/working-glow",
+    "npmPkg": "@luce-ui/working-glow",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/working-glow.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/stream-text",
+    "npmPkg": "@luce-ui/stream-text",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/stream-text.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/image-generator",
+    "npmPkg": "@luce-ui/image-generator",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/image-generator.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/input-bar",
+    "npmPkg": "@luce-ui/input-bar",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/input-bar.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/magic-lasso",
+    "npmPkg": "@luce-ui/magic-lasso",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/magic-lasso.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/arkaf/luce/tree/main/packages/bot-avatar",
+    "npmPkg": "@luce-ui/bot-avatar",
+    "examples": ["https://snack.expo.dev/iQQ_RVUIeTxv2I4U3Idld"],
+    "images": [
+      "https://raw.githubusercontent.com/arkaf/luce/main/media/bot-avatar.gif"
+    ],
+    "ios": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/Scdales/opuslib",
+    "examples": ["https://github.com/Scdales/opuslib/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/Scdales/opuslib/main/docs/assets/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": true,
+    "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/vioku/react-native-escpos",
+    "npmPkg": "@vioku/react-native-escpos",
+    "examples": [
+      "https://github.com/vioku/react-native-escpos/tree/main/example"
+    ],
+    "newArchitecture": "new-arch-only",
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/founden-bot/muscle-map",
+    "examples": ["https://github.com/founden-bot/muscle-map/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/founden-bot/muscle-map/main/images/flat.jpg"
+    ],
+    "ios": true,
+    "android": true,
+    "web": true,
+    "expoGo": true
+  },
+  {
+    "githubUrl": "https://github.com/Veris-Lab/veris-react-native-capture",
+    "npmPkg": "@verisinfra/react-native-capture",
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/Runherald/herald-react-native",
+    "npmPkg": "@runherald/react-native",
+    "examples": [
+      "https://github.com/Runherald/herald-react-native/tree/main/example"
+    ],
+    "ios": true,
+    "android": true
+  },
+  {
+    "githubUrl": "https://github.com/getsettalk/react-native-liveness-detection",
+    "examples": [
+      "https://github.com/getsettalk/react-native-liveness-detection/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/getsettalk/react-native-liveness-detection/main/docs/images/demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "newArchitecture": "new-arch-only"
+  },
+  {
+    "githubUrl": "https://github.com/clancywist/expo-picture-in-picture/tree/main/packages/expo-picture-in-picture",
+    "examples": [
+      "https://github.com/clancywist/expo-picture-in-picture/tree/main/example"
+    ],
+    "images": [
+      "https://raw.githubusercontent.com/clancywist/expo-picture-in-picture/main/docs/demo.gif"
+    ],
+    "ios": true,
+    "newArchitecture": "new-arch-only",
+    "configPlugin": true
   }
 ]
