@@ -213,7 +213,8 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "@siteed/expo-audio-studio": ConfigPluginOptions<unknown>;
     "@softwhere-uz/react-native-myid": ConfigPluginOptions<typeof import("@softwhere-uz/react-native-myid/plugin/build/index")["default"]>;
-    "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet": ConfigPluginOptions<typeof import("@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet/plugin/build/withBottomSheet")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Invalid types or not exported]
     "@spreen/ffmpeg-kit-react-native-config": ConfigPluginOptions<typeof import("@spreen/ffmpeg-kit-react-native-config/build/withFFMPEG")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -1038,7 +1039,8 @@ export interface ThirdPartyAutomatedPlugins {
     "Cannot find module or its corresponding type declarations",
     [
       "@journeyapps/react-native-quick-sqlite",
-      "@jt-technologies/expo-idnow"
+      "@jt-technologies/expo-idnow",
+      "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet"
     ]
   ],
   [
