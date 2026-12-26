@@ -15,6 +15,8 @@ export interface ThirdPartyAutomatedPlugins {
     "@appzung/expo-config-code-push": ConfigPluginOptions<unknown>;
     "@archimedes4/expo-msal": ConfigPluginOptions<typeof import("@archimedes4/expo-msal/plugin/main/index")["default"]>;
     "@armanatz/expo-hms-location": ConfigPluginOptions<typeof import("@armanatz/expo-hms-location/build/withHMSLocation")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@axonpack/preview": ConfigPluginOptions<unknown>;
     "@azesmway/react-native-unity": ConfigPluginOptions<typeof import("@azesmway/react-native-unity/lib/typescript/plugin/src/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@b8safe/react-native-safe": ConfigPluginOptions<typeof import("@b8safe/react-native-safe/plugin/build/withB8Safe")["default"]>;
@@ -32,6 +34,8 @@ export interface ThirdPartyAutomatedPlugins {
     // @ts-expect-error [Invalid types or not exported]
     "@bravemobile/react-native-code-push": ConfigPluginOptions<typeof import("@bravemobile/react-native-code-push/expo/plugin/withCodePush")["default"]>;
     "@braze/expo-plugin": ConfigPluginOptions<typeof import("@braze/expo-plugin/build/withBraze")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@bunny.net/stream-react-native": ConfigPluginOptions<typeof import("@bunny.net/stream-react-native/plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@calljmp/react-native": ConfigPluginOptions<typeof import("@calljmp/react-native/lib/withCalljmp")["default"]>;
     "@callstack/react-native-brownfield": ConfigPluginOptions<typeof import("@callstack/react-native-brownfield/app.plugin.js")["default"]>;
@@ -72,6 +76,8 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "@fingerprintjs/fingerprintjs-pro-react-native": ConfigPluginOptions<unknown>;
     "@fishjam-cloud/react-native-client": ConfigPluginOptions<typeof import("@fishjam-cloud/react-native-client/plugin/build/withFishjam")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@fourlyn/apple-foundation-models": ConfigPluginOptions<typeof import("@fourlyn/apple-foundation-models/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@fsstudio-org/google-credential-manager": ConfigPluginOptions<unknown>;
     "@fullstory/react-native": ConfigPluginOptions<typeof import("@fullstory/react-native/plugin/build/index")["default"]>;
@@ -86,17 +92,32 @@ export interface ThirdPartyAutomatedPlugins {
     "@goliapkg/sentori-expo": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@grupalia/react-native-photo-picker": ConfigPluginOptions<typeof import("@grupalia/react-native-photo-picker/app.plugin")["default"]>;
+    "@hailbell/react-native": ConfigPluginOptions<typeof import("@hailbell/react-native/plugin/build/index")["default"]>;
     "@heartbot/expo-google-authentication": ConfigPluginOptions<typeof import("@heartbot/expo-google-authentication/plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@honeycombio/opentelemetry-react-native": ConfigPluginOptions<typeof import("@honeycombio/opentelemetry-react-native/lib/typescript/module/src/plugin/withUUIDIosPlugin")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@hot-updater/react-native": ConfigPluginOptions<unknown>;
+    "@hotcodepush/expo-ota-updates": ConfigPluginOptions<typeof import("@hotcodepush/expo-ota-updates/dist/plugin/index")["default"]>;
+    "@howincodes/expo-dynamic-app-icon": ConfigPluginOptions<typeof import("@howincodes/expo-dynamic-app-icon/plugin/build/withDynamicIcon")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@huddle01/react-native-call-detection": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@huymobile/react-native-sms-retriever-nitro-module": ConfigPluginOptions<typeof import("@huymobile/react-native-sms-retriever-nitro-module/app.plugin")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@hyoper/rn-location": ConfigPluginOptions<unknown>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@hzblj/expo-app-icons": ConfigPluginOptions<typeof import("@hzblj/expo-app-icons/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@hzblj/expo-native-icons": ConfigPluginOptions<typeof import("@hzblj/expo-native-icons/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@hzblj/expo-paypal": ConfigPluginOptions<typeof import("@hzblj/expo-paypal/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@hzblj/expo-speech": ConfigPluginOptions<typeof import("@hzblj/expo-speech/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@hzblj/expo-translation": ConfigPluginOptions<typeof import("@hzblj/expo-translation/plugin/build/index")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@hzblj/kara-ui": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@intercom/intercom-react-native": ConfigPluginOptions<typeof import("@intercom/intercom-react-native/lib/typescript/module/expo-plugins/index")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -137,6 +158,8 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "@mj-studio/react-native-naver-map": ConfigPluginOptions<unknown>;
     "@mobione/thermalib-expo": ConfigPluginOptions<typeof import("@mobione/thermalib-expo/plugin/build/index")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@moonetix/react-native-offerwall": ConfigPluginOptions<unknown>;
     "@morrowdigital/watermelondb-expo-plugin": ConfigPluginOptions<typeof import("@morrowdigital/watermelondb-expo-plugin/build/withWatermelon")["default"]>;
     "@mykin-ai/expo-audio-stream": ConfigPluginOptions<typeof import("@mykin-ai/expo-audio-stream/plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
@@ -200,6 +223,8 @@ export interface ThirdPartyAutomatedPlugins {
     "@reclaimprotocol/inapp-rn-sdk": ConfigPluginOptions<typeof import("@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@rnmapbox/maps": ConfigPluginOptions<typeof import("@rnmapbox/maps/plugin/build/withMapbox")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@rnmapbox/navigation": ConfigPluginOptions<unknown>;
     "@rokt/react-native-sdk": ConfigPluginOptions<typeof import("@rokt/react-native-sdk/plugin/build/withRoktSDK")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@rollbird/react-native": ConfigPluginOptions<unknown>;
@@ -209,12 +234,16 @@ export interface ThirdPartyAutomatedPlugins {
     "@sentry/react-native": ConfigPluginOptions<typeof import("@sentry/react-native/plugin/build/index")["default"]>;
     "@sentry/react-native/expo": ConfigPluginOptions<typeof import("@sentry/react-native/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
+    "@signops/react-native": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
     "@siteed/audio-studio": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@siteed/expo-audio-studio": ConfigPluginOptions<unknown>;
     "@softwhere-uz/react-native-myid": ConfigPluginOptions<typeof import("@softwhere-uz/react-native-myid/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet": ConfigPluginOptions<unknown>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@solutionforest/android-health-connect": ConfigPluginOptions<typeof import("@solutionforest/android-health-connect/plugin/build/index")["default"]>;
     // @ts-expect-error [Invalid types or not exported]
     "@spreen/ffmpeg-kit-react-native-config": ConfigPluginOptions<typeof import("@spreen/ffmpeg-kit-react-native-config/build/withFFMPEG")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -237,6 +266,10 @@ export interface ThirdPartyAutomatedPlugins {
     "@tryvital/vital-core-react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@tryvital/vital-health-react-native": ConfigPluginOptions<unknown>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@use-voltra/android-client": ConfigPluginOptions<typeof import("@use-voltra/android-client/expo-plugin/build/types/types")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "@use-voltra/ios-client": ConfigPluginOptions<typeof import("@use-voltra/ios-client/expo-plugin/build/types/types")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@vietmap/vietmap-gl-react-native": ConfigPluginOptions<typeof import("@vietmap/vietmap-gl-react-native/plugin/build/withVietmap")["default"]>;
     "@vivition/expo-camera": ConfigPluginOptions<typeof import("@vivition/expo-camera/plugin/build/withCamera")["default"]>;
@@ -266,6 +299,7 @@ export interface ThirdPartyAutomatedPlugins {
     "cleverpush-expo-plugin": ConfigPluginOptions<typeof import("cleverpush-expo-plugin/build/cleverpush/withCleverPush")["default"]>;
     // This package doesn't ship types for its config plugin:
     "dojah-kyc-sdk-react-expo": ConfigPluginOptions<unknown>;
+    "expo-accessory-setup": ConfigPluginOptions<typeof import("expo-accessory-setup/plugin/build/index")["default"]>;
     "expo-ads-facebook": ConfigPluginOptions<typeof import("expo-ads-facebook/plugin/build/withFacebookAds")["default"]>;
     "expo-alarm-module": ConfigPluginOptions<typeof import("expo-alarm-module/plugin/build/withExpoAlarmModule")["default"]>;
     "expo-aliyun-oss": ConfigPluginOptions<typeof import("expo-aliyun-oss/plugin/build/index")["default"]>;
@@ -273,6 +307,9 @@ export interface ThirdPartyAutomatedPlugins {
     "expo-alternate-app-icons": ConfigPluginOptions<typeof import("expo-alternate-app-icons/plugin/build/index")["default"]>;
     "expo-android-pedometer": ConfigPluginOptions<typeof import("expo-android-pedometer/plugin/build/index")["default"]>;
     "expo-app-auth": ConfigPluginOptions<typeof import("expo-app-auth/plugin/build/withAppAuth")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "expo-app-functions": ConfigPluginOptions<typeof import("expo-app-functions/plugin/build/index")["default"]>;
+    "expo-app-intents": ConfigPluginOptions<typeof import("expo-app-intents/plugin/build/withAppIntents")["default"]>;
     "expo-appcenter": ConfigPluginOptions<typeof import("expo-appcenter/plugin/build/index")["default"]>;
     "expo-apple-authentication": ConfigPluginOptions<typeof import("expo-apple-authentication/plugin/build/withAppleAuth")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -293,10 +330,14 @@ export interface ThirdPartyAutomatedPlugins {
     "expo-bare-kit": ConfigPluginOptions<unknown>;
     "expo-beacon": ConfigPluginOptions<typeof import("expo-beacon/app.plugin")["default"]>;
     "expo-ble": ConfigPluginOptions<typeof import("expo-ble/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "expo-ble-kit": ConfigPluginOptions<typeof import("expo-ble-kit/plugin/build/index")["default"]>;
     "expo-bonjour": ConfigPluginOptions<typeof import("expo-bonjour/plugin/build/index")["default"]>;
     "expo-branch": ConfigPluginOptions<typeof import("expo-branch/plugin/build/withBranch")["default"]>;
     "expo-brightness": ConfigPluginOptions<typeof import("expo-brightness/plugin/build/withBrightness")["default"]>;
     "expo-brother-printer-sdk": ConfigPluginOptions<typeof import("expo-brother-printer-sdk/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "expo-brownfield": ConfigPluginOptions<typeof import("expo-brownfield/plugin/build/withBrownfield")["default"]>;
     "expo-build-flags": ConfigPluginOptions<typeof import("expo-build-flags/build/config-plugin/index")["default"]>;
     "expo-build-properties": ConfigPluginOptions<typeof import("expo-build-properties/build/withBuildProperties")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -330,6 +371,7 @@ export interface ThirdPartyAutomatedPlugins {
     "expo-firebase-core": ConfigPluginOptions<typeof import("expo-firebase-core/plugin/build/withFirebaseCore")["default"]>;
     // This package doesn't ship types for its config plugin:
     "expo-floating-bubble": ConfigPluginOptions<unknown>;
+    "expo-floating-bubble-overlay": ConfigPluginOptions<typeof import("expo-floating-bubble-overlay/plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "expo-font": ConfigPluginOptions<typeof import("expo-font/plugin/build/withFonts")["default"]>;
     "expo-gaode-map": ConfigPluginOptions<typeof import("expo-gaode-map/plugin/build/withGaodeMap")["default"]>;
@@ -369,6 +411,7 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "expo-mds": ConfigPluginOptions<unknown>;
     "expo-media-control": ConfigPluginOptions<typeof import("expo-media-control/plugin/build/index")["default"]>;
+    "expo-media-control-car": ConfigPluginOptions<typeof import("expo-media-control-car/plugin/build/index")["default"]>;
     "expo-media-library": ConfigPluginOptions<typeof import("expo-media-library/plugin/build/withMediaLibrary")["default"]>;
     // This package doesn't ship types for its config plugin:
     "expo-motion-detector": ConfigPluginOptions<unknown>;
@@ -388,7 +431,11 @@ export interface ThirdPartyAutomatedPlugins {
     "expo-notifications": ConfigPluginOptions<typeof import("expo-notifications/plugin/build/withNotifications")["default"]>;
     // This package doesn't ship types for its config plugin:
     "expo-numerator": ConfigPluginOptions<unknown>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "expo-observe": ConfigPluginOptions<typeof import("expo-observe/plugin/build/withObserve")["default"]>;
     "expo-payments-stripe": ConfigPluginOptions<typeof import("expo-payments-stripe/plugin/build/withStripe")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "expo-picture-in-picture": ConfigPluginOptions<unknown>;
     "expo-pip": ConfigPluginOptions<typeof import("expo-pip/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "expo-pod-pinner": ConfigPluginOptions<unknown>;
@@ -413,6 +460,7 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "expo-saf-scan": ConfigPluginOptions<unknown>;
     "expo-screen-orientation": ConfigPluginOptions<typeof import("expo-screen-orientation/plugin/build/withScreenOrientation")["default"]>;
+    "expo-screen-time": ConfigPluginOptions<typeof import("expo-screen-time/plugin/build/index")["default"]>;
     "expo-secure-store": ConfigPluginOptions<typeof import("expo-secure-store/plugin/build/withSecureStore")["default"]>;
     "expo-sensors": ConfigPluginOptions<typeof import("expo-sensors/plugin/build/withSensors")["default"]>;
     "expo-share-extension": ConfigPluginOptions<typeof import("expo-share-extension/plugin/build/index")["default"]>;
@@ -488,6 +536,7 @@ export interface ThirdPartyAutomatedPlugins {
     "onesignal-expo-plugin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "onnxruntime-react-native": ConfigPluginOptions<unknown>;
+    opuslib: ConfigPluginOptions<typeof import("opuslib/plugin/build/withOpuslib")["default"]>;
     "patch-project": ConfigPluginOptions<typeof import("patch-project/build/withPatchPlugin")["default"]>;
     "pushwoosh-expo-plugin": ConfigPluginOptions<typeof import("pushwoosh-expo-plugin/plugin/build/withPushwoosh")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -497,6 +546,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-add-calendar-event": ConfigPluginOptions<typeof import("react-native-add-calendar-event/plugin/build/withAddCalendarEvent")["default"]>;
     "react-native-admob-native-ads": ConfigPluginOptions<typeof import("react-native-admob-native-ads/plugin/build/withAdmobNativeAds")["default"]>;
     // This package doesn't ship types for its config plugin:
+    "react-native-alpr": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
     "react-native-altitude-plugin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-android-widget": ConfigPluginOptions<unknown>;
@@ -504,6 +555,7 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-app-clip": ConfigPluginOptions<typeof import("react-native-app-clip/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "react-native-appsflyer": ConfigPluginOptions<unknown>;
+    "react-native-appy": ConfigPluginOptions<typeof import("react-native-appy/plugin/build/index")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-attribution-token": ConfigPluginOptions<typeof import("react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix")["default"]>;
     "react-native-audio-api": ConfigPluginOptions<typeof import("react-native-audio-api/lib/typescript/plugin/withAudioAPI")["default"]>;
@@ -518,6 +570,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-beacon-kit": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-better-maps": ConfigPluginOptions<typeof import("react-native-better-maps/plugin/build/ios")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "react-native-bg-timer-plus": ConfigPluginOptions<typeof import("react-native-bg-timer-plus/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "react-native-blasted-image": ConfigPluginOptions<unknown>;
     "react-native-ble-manager": ConfigPluginOptions<typeof import("react-native-ble-manager/plugin/build/withBLE")["default"]>;
@@ -525,6 +579,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-bootsplash": ConfigPluginOptions<typeof import("react-native-bootsplash/dist/typescript/expo")["withBootSplash"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-bottom-tabs": ConfigPluginOptions<typeof import("react-native-bottom-tabs/lib/typescript/src/expo")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-cache-video": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-candle": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -576,6 +632,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-full-screen-notification-incoming-call": ConfigPluginOptions<typeof import("react-native-full-screen-notification-incoming-call/lib/typescript/src/expo")["default"]>;
     "react-native-gifsicle": ConfigPluginOptions<typeof import("react-native-gifsicle/lib/typescript/src/expo-plugin/gifsicle")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "react-native-glyph-ocr": ConfigPluginOptions<typeof import("react-native-glyph-ocr/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-google-auth": ConfigPluginOptions<typeof import("react-native-google-auth/plugin/build/withGoogleAuth")["default"]>;
     "react-native-google-cast": ConfigPluginOptions<typeof import("react-native-google-cast/lib/typescript/plugin/withGoogleCast")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -600,6 +658,8 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "react-native-image-sequence-encoder": ConfigPluginOptions<unknown>;
     "react-native-intercom-expo-config-plugin": ConfigPluginOptions<typeof import("react-native-intercom-expo-config-plugin/build/withIntercom")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-intune": ConfigPluginOptions<unknown>;
     "react-native-keyevent-expo-config-plugin": ConfigPluginOptions<typeof import("react-native-keyevent-expo-config-plugin/build/withReactNativeKeyevent")["default"]>;
     "react-native-keys": ConfigPluginOptions<typeof import("react-native-keys/lib/typescript/plugin/src/index")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -617,8 +677,12 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-localize": ConfigPluginOptions<typeof import("react-native-localize/dist/typescript/expo")["default"]>;
     "react-native-localize-date": ConfigPluginOptions<typeof import("react-native-localize-date/plugin/build/withLocalizations")["default"]>;
     // This package doesn't ship types for its config plugin:
+    "react-native-long-ping": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
     "react-native-map-link": ConfigPluginOptions<unknown>;
     "react-native-maps": ConfigPluginOptions<typeof import("react-native-maps/dist/plugin/src/index")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-media-picker-kit": ConfigPluginOptions<unknown>;
     "react-native-metamap-sdk": ConfigPluginOptions<typeof import("react-native-metamap-sdk/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "react-native-mmkv": ConfigPluginOptions<unknown>;
@@ -670,6 +734,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-notificare-scannables": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-notify-kit": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-oauth-essentials": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-object-capture": ConfigPluginOptions<typeof import("react-native-object-capture/app.plugin")["default"]>;
     "react-native-ometria": ConfigPluginOptions<typeof import("react-native-ometria/plugin/build/index")["default"]>;
@@ -684,6 +750,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-permissions": ConfigPluginOptions<typeof import("react-native-permissions/dist/typescript/expo")["default"]>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "react-native-pose-detection": ConfigPluginOptions<typeof import("react-native-pose-detection/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "react-native-push-doctor": ConfigPluginOptions<typeof import("react-native-push-doctor/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "react-native-quick-crypto": ConfigPluginOptions<unknown>;
     "react-native-radar": ConfigPluginOptions<typeof import("react-native-radar/plugin/build/withRadar")["default"]>;
@@ -709,9 +777,13 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "react-native-sensitive-info": ConfigPluginOptions<unknown>;
     "react-native-share": ConfigPluginOptions<typeof import("react-native-share/plugin/build/index")["default"]>;
+    // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
+    "react-native-splash-motion": ConfigPluginOptions<typeof import("react-native-splash-motion/lib/plugin/index")["default"]>;
     // This package doesn't ship types for its config plugin:
     "react-native-splash-screen-newarch": ConfigPluginOptions<unknown>;
     "react-native-spotlight-search": ConfigPluginOptions<typeof import("react-native-spotlight-search/plugin/build/withSpotlight")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-spritestudio": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-ssl-manager": ConfigPluginOptions<unknown>;
     "react-native-stripe-apple-pay": ConfigPluginOptions<typeof import("react-native-stripe-apple-pay/lib/typescript/src/plugins/withStripe")["default"]>;
@@ -790,6 +862,7 @@ export interface ThirdPartyAutomatedPlugins {
     "Could not find a declaration file for module (implicitly has an 'any' type - no .d.ts shipped)",
     [
       "@appzung/expo-config-code-push",
+      "@axonpack/preview",
       "@beyondidentity/bi-sdk-react-native",
       "@cawrestler/react-native-duo",
       "@codemagic/react-native-patch",
@@ -809,20 +882,24 @@ export interface ThirdPartyAutomatedPlugins {
       "@hot-updater/react-native",
       "@huddle01/react-native-call-detection",
       "@hyoper/rn-location",
+      "@hzblj/kara-ui",
       "@isudaji/react-native-install-apk",
       "@kingstinct/react-native-activity-kit",
       "@luciq/react-native",
       "@mapsindoors/react-native-maps-indoors-google-maps",
       "@mapsindoors/react-native-maps-indoors-mapbox",
       "@mj-studio/react-native-naver-map",
+      "@moonetix/react-native-offerwall",
       "@naveen521kk/react-native-tokenizer",
       "@openreplay/react-native",
       "@orbital-systems/react-native-esp-idf-provisioning",
       "@poilabs-dev/analysis-sdk-plugin",
       "@poilabs-dev/navigation-sdk-plugin",
       "@poilabs-dev/vd-navigation-sdk-plugin",
+      "@rnmapbox/navigation",
       "@rollbird/react-native",
       "@rownd/react-native",
+      "@signops/react-native",
       "@siteed/audio-studio",
       "@siteed/expo-audio-studio",
       "@stonega/expo-google-signin",
@@ -852,6 +929,7 @@ export interface ThirdPartyAutomatedPlugins {
       "expo-native-alipay",
       "expo-native-wechat",
       "expo-numerator",
+      "expo-picture-in-picture",
       "expo-pod-pinner",
       "expo-react-native-freshchat",
       "expo-release-signing",
@@ -875,12 +953,14 @@ export interface ThirdPartyAutomatedPlugins {
       "onnxruntime-react-native",
       "pushy-expo-plugin",
       "react-native-adapty",
+      "react-native-alpr",
       "react-native-altitude-plugin",
       "react-native-android-widget",
       "react-native-appsflyer",
       "react-native-auto-skeleton",
       "react-native-beacon-kit",
       "react-native-blasted-image",
+      "react-native-cache-video",
       "react-native-candle",
       "react-native-capture-protection",
       "react-native-cloud-store",
@@ -896,12 +976,15 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-health-connect",
       "react-native-helios",
       "react-native-image-sequence-encoder",
+      "react-native-intune",
       "react-native-keys-next",
       "react-native-leap",
       "react-native-libsodium",
       "react-native-liquid-glassmorphism",
       "react-native-litert-lm",
+      "react-native-long-ping",
       "react-native-map-link",
+      "react-native-media-picker-kit",
       "react-native-moyasar-apple-pay",
       "react-native-navigation-mode",
       "react-native-nfc-locator",
@@ -917,6 +1000,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-notificare-push-ui",
       "react-native-notificare-scannables",
       "react-native-notify-kit",
+      "react-native-oauth-essentials",
       "react-native-package-checker",
       "react-native-rasterized-widgets",
       "react-native-render-lynx",
@@ -926,6 +1010,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-salesforce-chat-sdk",
       "react-native-savanitdev-thermal-printer",
       "react-native-splash-screen-newarch",
+      "react-native-spritestudio",
       "react-native-ssl-manager",
       "react-native-uaepass",
       "react-native-use-health-kit",
@@ -948,12 +1033,19 @@ export interface ThirdPartyAutomatedPlugins {
     "Package uses `exports` in `package.json`, which breaks this import",
     [
       "@b8safe/react-native-safe",
+      "@bunny.net/stream-react-native",
       "@calljmp/react-native",
       "@dbkable/react-native-speech-to-text",
       "@deeplinknow/react-native",
+      "@fourlyn/apple-foundation-models",
       "@grupalia/react-native-photo-picker",
       "@honeycombio/opentelemetry-react-native",
       "@huymobile/react-native-sms-retriever-nitro-module",
+      "@hzblj/expo-app-icons",
+      "@hzblj/expo-native-icons",
+      "@hzblj/expo-paypal",
+      "@hzblj/expo-speech",
+      "@hzblj/expo-translation",
       "@intercom/intercom-react-native",
       "@lightbase/rn-design-system",
       "@lugg/maps",
@@ -975,15 +1067,22 @@ export interface ThirdPartyAutomatedPlugins {
       "@react-native-swc/core",
       "@reclaimprotocol/inapp-rn-sdk",
       "@rnmapbox/maps",
+      "@solutionforest/android-health-connect",
       "@thoughtbot/react-native-social-auth",
       "@track-asia/trackasia-react-native",
+      "@use-voltra/android-client",
+      "@use-voltra/ios-client",
       "@vietmap/vietmap-gl-react-native",
       "apple-health",
+      "expo-app-functions",
       "expo-asset",
+      "expo-ble-kit",
+      "expo-brownfield",
       "expo-callkit-telecom",
       "expo-clear-keychain",
       "expo-file-system",
       "expo-font",
+      "expo-observe",
       "expo-quick-actions",
       "expo-reverse-tcp",
       "expo-sqlite",
@@ -993,6 +1092,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-attribution-token",
       "react-native-audio-recorder-player",
       "react-native-better-maps",
+      "react-native-bg-timer-plus",
       "react-native-bottom-tabs",
       "react-native-cloud-sync",
       "react-native-continued-task",
@@ -1002,6 +1102,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-embedded-httpd",
       "react-native-epson-escposprinter",
       "react-native-file-viewer-turbo",
+      "react-native-glyph-ocr",
       "react-native-google-auth",
       "react-native-haptic-feedback",
       "react-native-here-explore",
@@ -1015,6 +1116,8 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-object-capture",
       "react-native-orientation-director",
       "react-native-pose-detection",
+      "react-native-push-doctor",
+      "react-native-splash-motion",
       "react-native-tiktok",
       "react-native-tuner-engine",
       "react-native-turbo-preferences",
