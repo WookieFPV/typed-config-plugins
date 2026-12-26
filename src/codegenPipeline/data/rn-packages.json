@@ -21354,7 +21354,8 @@
     "origin": "gitHub",
     "types": {
       "path": "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet/plugin/build/withBottomSheet",
-      "valid": true,
+      "valid": false,
+      "error": "Cannot find module '@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet/plugin/build/withBottomSheet' or its corresponding type declarations.",
       "exportName": "default"
     }
   },
