@@ -6,8 +6,9 @@ import type { RnDep } from "../utils/types";
 // module retry) - the whole module type IS the plugin, so there's no property to index into.
 const line = (pkgName: string, importPath: string, name: string) =>
     name ? `"${pkgName}": ConfigPluginOptions<typeof import("${importPath}")["${name}"]>;` : `"${pkgName}": ConfigPluginOptions<typeof import("${importPath}")>;`;
-const linesUntyped = (pkgName: string) => ["// This package doesn't ship types for its config plugin:", `"${pkgName}": ConfigPluginOptions<unknown>;`];
+const linesUntyped = (pkgName: string, reason = "This package doesn't ship types for its config plugin") => [`// ${reason}:`, `"${pkgName}": ConfigPluginOptions<unknown>;`];
 
+const UNPUBLISHED_REASON = "This package was removed from npm";
 const PACKAGE_EXPORT_ERROR = "Package uses `exports` in `package.json`, which breaks this import";
 
 // Raw TS diagnostic messages embed package-specific paths (module specifier, absolute file path,
@@ -50,9 +51,14 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         return undefined;
     };
 
-    for (const { githubUrl, npmPkg, types } of packageList) {
+    for (const { githubUrl, npmPkg, types, unpublished } of packageList) {
         if (!npmPkg) {
             addError(githubUrl, "no npmPkg:");
+            continue;
+        }
+        if (unpublished) {
+            lines.push(...linesUntyped(npmPkg, UNPUBLISHED_REASON));
+            addError(npmPkg, UNPUBLISHED_REASON);
             continue;
         }
         const override = types?.override ?? {};

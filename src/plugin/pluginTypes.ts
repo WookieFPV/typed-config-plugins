@@ -125,7 +125,7 @@ export interface ThirdPartyAutomatedPlugins {
     "@iterable/expo-plugin": ConfigPluginOptions<typeof import("@iterable/expo-plugin/plugin/build/withIterable")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@journeyapps/react-native-quick-sqlite": ConfigPluginOptions<unknown>;
-    // This package doesn't ship types for its config plugin:
+    // This package was removed from npm:
     "@jt-technologies/expo-idnow": ConfigPluginOptions<unknown>;
     "@kesha-antonov/react-native-background-downloader": ConfigPluginOptions<typeof import("@kesha-antonov/react-native-background-downloader/plugin/build/index")["default"]>;
     "@kickstartcrew/expo-financekit": ConfigPluginOptions<typeof import("@kickstartcrew/expo-financekit/build/plugin")["default"]>;
@@ -240,7 +240,7 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "@siteed/expo-audio-studio": ConfigPluginOptions<unknown>;
     "@softwhere-uz/react-native-myid": ConfigPluginOptions<typeof import("@softwhere-uz/react-native-myid/plugin/build/index")["default"]>;
-    // This package doesn't ship types for its config plugin:
+    // This package was removed from npm:
     "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet": ConfigPluginOptions<unknown>;
     // @ts-expect-error [Package uses `exports` in `package.json`, which breaks this import]
     "@solutionforest/android-health-connect": ConfigPluginOptions<typeof import("@solutionforest/android-health-connect/plugin/build/index")["default"]>;
@@ -1141,7 +1141,12 @@ export interface ThirdPartyAutomatedPlugins {
   [
     "Cannot find module or its corresponding type declarations",
     [
-      "@journeyapps/react-native-quick-sqlite",
+      "@journeyapps/react-native-quick-sqlite"
+    ]
+  ],
+  [
+    "This package was removed from npm",
+    [
       "@jt-technologies/expo-idnow",
       "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet"
     ]

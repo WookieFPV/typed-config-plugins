@@ -11934,7 +11934,8 @@
       "valid": false,
       "error": "Cannot find module '@jt-technologies/expo-idnow/plugin/build/index' or its corresponding type declarations.",
       "exportName": "default"
-    }
+    },
+    "unpublished": true
   },
   {
     "githubUrl": "https://github.com/juanchos2018/testgo/tree/main/public/js",
@@ -22781,7 +22782,8 @@
       "valid": false,
       "error": "Cannot find module '@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet/plugin/build/withBottomSheet' or its corresponding type declarations.",
       "exportName": "default"
-    }
+    },
+    "unpublished": true
   },
   {
     "githubUrl": "https://github.com/solankiyogesh/react-native-nitro-image-colors",
