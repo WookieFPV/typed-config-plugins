@@ -21,6 +21,7 @@ const toRnDepPersist = (deps: RnDepPersist[]): RnDepPersist[] =>
         types: toPersistedTypes(pkg.types),
         ignore: pkg.ignore,
         unmaintained: pkg.unmaintained,
+        unpublished: pkg.unpublished,
     }));
 
 const filterPresets = {

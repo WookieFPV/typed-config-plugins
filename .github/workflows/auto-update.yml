@@ -56,3 +56,31 @@ jobs:
           labels: |
             automated
             config-plugins
+
+  # A scheduled run that fails notifies nobody, so keep one issue open for as long as it's broken.
+  report:
+    needs: update
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+
+    permissions:
+      issues: write
+
+    steps:
+      - name: Open, update or close the failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RESULT: ${{ needs.update.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TITLE: "Auto Update Plugins is failing"
+        run: |
+          issue=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title --jq '[.[] | select(.title == env.TITLE)][0].number // empty')
+          if [ "$RESULT" = "success" ]; then
+            if [ -n "$issue" ]; then gh issue close "$issue" --comment "Fixed: $RUN_URL"; fi
+          elif [ -n "$issue" ]; then
+            gh issue comment "$issue" --body "Failed again ($RESULT): $RUN_URL"
+          else
+            gh issue create --title "$TITLE" --body "The weekly plugin update did not finish ($RESULT): $RUN_URL"
+          fi

@@ -32,6 +32,7 @@ export type RnDep = BaseRnDep & {
     types?: TypePath;
     ignore?: boolean; // if true, ignore this package here
     origin?: "directory" | "gitHub";
+    unpublished?: boolean; // removed from npm - set in 5c_mark_unpublished.ts
 };
 
 type TypePath = {
@@ -46,7 +47,7 @@ type TypePath = {
     exportName?: string;
 };
 
-export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained">;
+export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained" | "unpublished">;
 
 /**
  * Result of resolving a GitHub URL to its npm package name (see `mapGetNpmPkg`).

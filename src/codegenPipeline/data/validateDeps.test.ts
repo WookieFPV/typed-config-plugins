@@ -2,7 +2,7 @@ import { describe, expect, it } from "bun:test";
 import { packageListFile } from "../storage/mainPackageList";
 import type { ConfigPluginOverrides, RnDep, RnDepPersist } from "../utils/types";
 
-const validKeys: Array<keyof RnDepPersist> = ["npmPkg", "githubUrl", "hasConfigPlugin", "types", "origin", "unmaintained"];
+const validKeys: Array<keyof RnDepPersist> = ["npmPkg", "githubUrl", "hasConfigPlugin", "types", "origin", "unmaintained", "unpublished"];
 const validTypeKeys: Array<keyof Exclude<RnDep["types"], undefined>> = ["path", "override", "error", "valid", "packageExport", "exportName"];
 const validTypeOverrideKeys: Array<keyof ConfigPluginOverrides> = ["path", "ignore", "alias", "name", "valid"];
 
