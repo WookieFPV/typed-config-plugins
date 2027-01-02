@@ -1,5 +1,6 @@
 import { describe, expect, it } from "bun:test";
 import path from "node:path";
+import { fixturePackage, PLUGIN_TYPES } from "../../searchTypes/__tests__/fixturePackage";
 import type { RnDepPersist } from "../../utils/types";
 import { checkValidity } from "../5_find_plugin_types";
 
@@ -36,12 +37,12 @@ describe("checkValidity", () => {
         expect(result.valid).toBe(false);
     });
 
-    it("treats a moduleNotFound result as valid when the path reaches past the package's exports map", () => {
-        // Mirrors the @react-native-firebase/* case: the recorded path was chosen specifically
-        // because a matching `.d.ts` was found on disk, so a resolution failure here is expected
-        // (exports-blocked), not a sign the type shape is actually wrong.
+    it("checks the file itself when the package's exports map blocks the import", () => {
+        const blocked = fixturePackage("check-blocked", { "plugin.d.ts": PLUGIN_TYPES, "untyped.js": "" }, { exports: { ".": "./index.js" } });
         const dep = baseDep({ path: "", valid: false });
-        expect(checkValidity(dep, fixture("doesNotExist"), true)).toEqual({ valid: true, exportName: "default" });
+        expect(checkValidity(dep, `${blocked}/plugin`, true)).toEqual({ valid: true, exportName: "default" });
+        expect(checkValidity(dep, `${blocked}/untyped`, true).valid).toBe(false);
+        expect(checkValidity(dep, `${blocked}/gone`, true).valid).toBe(false);
     });
 
     it("still flags a genuine shape mismatch even when packageExport is true", () => {

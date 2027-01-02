@@ -1,6 +1,5 @@
 import { computePackageExportFlag } from "../searchTypes/computePackageExportFlag";
-import { isExpectedExportsBlock } from "../searchTypes/isExpectedExportsBlock";
-import { verifyExportType } from "../searchTypes/verifyExportType";
+import { verifyPluginPath } from "../searchTypes/verifyPluginPath";
 import { packageListFile } from "../storage/mainPackageList";
 import { stepLogger } from "../utils/logger";
 import type { RnDepPersist } from "../utils/types";
@@ -26,22 +25,12 @@ export const revalidate = (dep: RnDepPersist): RnDepPersist => {
     // against a hardcoded "default" would wrongly flip a still-valid `export =` package to invalid
     // on every subsequent run.
     const exportName = types.override?.name ?? types.exportName ?? "default";
-    const result = verifyExportType(effectivePath, exportName || null);
-
     // `packageExport` is only computed once, when a path is first discovered (step 5). Re-derive
     // it here too, so a package that adds/tightens `exports` in a *later* release - after its path
     // was already resolved and recorded - still gets flagged, instead of codegen silently emitting
     // an unsuppressed (and now permanently broken) import for it.
     const packageExport = computePackageExportFlag(dep.npmPkg, effectivePath);
-
-    // A path that reaches past what the package's `exports` map allows (`packageExport: true`) is
-    // *expected* to fail resolution this way - it was chosen because a matching `.d.ts` was found
-    // on disk (see `findBestConfigPluginTypePathCombined`), so treat it as valid rather than
-    // demoting a genuinely-typed package to `unknown`.
-    if (isExpectedExportsBlock(result, packageExport)) {
-        if (types.valid === true && !types.error && packageExport === types.packageExport) return dep;
-        return { ...dep, types: { ...types, packageExport, valid: true, error: undefined } };
-    }
+    const result = verifyPluginPath(effectivePath, exportName || null, packageExport);
 
     // A missing module on a package that isn't installed is often just
     // this run's `bun i` failing to fetch an optional dependency (registry hiccup, rate limit,
@@ -49,10 +38,7 @@ export const revalidate = (dep: RnDepPersist): RnDepPersist => {
     // Don't let that flip valid -> invalid, and don't let it churn the recorded error message on
     // an already-invalid entry either. If the package IS installed, the file really moved or was
     // dropped, and nothing else would notice: `tsc` doesn't check the generated `.d.ts`.
-    if (!result.valid && result.moduleNotFound && !isInstalled(dep.npmPkg)) {
-        if (packageExport === types.packageExport) return dep;
-        return { ...dep, types: { ...types, packageExport } };
-    }
+    if (!result.valid && result.moduleNotFound && !isInstalled(dep.npmPkg)) return dep;
 
     if (result.valid === types.valid && (result.valid || result.error === types.error) && packageExport === types.packageExport) return dep;
 
@@ -63,6 +49,8 @@ export const revalidate = (dep: RnDepPersist): RnDepPersist => {
             packageExport,
             valid: result.valid,
             error: result.valid ? undefined : result.error,
+            // Users of older versions still have the types there.
+            previousPath: types.valid && !result.valid ? effectivePath : types.previousPath,
         },
     };
 };

@@ -17,6 +17,11 @@ describe("rediscover", () => {
         expect((await rediscover(dep({ path: "example/old", valid: true, packageExport: true }), findsNew)).types?.path).toBe("example/new");
     });
 
+    it("replaces a broken path even if the new one is blocked, and keeps the one that worked last", async () => {
+        const broken = dep({ path: "example/old", valid: false, previousPath: "example/worked" });
+        expect((await rediscover(broken, finds({ path: "example/new", valid: true, packageExport: true }))).types).toMatchObject({ path: "example/new", previousPath: "example/worked" });
+    });
+
     it("drops a pinned path that broke, but keeps the rest of the override", async () => {
         const result = await rediscover(dep({ path: "example/old", valid: false, override: { path: "example/pinned", name: "withExample", alias: ["example/expo"] } }), findsNew);
         expect(result.types?.override).toEqual({ name: "withExample", alias: ["example/expo"] });

@@ -6,4 +6,6 @@ export default defineConfig({
     clean: true,
     dts: true,
     splitting: false,
+    // Plugins imported by their location, see `importByLocation`
+    external: [/^\.\.\/\.\.\//],
 });

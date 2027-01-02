@@ -36,6 +36,12 @@ describe("FirstPluginOptions", () => {
         accept<FirstPluginOptions<[Unresolved["default"], Helper]>>({ a: 1 });
     });
 
+    it("understands functions that create the plugin", () => {
+        accept<FirstPluginOptions<[{ default: (name: string) => ConfigPlugin<Options> }]>>({ a: "" });
+        // @ts-expect-error wrong type
+        accept<FirstPluginOptions<[{ default: (name: string) => ConfigPlugin<Options> }]>>({ a: 1 });
+    });
+
     it("accepts anything if nothing has types", () => {
         accept<FirstPluginOptions<[Unresolved["default"], Unresolved]>>({ a: 1 }, "b");
     });

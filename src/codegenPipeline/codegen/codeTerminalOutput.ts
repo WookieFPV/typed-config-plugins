@@ -1,17 +1,25 @@
-import { sortBy, uniqBy } from "es-toolkit/array";
+import { sortBy, uniq, uniqBy } from "es-toolkit/array";
+import { importByLocation } from "../searchTypes/verifyPluginPath";
 import { packageListFile } from "../storage/mainPackageList";
 import type { RnDep } from "../utils/types";
 
 // `name` empty means the module uses `export = ConfigPlugin<...>` (see `checkValidity`'s bare
 // module retry) - the whole module type IS the plugin, so there's no property to index into.
-const line = (pkgName: string, importPath: string, name: string, { publicEntries = [], previousPath }: Partial<NonNullable<RnDep["types"]>> = {}) => {
+// `importPath` is missing if the latest version has no types, then only the fallbacks are left.
+const line = (pkgName: string, importPath: string | undefined, name: string, types: RnDep["types"]) => {
     const pluginAt = (path: string) => `typeof import("${path}")${name ? `["${name}"]` : ""}`;
-    const fallbacks = [...publicEntries.map((entry) => `typeof import("${entry}")`), ...(previousPath ? [pluginAt(previousPath)] : [])];
-    if (!fallbacks.length) return `"${pkgName}": ConfigPluginOptions<${pluginAt(importPath)}>;`;
-    return `"${pkgName}": FirstPluginOptions<[${[pluginAt(importPath), ...fallbacks].join(", ")}]>;`;
+    const plugins = [
+        importPath && pluginAt(importPath),
+        ...(types?.publicEntries ?? []).map((entry) => `typeof import("${entry}")`),
+        importPath && types?.packageExport && pluginAt(importByLocation(importPath)),
+        types?.previousPath && pluginAt(types.previousPath),
+    ];
+    return `"${pkgName}": FirstPluginOptions<[${uniq(plugins.filter(Boolean)).join(", ")}]>;`;
 };
 const linesUntyped = (pkgName: string, reason = "This package doesn't ship types for its config plugin") => [`// ${reason}:`, `"${pkgName}": ConfigPluginOptions<unknown>;`];
 
+const REMOVED_REASON = "The latest version has no config plugin";
+const TYPES_DROPPED_REASON = "The latest version has no types for its config plugin, but older ones do";
 const UNPUBLISHED_REASON = "This package was removed from npm";
 const PACKAGE_EXPORT_ERROR = "Package uses `exports` in `package.json`, which breaks this import";
 
@@ -21,10 +29,7 @@ const PACKAGE_EXPORT_ERROR = "Package uses `exports` in `package.json`, which br
 // each known diagnostic shape back to its category so packages failing identically group together,
 // the same way the hand-written `PACKAGE_EXPORT_ERROR` message already does.
 const TS_ERROR_CATEGORIES: Array<[RegExp, string]> = [
-    [
-        /^Could not find a declaration file for module '.*'\. '.*' implicitly has an 'any' type\. {3}Try `npm i --save-dev @types\/.*` if it exists or add a new declaration \(\.d\.ts\) file containing `declare module '.*';`$/,
-        "Could not find a declaration file for module (implicitly has an 'any' type - no .d.ts shipped)",
-    ],
+    [/^Could not find a declaration file for module '.*'\. '.*' implicitly has an 'any' type\./, "Could not find a declaration file for module (implicitly has an 'any' type - no .d.ts shipped)"],
     [/^Property '.*' does not exist on type 'typeof import\(.*\)'\.$/, "Property does not exist on module's type (no matching export)"],
     [/^Cannot find module '.*' or its corresponding type declarations\.$/, "Cannot find module or its corresponding type declarations"],
 ];
@@ -54,7 +59,7 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         return undefined;
     };
 
-    for (const { githubUrl, npmPkg, types, unpublished } of packageList) {
+    for (const { githubUrl, npmPkg, types, unpublished, pluginRemoved } of packageList) {
         if (!npmPkg) {
             addError(githubUrl, "no npmPkg:");
             continue;
@@ -70,17 +75,21 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         if (types?.path && override.path === types.path) addError(npmPkg, "Redundant path override");
         if (types?.valid && override.ignore && !types.packageExport) addError(npmPkg, "Redundant ignore override");
 
-        if ((!override.path && types?.error) || !path) {
-            lines.push(...linesUntyped(npmPkg));
-            addError(npmPkg, types?.error ? normalizeTsError(types.error) : "unknown Error");
+        const isBroken = (!override.path && types?.error) || !path;
+        if (pluginRemoved) addError(npmPkg, REMOVED_REASON);
+        else if (isBroken) addError(npmPkg, types?.error ? normalizeTsError(types.error) : "unknown Error");
+
+        if (isBroken && !types?.previousPath) {
+            lines.push(...linesUntyped(npmPkg, pluginRemoved ? REMOVED_REASON : undefined));
             continue;
         }
 
         const exportName = override.name ?? types?.exportName ?? "default";
-        const comment = problemComment(types, npmPkg);
+        const brokenReason = pluginRemoved ? REMOVED_REASON : TYPES_DROPPED_REASON;
+        const comment = isBroken || pluginRemoved ? `// ${brokenReason}:` : problemComment(types, npmPkg);
         for (const name of [npmPkg, ...(override.alias ?? [])]) {
             if (comment) lines.push(comment);
-            lines.push(line(name, path, exportName, types));
+            lines.push(line(name, isBroken ? undefined : path, exportName, types));
         }
     }
 

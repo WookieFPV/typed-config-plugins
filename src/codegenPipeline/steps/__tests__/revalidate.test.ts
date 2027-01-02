@@ -22,7 +22,12 @@ describe("revalidate", () => {
 
     it("downgrades an entry when the package is installed but its type file is gone", () => {
         const dep = { ...baseDep({ path: "resolve/doesNotExist", valid: true }), npmPkg: "resolve" };
-        expect(revalidate(dep).types?.valid).toBe(false);
+        expect(revalidate(dep).types).toMatchObject({ valid: false, previousPath: "resolve/doesNotExist" });
+    });
+
+    it("keeps the path that worked last while an entry stays broken", () => {
+        const dep = { ...baseDep({ path: "resolve/gone", valid: false, error: "old error", previousPath: "resolve/worked" }), npmPkg: "resolve" };
+        expect(revalidate(dep).types?.previousPath).toBe("resolve/worked");
     });
 
     it("downgrades a previously-valid entry to invalid on a confirmed shape mismatch", () => {
