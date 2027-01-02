@@ -1220,7 +1220,8 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-video": FirstPluginOptions<[typeof import("react-native-video/lib/expo-plugins/withRNVideo")["default"]]>;
     // The latest version has no config plugin:
     "react-native-vision-camera": FirstPluginOptions<[typeof import("react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera")["default"]]>;
-    "react-native-vlc-media-player": FirstPluginOptions<[typeof import("instabug-reactnative/plugin/src/index.ts")["default"]]>;
+    // This package doesn't ship types for its config plugin:
+    "react-native-vlc-media-player": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-voice-activator": FirstPluginOptions<
         [
@@ -1451,6 +1452,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-uaepass",
       "react-native-use-health-kit",
       "react-native-use-qili",
+      "react-native-vlc-media-player",
       "react-native-webassembly",
       "react-native-webp-format",
       "react-native-yoco",

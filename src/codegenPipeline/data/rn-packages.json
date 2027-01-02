@@ -19909,12 +19909,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "valid": true,
-      "override": {
-        "path": "instabug-reactnative/plugin/src/index.ts"
-      },
+      "valid": false,
       "path": "react-native-vlc-media-player/expo/withVlcMediaPlayer",
-      "exportName": "default"
+      "exportName": "default",
+      "error": "Could not find a declaration file for module 'react-native-vlc-media-player/expo/withVlcMediaPlayer'. 'node_modules/react-native-vlc-media-player/expo/withVlcMediaPlayer.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-vlc-media-player` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-vlc-media-player/expo/withVlcMediaPlayer';`"
     }
   },
   {

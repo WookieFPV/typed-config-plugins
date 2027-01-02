@@ -21,8 +21,8 @@ These config plugins are recognized out of the box — install the package, star
 
 | What you get | Plugins |
 | --- | ---: |
-| Autocomplete for the plugin name _and_ its options | 350 |
-| Autocomplete for the plugin name only[^1] | 215 |
+| Autocomplete for the plugin name _and_ its options | 349 |
+| Autocomplete for the plugin name only[^1] | 216 |
 | **Total** | **565** |
 
 <!-- coverage:end -->
