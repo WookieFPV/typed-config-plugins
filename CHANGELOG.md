@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.7
+
+### Patch Changes
+
+- 59952d8: update config plugin definitions: adds more than 70 plugins and removes `expo-cdnbye`, which is no longer on npm
+
 ## 0.5.6
 
 ### Patch Changes
