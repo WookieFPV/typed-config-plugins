@@ -1,10 +1,8 @@
 name: ci
 
 on:
+  # No push trigger: it would repeat every pull request run, and release.yml already checks main.
   pull_request:
-  push:
-    branches:
-      - "**"
   workflow_dispatch: # Started by auto-update.yml for its pull request
 
 permissions:
