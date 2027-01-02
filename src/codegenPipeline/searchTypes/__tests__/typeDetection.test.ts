@@ -54,7 +54,7 @@ describe("typeDetection", () => {
             // @react-native-firebase/app's `exports` map only whitelists `./app.plugin.js`, with no
             // `types` condition - it resolves, but TypeScript can't derive a type for it. Its real
             // implementation at `plugin/build/index` (which does ship a `.d.ts`) isn't externally
-            // importable, so this path only works with the `@ts-expect-error [exports]` suppression -
+            // importable, so its import does not resolve inside this repo -
             // still strictly better than discarding real types in favor of `unknown`.
             expect(findBestConfigPluginTypePathCombined("@react-native-firebase/app")).resolves.toEqual("@react-native-firebase/app/plugin/build/index");
         });
