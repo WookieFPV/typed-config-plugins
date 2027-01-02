@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - "**"
+  workflow_dispatch: # Started by auto-update.yml for its pull request
 
 permissions:
   contents: read
@@ -18,11 +19,17 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
+
+      # Has to run before the install, afterwards such a command could already be in use.
+      - name: Check that no plugin replaces a command
+        run: bun run check:commands
 
       - name: Install dependencies
         # No install scripts: nothing here needs them, and some download binaries from flaky servers.

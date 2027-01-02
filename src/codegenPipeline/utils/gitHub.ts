@@ -7,8 +7,14 @@ export const githubHeaders = (): { headers: Record<string, string> } => {
     return { headers: { Authorization: `Bearer ${token}` } };
 };
 
+const GITHUB_REPO = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)$/;
+
+// Repo URLs come from third-party lists, and requests to the resulting URL carry our token. So the
+// host is fixed here and never taken from the input.
 export const apiUrl = (githubUrl: string, fileName: string, path: string | undefined = ""): string => {
-    return `${githubUrl.replace("github.com", "api.github.com/repos")}/contents/${path}${fileName}`;
+    const repo = GITHUB_REPO.exec(githubUrl)?.[1];
+    if (!repo) throw new Error(`Not a GitHub repository URL: ${githubUrl}`);
+    return `https://api.github.com/repos/${repo}/contents/${path}${fileName}`;
 };
 
 // GitHub occasionally answers a valid, authenticated request with a transient
@@ -23,11 +29,6 @@ const isTransientStatus = (status: number) => status === 401 || status === 403 |
 export const repoHasFile = async (githubUrl: string, fileName: string, path: string | undefined, retries = 3): Promise<FileProbeResult> => {
     const init = githubHeaders();
     const url = apiUrl(githubUrl, fileName, path);
-
-    // A malformed `githubUrl` (e.g. not actually a github.com URL) makes `url` an invalid URL,
-    // which `fetch` would reject deterministically on every attempt - fail fast instead of
-    // burning retries/backoff on something retrying can never fix.
-    if (!URL.canParse(url)) return { hasFile: `invalid URL: ${url}`, url };
 
     return probeFile(
         url,

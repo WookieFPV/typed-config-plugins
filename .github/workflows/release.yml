@@ -6,16 +6,53 @@ on:
       - main
 
 permissions:
-  contents: write
-  pull-requests: write
-  id-token: write
+  contents: read
 
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
 jobs:
+  # Installs several hundred third-party plugins to check the types against, so this job must never
+  # get write access or anything that could publish.
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CI: true
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      # Has to run before the install, afterwards such a command could already be in use.
+      - name: Check that no plugin replaces a command
+        run: bun run check:commands
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile --ignore-scripts
+
+      - name: Run typecheck
+        run: bun run typecheck
+
+      - name: Run lint
+        run: bun run lint:CI
+
+      - name: Run tests
+        run: bun test
+
   release:
+    needs: validate
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      id-token: write
     env:
       CI: true
       NPM_CONFIG_PROVENANCE: true
@@ -35,16 +72,11 @@ jobs:
         uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
+          no-cache: true # Jobs that install plugins can write to the cache.
 
+      # Only our own tools, no plugins. The build doesn't need them.
       - name: Install dependencies
-        # No install scripts: nothing here needs them, and some download binaries from flaky servers.
-        run: bun install --frozen-lockfile --ignore-scripts
-
-      - name: Run typecheck
-        run: bun run typecheck
-
-      - name: Run lint
-        run: bun run lint:CI
+        run: bun install --frozen-lockfile --filter './' --ignore-scripts
 
       - name: Run build
         run: bun run build
@@ -56,3 +88,6 @@ jobs:
           pr-title: "chore: release"
           version-script: bun run version-packages
           publish-script: bun run release
+        env:
+          # Skips `prepublishOnly`: its checks need the plugins and already ran in `validate`.
+          NPM_CONFIG_IGNORE_SCRIPTS: true
