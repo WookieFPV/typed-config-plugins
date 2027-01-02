@@ -28,6 +28,8 @@ export interface ThirdPartyAutomatedPlugins {
     "@batch.com/react-native-plugin": ConfigPluginOptions<typeof import("@batch.com/react-native-plugin/plugin/build/withReactNativeBatch")["default"]>;
     // This package doesn't ship types for its config plugin:
     "@beyondidentity/bi-sdk-react-native": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
+    "@bipopush/react-native": ConfigPluginOptions<unknown>;
     "@bitdrift/react-native": ConfigPluginOptions<typeof import("@bitdrift/react-native/typescript/packages/react-native/src/plugin/withBitdrift.d.ts")["default"]>;
     "@bittingz/expo-widgets": ConfigPluginOptions<typeof import("@bittingz/expo-widgets/plugin/build/index")["default"]>;
     "@bpm-sekeh/expo-local-authentication": ConfigPluginOptions<typeof import("@bpm-sekeh/expo-local-authentication/plugin/build/withLocalAuthentication")["default"]>;
@@ -137,6 +139,8 @@ export interface ThirdPartyAutomatedPlugins {
     "@journeyapps/react-native-quick-sqlite": ConfigPluginOptions<unknown>;
     // This package was removed from npm:
     "@jt-technologies/expo-idnow": ConfigPluginOptions<unknown>;
+    // This package doesn't ship types for its config plugin:
+    "@kantiai/react-native-kanti-tts": ConfigPluginOptions<unknown>;
     "@kesha-antonov/react-native-background-downloader": ConfigPluginOptions<typeof import("@kesha-antonov/react-native-background-downloader/plugin/build/index")["default"]>;
     "@kickstartcrew/expo-financekit": ConfigPluginOptions<typeof import("@kickstartcrew/expo-financekit/build/plugin")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -239,6 +243,8 @@ export interface ThirdPartyAutomatedPlugins {
     "@react-native-tvos/config-tv": ConfigPluginOptions<typeof import("@react-native-tvos/config-tv/build/withTV")["default"]>;
     "@react-native-voice/voice": ConfigPluginOptions<typeof import("@react-native-voice/voice/plugin/build/withVoice")["default"]>;
     "@reactvision/react-viro": ConfigPluginOptions<typeof import("@reactvision/react-viro/dist/plugins/withViro")["default"]>;
+    // This package doesn't ship types for its config plugin:
+    "@reactvision/react-viro-onnx": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@reclaimprotocol/inapp-rn-sdk": FirstPluginOptions<[typeof import("@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index")["default"], typeof import("@reclaimprotocol/inapp-rn-sdk/app.plugin.js")]>;
     // Package uses `exports` in `package.json`, which breaks this import:
@@ -909,6 +915,8 @@ export interface ThirdPartyAutomatedPlugins {
     test12321test: ConfigPluginOptions<typeof import("test12321test/plugin/build/index")["default"]>;
     "testflight-dev-deploy": ConfigPluginOptions<typeof import("testflight-dev-deploy/build/index")["default"]>;
     // Package uses `exports` in `package.json`, which breaks this import:
+    "tinyasr.rn": ConfigPluginOptions<typeof import("tinyasr.rn/app.plugin")["default"]>;
+    // Package uses `exports` in `package.json`, which breaks this import:
     "unified-ble-manager": FirstPluginOptions<[typeof import("unified-ble-manager/plugin/build/withBLE")["default"], typeof import("unified-ble-manager/expo"), typeof import("unified-ble-manager/app.plugin.js")]>;
     "vibes-react-native-expo": ConfigPluginOptions<typeof import("vibes-react-native-expo/plugin/build/index")["default"]>;
     // This package doesn't ship types for its config plugin:
@@ -930,6 +938,7 @@ export interface ThirdPartyAutomatedPlugins {
       "@appzung/expo-config-code-push",
       "@axonpack/preview",
       "@beyondidentity/bi-sdk-react-native",
+      "@bipopush/react-native",
       "@cawrestler/react-native-duo",
       "@codemagic/react-native-patch",
       "@corasan/image-compressor",
@@ -950,6 +959,7 @@ export interface ThirdPartyAutomatedPlugins {
       "@hyoper/rn-location",
       "@hzblj/kara-ui",
       "@isudaji/react-native-install-apk",
+      "@kantiai/react-native-kanti-tts",
       "@kingstinct/react-native-activity-kit",
       "@luciq/react-native",
       "@mapsindoors/react-native-maps-indoors-google-maps",
@@ -962,6 +972,7 @@ export interface ThirdPartyAutomatedPlugins {
       "@poilabs-dev/analysis-sdk-plugin",
       "@poilabs-dev/navigation-sdk-plugin",
       "@poilabs-dev/vd-navigation-sdk-plugin",
+      "@reactvision/react-viro-onnx",
       "@rnmapbox/navigation",
       "@rollbird/react-native",
       "@rownd/react-native",
@@ -975,7 +986,6 @@ export interface ThirdPartyAutomatedPlugins {
       "@vonovak/react-native-theme-control",
       "@xmartlabs/react-native-line",
       "@youssefhenna/expo-enode-link-sdk",
-      "@youssefhenna/expo-mapbox-navigation",
       "app-icon-badge",
       "dojah-kyc-sdk-react-expo",
       "expo-applovin-ads",
@@ -1189,6 +1199,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-turbo-preferences",
       "react-native-voice-activator",
       "rn-mlkit-ocr",
+      "tinyasr.rn",
       "unified-ble-manager"
     ]
   ],
@@ -1207,7 +1218,8 @@ export interface ThirdPartyAutomatedPlugins {
   [
     "Cannot find module or its corresponding type declarations",
     [
-      "@journeyapps/react-native-quick-sqlite"
+      "@journeyapps/react-native-quick-sqlite",
+      "@youssefhenna/expo-mapbox-navigation"
     ]
   ],
   [
