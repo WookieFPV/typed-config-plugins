@@ -8,7 +8,7 @@ import type { RnDepPersist } from "../utils/types";
 
 const { logger, step } = stepLogger("Mark Unpublished Packages");
 
-const isInstalled = (npmPkg: string) => existsSync(path.join("node_modules", npmPkg, "package.json"));
+export const isInstalled = (npmPkg: string) => existsSync(path.join("node_modules", npmPkg, "package.json"));
 
 // A package that was removed from npm can't be installed anymore, so importing its types breaks
 // `tsc` for the whole generated file. Codegen emits `unknown` for packages flagged here.
