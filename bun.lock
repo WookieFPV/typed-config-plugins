@@ -628,7 +628,7 @@
         "wanikani": "1.1.0",
         "webengage-expo-push": "0.0.1",
         "widget-watchos-expo-plugin": "1.0.0",
-        "with-react-native-tcp-socket": "1.1.0",
+        "with-react-native-tcp-socket": "1.1.1",
         "with-rn-bluetooth-classic": "1.0.5",
         "with-rn-contacts": "0.1.0",
         "with-rn-image-crop-picker": "0.2.0",
@@ -7474,7 +7474,7 @@
 
     "win-release": ["win-release@1.1.1", "", { "dependencies": { "semver": "^5.0.1" } }, "sha512-iCRnKVvGxOQdsKhcQId2PXV1vV3J/sDPXKA4Oe9+Eti2nb2ESEsYHRYls/UjoUW3bIc5ZDO8dTH50A/5iVN+bw=="],
 
-    "with-react-native-tcp-socket": ["with-react-native-tcp-socket@1.1.0", "", { "dependencies": { "semver": "^7.6.3" }, "peerDependencies": { "expo": ">=50.0.0" } }, "sha512-FCRc55yuv1lmFOhtlhA+9A59VJewWMHTYNQjAu/+7r6BE0/j+BHI0zym+GWFTOjTSzRDBJ1szrWyouHFOmSV6w=="],
+    "with-react-native-tcp-socket": ["with-react-native-tcp-socket@1.1.1", "", { "dependencies": { "semver": "^7.6.3" }, "peerDependencies": { "expo": ">=50.0.0" } }, "sha512-xL8O7LYIVK7UGwaSTSMdNIsgQR3c+fg3XU+yhE72mXouha8sPA9dH1oyIuymAuEBXpyfCK5GVsrPAgujPCWazg=="],
 
     "with-rn-bluetooth-classic": ["with-rn-bluetooth-classic@1.0.5", "", { "dependencies": { "@expo/config-plugins": "^3.0.8" } }, "sha512-+sNT3Da2WoNvIZUj371R9wL5vd6u3tF8Oajy1DoO+nt3vPYWSmhqAE9uS39hlfONuFDq9LNoi/1Mc7hu73F+zA=="],
 
