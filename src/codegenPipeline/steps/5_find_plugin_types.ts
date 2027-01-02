@@ -1,8 +1,7 @@
 import { mapAsync } from "es-toolkit/array";
 import { computePackageExportFlag } from "../searchTypes/computePackageExportFlag";
 import { findBestConfigPluginTypePathCombined } from "../searchTypes/findPluginTypePathCombined";
-import { isExpectedExportsBlock } from "../searchTypes/isExpectedExportsBlock";
-import { verifyExportType } from "../searchTypes/verifyExportType";
+import { verifyPluginPath } from "../searchTypes/verifyPluginPath";
 import { packageListFile } from "../storage/mainPackageList";
 import { stepLogger } from "../utils/logger";
 import { normalizeErrorPaths } from "../utils/normalizeErrorPaths";
@@ -25,15 +24,15 @@ export const checkValidity = (dep: RnDepPersist, typePath: string, packageExport
 
     const effectivePath = dep?.types?.override?.path ?? typePath;
     const exportName = overrideName ?? "default";
-    const result = verifyExportType(effectivePath, exportName);
-    if (result.valid || isExpectedExportsBlock(result, packageExport)) return { valid: true, exportName };
+    const result = verifyPluginPath(effectivePath, exportName, packageExport);
+    if (result.valid) return { valid: true, exportName };
 
     // Some packages declare their plugin via `export = ConfigPlugin<...>` instead of a `default`
     // export (e.g. `expo-gradle-jvmargs`) - `["default"]` never resolves for those, so retry
     // against the bare module type before giving up. Skipped when a human pinned an explicit
     // export name - that pin is authoritative, not something to second-guess.
     if (overrideName === undefined) {
-        const bareResult = verifyExportType(effectivePath, null);
+        const bareResult = verifyPluginPath(effectivePath, null, packageExport);
         if (bareResult.valid) return { valid: true, exportName: "" };
     }
 
@@ -99,9 +98,11 @@ export const rediscover = async (dep: RnDepPersist, search: (dep: RnDepPersist) 
     const { path: _path, ...rest } = types.override ?? {};
     const override = Object.keys(rest).length ? rest : undefined;
     const found = await search({ ...dep, types: { ...types, override } });
-    if (!found.types?.valid || found.types.packageExport) return dep;
+    if (!found.types?.valid) return dep;
+    // A blocked path only works for some users, so it can replace a broken one, but not another blocked one.
+    if (found.types.packageExport && types.valid) return dep;
 
-    const previousPath = types.override?.path ?? types.path;
+    const previousPath = (!types.valid && types.previousPath) || (types.override?.path ?? types.path);
     return previousPath === found.types.path ? found : { ...found, types: { ...found.types, previousPath } };
 };
 

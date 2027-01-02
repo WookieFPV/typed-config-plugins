@@ -2505,8 +2505,10 @@
       "path": "@batch.com/react-native-plugin/plugin/build/withReactNativeBatch",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module '@batch.com/react-native-plugin/plugin/build/withReactNativeBatch' or its corresponding type declarations."
-    }
+      "error": "Cannot find module '@batch.com/react-native-plugin/plugin/build/withReactNativeBatch' or its corresponding type declarations.",
+      "previousPath": "@batch.com/react-native-plugin/plugin/build/withReactNativeBatch"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/batuhantnk/map_ar/tree/main/viro-main",
@@ -2602,10 +2604,12 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "react-native-credentials-manager/app.plugin",
       "packageExport": true,
-      "exportName": "default"
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-credentials-manager/app.plugin'. 'node_modules/react-native-credentials-manager/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-credentials-manager/app.plugin"
     }
   },
   {
@@ -3510,9 +3514,11 @@
     "types": {
       "path": "@use-voltra/android-client/expo-plugin/build/types/types",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["@use-voltra/android-client/app.plugin"]
+      "publicEntries": ["@use-voltra/android-client/app.plugin"],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/@use-voltra/android-client/expo-plugin/build/types/types\")'.",
+      "previousPath": "@use-voltra/android-client/expo-plugin/build/types/types"
     }
   },
   {
@@ -3529,9 +3535,11 @@
     "types": {
       "path": "@use-voltra/ios-client/expo-plugin/build/types/types",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["@use-voltra/ios-client/app.plugin"]
+      "publicEntries": ["@use-voltra/ios-client/app.plugin"],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/@use-voltra/ios-client/expo-plugin/build/types/types\")'.",
+      "previousPath": "@use-voltra/ios-client/expo-plugin/build/types/types"
     }
   },
   {
@@ -4794,9 +4802,11 @@
     "types": {
       "path": "@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["@novastera-oss/rn-google-signin/app.plugin.js"]
+      "publicEntries": ["@novastera-oss/rn-google-signin/app.plugin.js"],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn\")'.",
+      "previousPath": "@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn"
     }
   },
   {
@@ -5020,7 +5030,8 @@
       "valid": false,
       "exportName": "default",
       "error": "Cannot find module '@siteed/expo-audio-studio/app.plugin' or its corresponding type declarations."
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/deeeed/expo-audio-stream/tree/main/packages/expo-audio-ui",
@@ -5120,9 +5131,11 @@
     "types": {
       "path": "react-native-tuner-engine/app.plugin",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["react-native-tuner-engine/app.plugin.js"]
+      "publicEntries": ["react-native-tuner-engine/app.plugin.js"],
+      "error": "Could not find a declaration file for module '../../react-native-tuner-engine/app.plugin'. 'node_modules/react-native-tuner-engine/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-tuner-engine/app.plugin"
     }
   },
   {
@@ -5624,7 +5637,8 @@
         "ignore": true
       },
       "packageExport": true
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/doomsower/react-native-modal-popover",
@@ -6730,9 +6744,6 @@
     "types": {
       "path": "expo-asset/plugin/build/withAssets",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
       "publicEntries": ["expo-asset/plugin", "expo-asset/app.plugin"]
     }
@@ -6966,9 +6977,6 @@
     "types": {
       "path": "expo-font/plugin/build/withFonts",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
       "publicEntries": ["expo-font/plugin", "expo-font/app.plugin"]
     }
@@ -7304,9 +7312,6 @@
     "types": {
       "path": "expo-sqlite/plugin/build/withSQLite",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
       "publicEntries": ["expo-sqlite/plugin", "expo-sqlite/app.plugin.js"]
     }
@@ -8004,9 +8009,11 @@
     "types": {
       "path": "react-native-nitro-wakeword/app.plugin",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["react-native-nitro-wakeword/app.plugin.js"]
+      "publicEntries": ["react-native-nitro-wakeword/app.plugin.js"],
+      "error": "Could not find a declaration file for module '../../react-native-nitro-wakeword/app.plugin'. 'node_modules/react-native-nitro-wakeword/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-nitro-wakeword/app.plugin"
     }
   },
   {
@@ -9078,13 +9085,12 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "react-native-orientation-director/plugin/build/index",
+      "path": "react-native-orientation-director/lib/plugin/index",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
-      "publicEntries": ["react-native-orientation-director/app.plugin.js"]
+      "publicEntries": ["react-native-orientation-director/app.plugin.js"],
+      "previousPath": "react-native-orientation-director/plugin/build/index",
+      "exportName": "default"
     }
   },
   {
@@ -9160,9 +9166,11 @@
     "types": {
       "path": "react-native-better-maps/plugin/build/ios",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["react-native-better-maps/app.plugin.js"]
+      "publicEntries": ["react-native-better-maps/app.plugin.js"],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/react-native-better-maps/plugin/build/ios\")'.",
+      "previousPath": "react-native-better-maps/plugin/build/ios"
     }
   },
   {
@@ -9410,11 +9418,14 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "@hot-updater/react-native/app.plugin.js",
       "exportName": "default",
-      "packageExport": true
-    }
+      "packageExport": true,
+      "error": "Cannot find module '../../@hot-updater/react-native/app.plugin.js' or its corresponding type declarations.",
+      "previousPath": "@hot-updater/react-native/app.plugin.js"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/grupalia/react-native-photo-picker",
@@ -9424,8 +9435,10 @@
     "types": {
       "path": "@grupalia/react-native-photo-picker/app.plugin",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../@grupalia/react-native-photo-picker/app.plugin'. 'node_modules/@grupalia/react-native-photo-picker/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "@grupalia/react-native-photo-picker/app.plugin"
     }
   },
   {
@@ -9633,8 +9646,10 @@
     "types": {
       "path": "react-native-turbo-preferences/plugin/withTurboPreferences",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-turbo-preferences/plugin/withTurboPreferences'. 'node_modules/react-native-turbo-preferences/plugin/withTurboPreferences.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-turbo-preferences/plugin/withTurboPreferences"
     }
   },
   {
@@ -9729,10 +9744,7 @@
     "origin": "gitHub",
     "types": {
       "path": "expo-gradle-jvmargs/plugin/build/withGradleJvmArgs",
-      "valid": true,
-      "override": {
-        "ignore": true
-      }
+      "valid": true
     }
   },
   {
@@ -9968,11 +9980,12 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "expo-bare-kit/plugin/index",
+      "path": "expo-bare-kit/app.plugin",
       "valid": true,
-      "exportName": "default",
+      "exportName": "",
       "packageExport": true,
-      "publicEntries": ["expo-bare-kit/app.plugin.js"]
+      "publicEntries": ["expo-bare-kit/app.plugin.js"],
+      "previousPath": "expo-bare-kit/plugin/index"
     }
   },
   {
@@ -10132,8 +10145,10 @@
       "valid": false,
       "path": "expo-core-spotlight/plugin/build/index",
       "exportName": "default",
-      "error": "Cannot find module 'expo-core-spotlight/plugin/build/index' or its corresponding type declarations."
-    }
+      "error": "Cannot find module 'expo-core-spotlight/plugin/build/index' or its corresponding type declarations.",
+      "previousPath": "expo-core-spotlight/plugin/build/index"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/huextrat/expo-inline-video",
@@ -10171,11 +10186,13 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp",
       "exportName": "default",
       "publicEntries": ["react-native-rate-app/app.plugin.js"],
-      "packageExport": true
+      "packageExport": true,
+      "error": "Cannot find module '../../react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp' or its corresponding type declarations.",
+      "previousPath": "react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp"
     }
   },
   {
@@ -10184,11 +10201,13 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware",
       "exportName": "default",
       "publicEntries": ["react-native-screenshot-aware/app.plugin.js"],
-      "packageExport": true
+      "packageExport": true,
+      "error": "Cannot find module '../../react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware' or its corresponding type declarations.",
+      "previousPath": "react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware"
     }
   },
   {
@@ -10239,10 +10258,12 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "@huymobile/react-native-sms-retriever-nitro-module/app.plugin",
       "packageExport": true,
-      "exportName": "default"
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../@huymobile/react-native-sms-retriever-nitro-module/app.plugin'. 'node_modules/@huymobile/react-native-sms-retriever-nitro-module/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "@huymobile/react-native-sms-retriever-nitro-module/app.plugin"
     }
   },
   {
@@ -10332,9 +10353,12 @@
     "types": {
       "path": "react-native-iap/plugin/build/withIAP",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
-    }
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module '../../react-native-iap/plugin/build/withIAP' or its corresponding type declarations.",
+      "previousPath": "react-native-iap/plugin/build/withIAP"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/hyoper/react-native-animated-modal",
@@ -10956,7 +10980,8 @@
     "types": {
       "valid": false,
       "error": "Package doesn't ship an app.plugin.js file"
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/invertase/react-native-apple-authentication",
@@ -11302,9 +11327,6 @@
     "types": {
       "path": "react-native-deepgram/plugin/build/index",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
       "publicEntries": ["react-native-deepgram/app.plugin.js"]
     }
@@ -11805,10 +11827,11 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-image-marker/lib/typescript/expo-plugin/withImageMarker",
+      "path": "react-native-image-marker/lib/typescript/module/expo-plugin/withImageMarker",
       "valid": true,
       "exportName": "default",
-      "packageExport": true
+      "packageExport": true,
+      "previousPath": "react-native-image-marker/lib/typescript/expo-plugin/withImageMarker"
     }
   },
   {
@@ -11948,10 +11971,12 @@
     "origin": "directory",
     "types": {
       "path": "react-native-localize-date/plugin/build/withLocalizations",
-      "valid": true,
+      "valid": false,
       "exportName": "default",
       "publicEntries": ["react-native-localize-date/app.plugin.js"],
-      "packageExport": true
+      "packageExport": true,
+      "error": "Cannot find module '../../react-native-localize-date/plugin/build/withLocalizations' or its corresponding type declarations.",
+      "previousPath": "react-native-localize-date/plugin/build/withLocalizations"
     }
   },
   {
@@ -13241,8 +13266,10 @@
     "types": {
       "path": "react-native-nitro-device-info/app.plugin",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-nitro-device-info/app.plugin'. 'node_modules/react-native-nitro-device-info/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-nitro-device-info/app.plugin"
     }
   },
   {
@@ -13253,8 +13280,10 @@
     "types": {
       "path": "react-native-nitro-device-info/app.plugin",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-nitro-device-info/app.plugin'. 'node_modules/react-native-nitro-device-info/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-nitro-device-info/app.plugin"
     }
   },
   {
@@ -13431,9 +13460,6 @@
     "types": {
       "path": "react-native-tiktok/plugin/build/withTiktok",
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "packageExport": true,
       "publicEntries": ["react-native-tiktok/app.plugin.js"]
     }
@@ -14615,7 +14641,7 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "@maplibre/maplibre-react-native/lib/typescript/module/src/plugin/ios",
       "packageExport": true,
       "override": {
@@ -14625,7 +14651,9 @@
       "publicEntries": [
         "@maplibre/maplibre-react-native/plugin",
         "@maplibre/maplibre-react-native/app.plugin.js"
-      ]
+      ],
+      "error": "Cannot find module '../../@maplibre/maplibre-react-native/lib/typescript/commonjs/src/plugin/withMapLibre' or its corresponding type declarations.",
+      "previousPath": "@maplibre/maplibre-react-native/lib/typescript/commonjs/src/plugin/withMapLibre"
     }
   },
   {
@@ -14636,12 +14664,14 @@
     "types": {
       "path": "@maplibre/maplibre-react-native/lib/typescript/module/src/plugin/ios",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
       "publicEntries": [
         "@maplibre/maplibre-react-native/plugin",
         "@maplibre/maplibre-react-native/app.plugin.js"
-      ]
+      ],
+      "error": "Cannot find module '../../@maplibre/maplibre-react-native/lib/typescript/module/src/plugin/ios' or its corresponding type declarations.",
+      "previousPath": "@maplibre/maplibre-react-native/lib/typescript/module/src/plugin/ios"
     }
   },
   {
@@ -14810,7 +14840,8 @@
     "types": {
       "valid": false,
       "error": "Package doesn't ship an app.plugin.js file"
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/margelo/react-native-nitro-fetch/tree/main/package",
@@ -14858,10 +14889,12 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "valid": false,
-      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/react-native-quick-crypto/lib/typescript/expo-plugin/withRNQC\")'.",
+      "valid": true,
       "path": "react-native-quick-crypto/lib/typescript/expo-plugin/withRNQC",
-      "exportName": "default"
+      "exportName": "default",
+      "override": {
+        "name": "createRNQCPlugin"
+      }
     }
   },
   {
@@ -14930,8 +14963,10 @@
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
-    }
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations.",
+      "previousPath": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/margelo/react-native-vision-camera/tree/main/packages/react-native-vision-camera-barcode-scanner",
@@ -14968,8 +15003,10 @@
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
-    }
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations.",
+      "previousPath": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/margelo/react-native-vision-camera/tree/master/packages/react-native-vision-camera-barcode-scanner",
@@ -15696,9 +15733,8 @@
     "types": {
       "path": "@mikekhristo/expo-tiktok-opensdk/plugin/build/withTikTokOpenSDK",
       "valid": true,
-      "override": {
-        "ignore": true
-      }
+      "previousPath": "@mikekhristo/expo-tiktok-opensdk/plugin/build/withTikTokOpenSDK",
+      "exportName": ""
     }
   },
   {
@@ -15809,8 +15845,10 @@
     "types": {
       "path": "react-native-haptic-feedback/app.plugin",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-haptic-feedback/app.plugin'. 'node_modules/react-native-haptic-feedback/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-haptic-feedback/app.plugin"
     }
   },
   {
@@ -16214,8 +16252,10 @@
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
-    }
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations.",
+      "previousPath": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/mrousavy/react-native-vision-camera/tree/main/packages/react-native-vision-camera",
@@ -16226,8 +16266,10 @@
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
-    }
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations.",
+      "previousPath": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera"
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/mrousavy/react-native-vision-camera/tree/main/packages/react-native-vision-camera-barcode-scanner",
@@ -16829,9 +16871,11 @@
     "origin": "gitHub",
     "types": {
       "path": "@native-ui-org/native-modules/app.plugin",
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "packageExport": true
+      "packageExport": true,
+      "error": "Could not find a declaration file for module '../../@native-ui-org/native-modules/app.plugin'. 'node_modules/@native-ui-org/native-modules/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "@native-ui-org/native-modules/app.plugin"
     }
   },
   {
@@ -17620,9 +17664,11 @@
     "types": {
       "path": "@oleg_svetlichnyi/expo-icloud-storage/app.plugin",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js"]
+      "publicEntries": ["@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js"],
+      "error": "Could not find a declaration file for module '../../@oleg_svetlichnyi/expo-icloud-storage/app.plugin'. 'node_modules/@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "@oleg_svetlichnyi/expo-icloud-storage/app.plugin"
     }
   },
   {
@@ -18522,8 +18568,10 @@
     "types": {
       "path": "react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module '../../react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix' or its corresponding type declarations.",
+      "previousPath": "react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix"
     }
   },
   {
@@ -19004,9 +19052,11 @@
     "types": {
       "path": "@portone/react-native-sdk/lib/typescript/plugin",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["@portone/react-native-sdk/plugin"]
+      "publicEntries": ["@portone/react-native-sdk/plugin"],
+      "error": "Cannot find module '../../@portone/react-native-sdk/lib/typescript/plugin' or its corresponding type declarations.",
+      "previousPath": "@portone/react-native-sdk/lib/typescript/plugin"
     }
   },
   {
@@ -19859,12 +19909,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "valid": true,
-      "override": {
-        "path": "instabug-reactnative/plugin/src/index.ts"
-      },
+      "valid": false,
       "path": "react-native-vlc-media-player/expo/withVlcMediaPlayer",
-      "exportName": "default"
+      "exportName": "default",
+      "error": "Could not find a declaration file for module 'react-native-vlc-media-player/expo/withVlcMediaPlayer'. 'node_modules/react-native-vlc-media-player/expo/withVlcMediaPlayer.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-vlc-media-player` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-vlc-media-player/expo/withVlcMediaPlayer';`"
     }
   },
   {
@@ -20068,9 +20116,6 @@
     "origin": "directory",
     "types": {
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "path": "@react-native-google-signin/google-signin/plugin/build/withGoogleSignIn",
       "packageExport": true,
       "publicEntries": [
@@ -21017,9 +21062,6 @@
     "origin": "directory",
     "types": {
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "path": "@rnmapbox/maps/plugin/build/withMapbox",
       "packageExport": true,
       "publicEntries": ["@rnmapbox/maps/app.plugin.js"]
@@ -21932,9 +21974,6 @@
     "origin": "directory",
     "types": {
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "path": "react-native-google-auth/plugin/build/withGoogleAuth",
       "packageExport": true,
       "publicEntries": ["react-native-google-auth/app.plugin.js"]
@@ -22159,8 +22198,10 @@
     "types": {
       "path": "react-native-splash-motion/lib/plugin/index",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-splash-motion/lib/plugin/index'. 'node_modules/react-native-splash-motion/lib/plugin/index.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-splash-motion/lib/plugin/index"
     }
   },
   {
@@ -22943,7 +22984,8 @@
     "types": {
       "valid": false,
       "error": "Package doesn't ship an app.plugin.js file"
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/software-mansion-labs/react-native-labs/tree/main/react-native-multipeer",
@@ -23026,11 +23068,12 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-audio-api/lib/typescript/plugin/withAudioAPI",
+      "path": "react-native-audio-api/lib/typescript/module/plugin/withAudioAPI",
       "valid": true,
       "exportName": "default",
       "publicEntries": ["react-native-audio-api/app.plugin.js"],
-      "packageExport": true
+      "packageExport": true,
+      "previousPath": "react-native-audio-api/lib/typescript/plugin/withAudioAPI"
     }
   },
   {
@@ -23053,7 +23096,8 @@
     "types": {
       "valid": false,
       "error": "Package doesn't ship an app.plugin.js file"
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/software-mansion/react-native-executorch/tree/main/packages/react-native-executorch",
@@ -23766,7 +23810,8 @@
         "ignore": true
       },
       "packageExport": true
-    }
+    },
+    "pluginRemoved": true
   },
   {
     "githubUrl": "https://github.com/surajitsarkar19/react-native-radial-gradient",
@@ -24443,7 +24488,8 @@
       "path": "react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer",
       "valid": false,
       "exportName": "default",
-      "error": "Cannot find module 'react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer' or its corresponding type declarations."
+      "error": "Cannot find module 'react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer' or its corresponding type declarations.",
+      "previousPath": "react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer"
     }
   },
   {
@@ -24909,12 +24955,14 @@
     "types": {
       "path": "@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
       "publicEntries": [
         "@track-asia/trackasia-react-native/plugin",
         "@track-asia/trackasia-react-native/app.plugin.js"
-      ]
+      ],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios\")'.",
+      "previousPath": "@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios"
     }
   },
   {
@@ -24998,8 +25046,10 @@
     "types": {
       "path": "react-native-object-capture/app.plugin",
       "packageExport": true,
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Could not find a declaration file for module '../../react-native-object-capture/app.plugin'. 'node_modules/react-native-object-capture/app.plugin.js' implicitly has an 'any' type.",
+      "previousPath": "react-native-object-capture/app.plugin"
     }
   },
   {
@@ -25412,9 +25462,11 @@
     "types": {
       "path": "react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo",
       "packageExport": true,
-      "valid": true,
+      "valid": false,
       "exportName": "default",
-      "publicEntries": ["react-native-file-viewer-turbo/app.plugin.js"]
+      "publicEntries": ["react-native-file-viewer-turbo/app.plugin.js"],
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo\")'.",
+      "previousPath": "react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo"
     }
   },
   {
@@ -26095,9 +26147,6 @@
     "origin": "gitHub",
     "types": {
       "valid": true,
-      "override": {
-        "ignore": true
-      },
       "path": "react-native-document-scanner-plugin/expo-plugin/build/withDocumentScanner",
       "packageExport": true,
       "publicEntries": ["react-native-document-scanner-plugin/app.plugin.js"]

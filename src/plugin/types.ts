@@ -22,7 +22,11 @@ type DefaultExport<Module> = IsUntyped<Module> extends true ? Module : Module ex
 // biome-ignore lint/suspicious/noExplicitAny: matches the arguments of every helper
 type HelperResult<T> = T extends (...args: any[]) => infer Result ? (IsUntyped<Result> extends true ? never : Extract<Result, readonly [string, unknown]>) : never;
 
-type PluginOptions<T> = [HelperResult<T>] extends [never] ? ConfigPluginOptions<T> : Exclude<HelperResult<T>[1], undefined>;
+// Some packages export a function that creates the plugin: `createPlugin(name, version)`.
+// biome-ignore lint/suspicious/noExplicitAny: matches the arguments of every such function
+type CreatedPlugin<T> = T extends (...args: any[]) => infer Result ? (IsUntyped<Result> extends true ? T : Result extends (...args: any[]) => unknown ? Result : T) : T;
+
+type PluginOptions<T> = [HelperResult<T>] extends [never] ? ConfigPluginOptions<CreatedPlugin<T>> : Exclude<HelperResult<T>[1], undefined>;
 
 /**
  * The options of the first plugin that has usable types. Packages move their plugin between versions,

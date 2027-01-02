@@ -33,6 +33,7 @@ export type RnDep = BaseRnDep & {
     ignore?: boolean; // if true, ignore this package here
     origin?: "directory" | "gitHub";
     unpublished?: boolean; // removed from npm - set in 5c_mark_unpublished.ts
+    pluginRemoved?: boolean; // the latest version has no config plugin - set in 5e_mark_removed_plugins.ts
 };
 
 type TypePath = {
@@ -47,11 +48,11 @@ type TypePath = {
     exportName?: string;
     // Public entries of the newest version, used when `path` can't be imported - see 5d_find_public_entries.ts
     publicEntries?: string[];
-    // Where an update moved the types away from. Still works for users of older versions.
+    // Where the types were before an update moved or dropped them. Still works for users of older versions.
     previousPath?: string;
 };
 
-export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained" | "unpublished">;
+export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained" | "unpublished" | "pluginRemoved">;
 
 /**
  * Result of resolving a GitHub URL to its npm package name (see `mapGetNpmPkg`).

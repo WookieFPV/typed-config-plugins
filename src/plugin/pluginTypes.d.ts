@@ -4,54 +4,58 @@ import type { ConfigPluginOptions, FirstPluginOptions } from "./types";
 
 export interface ThirdPartyAutomatedPlugins {
     "@adyen/react-native": FirstPluginOptions<[typeof import("@adyen/react-native/lib/typescript/src/plugin/withAdyen")["default"], typeof import("@adyen/react-native/plugin/build/withAdyen")["default"]]>;
-    "@afkcodes/timbre-cast": ConfigPluginOptions<typeof import("@afkcodes/timbre-cast/plugin/build/index")["default"]>;
-    "@afkcodes/timbre-media-session": ConfigPluginOptions<typeof import("@afkcodes/timbre-media-session/plugin/build/index")["default"]>;
-    "@allboatsrise/expo-gigya": ConfigPluginOptions<typeof import("@allboatsrise/expo-gigya/plugin/build/index")["default"]>;
-    "@allboatsrise/expo-marketingcloudsdk": ConfigPluginOptions<typeof import("@allboatsrise/expo-marketingcloudsdk/plugin/build/index")["default"]>;
-    "@animo-id/indy-sdk-expo-plugin": ConfigPluginOptions<typeof import("@animo-id/indy-sdk-expo-plugin/build/withIndySdk")["default"]>;
-    "@animo-id/react-native-ble-didcomm": ConfigPluginOptions<typeof import("@animo-id/react-native-ble-didcomm/build/plugin")["default"]>;
-    "@appandflow/expo-camera-characteristics": ConfigPluginOptions<typeof import("@appandflow/expo-camera-characteristics/plugin/build/index")["default"]>;
-    "@appzung/expo-config-code-push": ConfigPluginOptions<typeof import("@appzung/expo-config-code-push/build/withReactNativeCodePush")["default"]>;
-    "@archimedes4/expo-msal": ConfigPluginOptions<typeof import("@archimedes4/expo-msal/plugin/main/index")["default"]>;
-    "@armanatz/expo-hms-location": ConfigPluginOptions<typeof import("@armanatz/expo-hms-location/build/withHMSLocation")["default"]>;
+    "@afkcodes/timbre-cast": FirstPluginOptions<[typeof import("@afkcodes/timbre-cast/plugin/build/index")["default"]]>;
+    "@afkcodes/timbre-media-session": FirstPluginOptions<[typeof import("@afkcodes/timbre-media-session/plugin/build/index")["default"]]>;
+    "@allboatsrise/expo-gigya": FirstPluginOptions<[typeof import("@allboatsrise/expo-gigya/plugin/build/index")["default"]]>;
+    "@allboatsrise/expo-marketingcloudsdk": FirstPluginOptions<[typeof import("@allboatsrise/expo-marketingcloudsdk/plugin/build/index")["default"]]>;
+    "@animo-id/indy-sdk-expo-plugin": FirstPluginOptions<[typeof import("@animo-id/indy-sdk-expo-plugin/build/withIndySdk")["default"]]>;
+    "@animo-id/react-native-ble-didcomm": FirstPluginOptions<[typeof import("@animo-id/react-native-ble-didcomm/build/plugin")["default"]]>;
+    "@appandflow/expo-camera-characteristics": FirstPluginOptions<[typeof import("@appandflow/expo-camera-characteristics/plugin/build/index")["default"]]>;
+    "@appzung/expo-config-code-push": FirstPluginOptions<[typeof import("@appzung/expo-config-code-push/build/withReactNativeCodePush")["default"]]>;
+    "@archimedes4/expo-msal": FirstPluginOptions<[typeof import("@archimedes4/expo-msal/plugin/main/index")["default"]]>;
+    "@armanatz/expo-hms-location": FirstPluginOptions<[typeof import("@armanatz/expo-hms-location/build/withHMSLocation")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@axonpack/preview": ConfigPluginOptions<unknown>;
-    "@azesmway/react-native-unity": ConfigPluginOptions<typeof import("@azesmway/react-native-unity/lib/typescript/plugin/src/index")["default"]>;
+    "@azesmway/react-native-unity": FirstPluginOptions<[typeof import("@azesmway/react-native-unity/lib/typescript/plugin/src/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@b8safe/react-native-safe": ConfigPluginOptions<typeof import("@b8safe/react-native-safe/plugin/build/withB8Safe")["default"]>;
-    "@bacons/apple-colors": ConfigPluginOptions<typeof import("@bacons/apple-colors/plugin/build/withAndroidColors")["default"]>;
-    "@bacons/apple-targets": ConfigPluginOptions<typeof import("@bacons/apple-targets/build/config-plugin")["withTargetsDir"]>;
-    "@bam.tech/react-native-batch": ConfigPluginOptions<typeof import("@bam.tech/react-native-batch/plugin/build/withReactNativeBatch")["default"]>;
-    "@bam.tech/react-native-msal": ConfigPluginOptions<typeof import("@bam.tech/react-native-msal/plugin/build/withReactNativeMSAL")["default"]>;
-    "@bam.tech/react-native-ssl-pinning": ConfigPluginOptions<typeof import("@bam.tech/react-native-ssl-pinning/build/withSSLPinningConfig")["default"]>;
-    // This package doesn't ship types for its config plugin:
-    "@batch.com/react-native-plugin": ConfigPluginOptions<unknown>;
+    "@b8safe/react-native-safe": FirstPluginOptions<[typeof import("@b8safe/react-native-safe/plugin/build/withB8Safe")["default"], typeof import("../../@b8safe/react-native-safe/plugin/build/withB8Safe")["default"]]>;
+    "@bacons/apple-colors": FirstPluginOptions<[typeof import("@bacons/apple-colors/plugin/build/withAndroidColors")["default"]]>;
+    "@bacons/apple-targets": FirstPluginOptions<[typeof import("@bacons/apple-targets/build/config-plugin")["withTargetsDir"]]>;
+    "@bam.tech/react-native-batch": FirstPluginOptions<[typeof import("@bam.tech/react-native-batch/plugin/build/withReactNativeBatch")["default"]]>;
+    "@bam.tech/react-native-msal": FirstPluginOptions<[typeof import("@bam.tech/react-native-msal/plugin/build/withReactNativeMSAL")["default"]]>;
+    "@bam.tech/react-native-ssl-pinning": FirstPluginOptions<[typeof import("@bam.tech/react-native-ssl-pinning/build/withSSLPinningConfig")["default"]]>;
+    // The latest version has no config plugin:
+    "@batch.com/react-native-plugin": FirstPluginOptions<[typeof import("@batch.com/react-native-plugin/plugin/build/withReactNativeBatch")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@beyondidentity/bi-sdk-react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@bipopush/react-native": ConfigPluginOptions<unknown>;
-    "@bitdrift/react-native": ConfigPluginOptions<typeof import("@bitdrift/react-native/typescript/packages/react-native/src/plugin/withBitdrift.d.ts")["default"]>;
-    "@bittingz/expo-widgets": ConfigPluginOptions<typeof import("@bittingz/expo-widgets/plugin/build/index")["default"]>;
-    "@bpm-sekeh/expo-local-authentication": ConfigPluginOptions<typeof import("@bpm-sekeh/expo-local-authentication/plugin/build/withLocalAuthentication")["default"]>;
+    "@bitdrift/react-native": FirstPluginOptions<[typeof import("@bitdrift/react-native/typescript/packages/react-native/src/plugin/withBitdrift.d.ts")["default"]]>;
+    "@bittingz/expo-widgets": FirstPluginOptions<[typeof import("@bittingz/expo-widgets/plugin/build/index")["default"]]>;
+    "@bpm-sekeh/expo-local-authentication": FirstPluginOptions<[typeof import("@bpm-sekeh/expo-local-authentication/plugin/build/withLocalAuthentication")["default"]]>;
     // Invalid types or not exported:
-    "@bravemobile/react-native-code-push": ConfigPluginOptions<typeof import("@bravemobile/react-native-code-push/expo/plugin/withCodePush")["default"]>;
-    "@braze/expo-plugin": ConfigPluginOptions<typeof import("@braze/expo-plugin/build/withBraze")["default"]>;
+    "@bravemobile/react-native-code-push": FirstPluginOptions<[typeof import("@bravemobile/react-native-code-push/expo/plugin/withCodePush")["default"]]>;
+    "@braze/expo-plugin": FirstPluginOptions<[typeof import("@braze/expo-plugin/build/withBraze")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@bunny.net/stream-react-native": ConfigPluginOptions<typeof import("@bunny.net/stream-react-native/plugin/build/index")["default"]>;
+    "@bunny.net/stream-react-native": FirstPluginOptions<
+        [typeof import("@bunny.net/stream-react-native/plugin/build/index")["default"], typeof import("../../@bunny.net/stream-react-native/plugin/build/index")["default"]]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@calljmp/react-native": FirstPluginOptions<[typeof import("@calljmp/react-native/lib/withCalljmp")["default"], typeof import("@calljmp/react-native/app.plugin.js")]>;
-    "@callstack/react-native-brownfield": ConfigPluginOptions<typeof import("@callstack/react-native-brownfield/app.plugin.js")["default"]>;
+    "@calljmp/react-native": FirstPluginOptions<
+        [typeof import("@calljmp/react-native/lib/withCalljmp")["default"], typeof import("@calljmp/react-native/app.plugin.js"), typeof import("../../@calljmp/react-native/lib/withCalljmp")["default"]]
+    >;
+    "@callstack/react-native-brownfield": FirstPluginOptions<[typeof import("@callstack/react-native-brownfield/app.plugin.js")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@cawrestler/react-native-duo": ConfigPluginOptions<unknown>;
-    "@charmy.tech/react-native-admost": ConfigPluginOptions<typeof import("@charmy.tech/react-native-admost/plugin/build/index")["default"]>;
-    "@clevertap/clevertap-expo-plugin": ConfigPluginOptions<typeof import("@clevertap/clevertap-expo-plugin/build/src/withClevertap")["default"]>;
+    "@charmy.tech/react-native-admost": FirstPluginOptions<[typeof import("@charmy.tech/react-native-admost/plugin/build/index")["default"]]>;
+    "@clevertap/clevertap-expo-plugin": FirstPluginOptions<[typeof import("@clevertap/clevertap-expo-plugin/build/src/withClevertap")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@codemagic/react-native-patch": ConfigPluginOptions<unknown>;
-    "@config-plugins/react-native-adjust": ConfigPluginOptions<typeof import("@config-plugins/react-native-adjust/build/withReactNativeAdjust")["default"]>;
-    "@config-plugins/react-native-blob-util": ConfigPluginOptions<typeof import("@config-plugins/react-native-blob-util/build/withReactNativeBlobUtil")["default"]>;
-    "@config-plugins/react-native-branch": ConfigPluginOptions<typeof import("@config-plugins/react-native-branch/build/withBranch")["default"]>;
-    "@config-plugins/react-native-callkeep": ConfigPluginOptions<typeof import("@config-plugins/react-native-callkeep/build/withCallkeep")["default"]>;
-    "@config-plugins/react-native-pdf": ConfigPluginOptions<typeof import("@config-plugins/react-native-pdf/build/withPdf")["default"]>;
+    "@config-plugins/react-native-adjust": FirstPluginOptions<[typeof import("@config-plugins/react-native-adjust/build/withReactNativeAdjust")["default"]]>;
+    "@config-plugins/react-native-blob-util": FirstPluginOptions<[typeof import("@config-plugins/react-native-blob-util/build/withReactNativeBlobUtil")["default"]]>;
+    "@config-plugins/react-native-branch": FirstPluginOptions<[typeof import("@config-plugins/react-native-branch/build/withBranch")["default"]]>;
+    "@config-plugins/react-native-callkeep": FirstPluginOptions<[typeof import("@config-plugins/react-native-callkeep/build/withCallkeep")["default"]]>;
+    "@config-plugins/react-native-pdf": FirstPluginOptions<[typeof import("@config-plugins/react-native-pdf/build/withPdf")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@corasan/image-compressor": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -62,54 +66,66 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "@dahab-tech/react-native-media-editor": ConfigPluginOptions<unknown>;
     // Invalid types or not exported:
-    "@daily-co/config-plugin-rn-daily-js": ConfigPluginOptions<typeof import("@daily-co/config-plugin-rn-daily-js/build/withDaily")["default"]>;
+    "@daily-co/config-plugin-rn-daily-js": FirstPluginOptions<[typeof import("@daily-co/config-plugin-rn-daily-js/build/withDaily")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@davotisolutions/expo-localization-utils": ConfigPluginOptions<unknown>;
     "@dbkable/react-native-speech-to-text": FirstPluginOptions<
         [typeof import("@dbkable/react-native-speech-to-text/plugin/build/index")["default"], typeof import("@dbkable/react-native-speech-to-text/app.plugin")["default"]]
     >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@deeplinknow/react-native": FirstPluginOptions<[typeof import("@deeplinknow/react-native/plugin/build/index")["default"], typeof import("@deeplinknow/react-native/app.plugin.js")]>;
+    "@deeplinknow/react-native": FirstPluginOptions<
+        [typeof import("@deeplinknow/react-native/plugin/build/index")["default"], typeof import("@deeplinknow/react-native/app.plugin.js"), typeof import("../../@deeplinknow/react-native/plugin/build/index")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "@devreply/react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@didomi/react-native": ConfigPluginOptions<unknown>;
-    "@divvi/mobile": ConfigPluginOptions<typeof import("@divvi/mobile/plugin/build/index")["default"]>;
+    "@divvi/mobile": FirstPluginOptions<[typeof import("@divvi/mobile/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@evennit/notifee-expo-plugin": ConfigPluginOptions<unknown>;
-    "@expensify/react-native-wallet": ConfigPluginOptions<typeof import("@expensify/react-native-wallet/plugins/build/index")["default"]>;
+    "@expensify/react-native-wallet": FirstPluginOptions<[typeof import("@expensify/react-native-wallet/plugins/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@fingerprintjs/fingerprintjs-pro-react-native": ConfigPluginOptions<unknown>;
-    "@fishjam-cloud/react-native-client": ConfigPluginOptions<typeof import("@fishjam-cloud/react-native-client/plugin/build/withFishjam")["default"]>;
+    "@fishjam-cloud/react-native-client": FirstPluginOptions<[typeof import("@fishjam-cloud/react-native-client/plugin/build/withFishjam")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@fourlyn/apple-foundation-models": FirstPluginOptions<[typeof import("@fourlyn/apple-foundation-models/plugin/build/index")["default"], typeof import("@fourlyn/apple-foundation-models/app.plugin.js")]>;
+    "@fourlyn/apple-foundation-models": FirstPluginOptions<
+        [
+            typeof import("@fourlyn/apple-foundation-models/plugin/build/index")["default"],
+            typeof import("@fourlyn/apple-foundation-models/app.plugin.js"),
+            typeof import("../../@fourlyn/apple-foundation-models/plugin/build/index")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "@fsstudio-org/google-credential-manager": ConfigPluginOptions<unknown>;
-    "@fullstory/react-native": ConfigPluginOptions<typeof import("@fullstory/react-native/plugin/build/index")["default"]>;
-    "@getcello/cello-react-native": ConfigPluginOptions<typeof import("@getcello/cello-react-native/lib/typescript/src/expo-plugin/index")["default"]>;
+    "@fullstory/react-native": FirstPluginOptions<[typeof import("@fullstory/react-native/plugin/build/index")["default"]]>;
+    "@getcello/cello-react-native": FirstPluginOptions<[typeof import("@getcello/cello-react-native/lib/typescript/src/expo-plugin/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@gfean/react-native-bundle-drop": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@giphy/react-native-sdk": ConfigPluginOptions<unknown>;
-    "@gmisoftware/react-native-pay": ConfigPluginOptions<typeof import("@gmisoftware/react-native-pay/lib/plugin/index")["default"]>;
+    "@gmisoftware/react-native-pay": FirstPluginOptions<[typeof import("@gmisoftware/react-native-pay/lib/plugin/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@goliapkg/sentori-expo": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@grupalia/react-native-photo-picker": ConfigPluginOptions<typeof import("@grupalia/react-native-photo-picker/app.plugin")["default"]>;
-    "@hailbell/react-native": ConfigPluginOptions<typeof import("@hailbell/react-native/plugin/build/index")["default"]>;
-    "@heartbot/expo-google-authentication": ConfigPluginOptions<typeof import("@heartbot/expo-google-authentication/plugin/build/index")["default"]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@grupalia/react-native-photo-picker": FirstPluginOptions<[typeof import("@grupalia/react-native-photo-picker/app.plugin")["default"]]>;
+    "@hailbell/react-native": FirstPluginOptions<[typeof import("@hailbell/react-native/plugin/build/index")["default"]]>;
+    "@heartbot/expo-google-authentication": FirstPluginOptions<[typeof import("@heartbot/expo-google-authentication/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@honeycombio/opentelemetry-react-native": FirstPluginOptions<
-        [typeof import("@honeycombio/opentelemetry-react-native/lib/typescript/module/src/plugin/withUUIDIosPlugin")["default"], typeof import("@honeycombio/opentelemetry-react-native/app.plugin.js")]
+        [
+            typeof import("@honeycombio/opentelemetry-react-native/lib/typescript/module/src/plugin/withUUIDIosPlugin")["default"],
+            typeof import("@honeycombio/opentelemetry-react-native/app.plugin.js"),
+            typeof import("../../@honeycombio/opentelemetry-react-native/lib/typescript/module/src/plugin/withUUIDIosPlugin")["default"],
+        ]
     >;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@hot-updater/react-native": ConfigPluginOptions<typeof import("@hot-updater/react-native/app.plugin.js")["default"]>;
-    "@hotcodepush/expo-ota-updates": ConfigPluginOptions<typeof import("@hotcodepush/expo-ota-updates/dist/plugin/index")["default"]>;
-    "@howincodes/expo-dynamic-app-icon": ConfigPluginOptions<typeof import("@howincodes/expo-dynamic-app-icon/plugin/build/withDynamicIcon")["default"]>;
+    // The latest version has no config plugin:
+    "@hot-updater/react-native": FirstPluginOptions<[typeof import("@hot-updater/react-native/app.plugin.js")["default"]]>;
+    "@hotcodepush/expo-ota-updates": FirstPluginOptions<[typeof import("@hotcodepush/expo-ota-updates/dist/plugin/index")["default"]]>;
+    "@howincodes/expo-dynamic-app-icon": FirstPluginOptions<[typeof import("@howincodes/expo-dynamic-app-icon/plugin/build/withDynamicIcon")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@huddle01/react-native-call-detection": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@huymobile/react-native-sms-retriever-nitro-module": ConfigPluginOptions<typeof import("@huymobile/react-native-sms-retriever-nitro-module/app.plugin")["default"]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@huymobile/react-native-sms-retriever-nitro-module": FirstPluginOptions<[typeof import("@huymobile/react-native-sms-retriever-nitro-module/app.plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@hyoper/rn-location": ConfigPluginOptions<unknown>;
     "@hzblj/expo-app-icons": FirstPluginOptions<
@@ -127,172 +143,252 @@ export interface ThirdPartyAutomatedPlugins {
     "@hzblj/kara-ui": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@intercom/intercom-react-native": FirstPluginOptions<
-        [typeof import("@intercom/intercom-react-native/lib/typescript/module/expo-plugins/index")["default"], typeof import("@intercom/intercom-react-native/app.plugin.js")]
+        [
+            typeof import("@intercom/intercom-react-native/lib/typescript/module/expo-plugins/index")["default"],
+            typeof import("@intercom/intercom-react-native/app.plugin.js"),
+            typeof import("../../@intercom/intercom-react-native/lib/typescript/module/expo-plugins/index")["default"],
+        ]
     >;
     // This package doesn't ship types for its config plugin:
     "@isudaji/react-native-install-apk": ConfigPluginOptions<unknown>;
-    "@iterable/expo-plugin": ConfigPluginOptions<typeof import("@iterable/expo-plugin/plugin/build/withIterable")["default"]>;
+    "@iterable/expo-plugin": FirstPluginOptions<[typeof import("@iterable/expo-plugin/plugin/build/withIterable")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@journeyapps/react-native-quick-sqlite": ConfigPluginOptions<unknown>;
     // This package was removed from npm:
     "@jt-technologies/expo-idnow": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@kantiai/react-native-kanti-tts": ConfigPluginOptions<unknown>;
-    "@kesha-antonov/react-native-background-downloader": ConfigPluginOptions<typeof import("@kesha-antonov/react-native-background-downloader/plugin/build/index")["default"]>;
-    "@kickstartcrew/expo-financekit": ConfigPluginOptions<typeof import("@kickstartcrew/expo-financekit/build/plugin")["default"]>;
+    "@kesha-antonov/react-native-background-downloader": FirstPluginOptions<[typeof import("@kesha-antonov/react-native-background-downloader/plugin/build/index")["default"]]>;
+    "@kickstartcrew/expo-financekit": FirstPluginOptions<[typeof import("@kickstartcrew/expo-financekit/build/plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@kingstinct/react-native-activity-kit": ConfigPluginOptions<unknown>;
-    "@kingstinct/react-native-healthkit": ConfigPluginOptions<typeof import("@kingstinct/react-native-healthkit/app.plugin.js")["default"]>;
-    "@leanplum/react-native-sdk": ConfigPluginOptions<typeof import("@leanplum/react-native-sdk/plugin/build/withLeanplumSDK")["default"]>;
+    "@kingstinct/react-native-healthkit": FirstPluginOptions<[typeof import("@kingstinct/react-native-healthkit/app.plugin.js")["default"]]>;
+    "@leanplum/react-native-sdk": FirstPluginOptions<[typeof import("@leanplum/react-native-sdk/plugin/build/withLeanplumSDK")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@lightbase/rn-design-system": FirstPluginOptions<[typeof import("@lightbase/rn-design-system/lib/typescript/module/src/expo")["default"], typeof import("@lightbase/rn-design-system/app.plugin.js")]>;
-    "@livekit/react-native-expo-plugin": ConfigPluginOptions<typeof import("@livekit/react-native-expo-plugin/plugin/build/index")["default"]>;
-    "@lovesworking/watermelondb-expo-plugin-sdk-52-plus": ConfigPluginOptions<typeof import("@lovesworking/watermelondb-expo-plugin-sdk-52-plus/build/withWatermelon")["default"]>;
+    "@lightbase/rn-design-system": FirstPluginOptions<
+        [
+            typeof import("@lightbase/rn-design-system/lib/typescript/module/src/expo")["default"],
+            typeof import("@lightbase/rn-design-system/app.plugin.js"),
+            typeof import("../../@lightbase/rn-design-system/lib/typescript/module/src/expo")["default"],
+        ]
+    >;
+    "@livekit/react-native-expo-plugin": FirstPluginOptions<[typeof import("@livekit/react-native-expo-plugin/plugin/build/index")["default"]]>;
+    "@lovesworking/watermelondb-expo-plugin-sdk-52-plus": FirstPluginOptions<[typeof import("@lovesworking/watermelondb-expo-plugin-sdk-52-plus/build/withWatermelon")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@luciq/react-native": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@lugg/maps": FirstPluginOptions<[typeof import("@lugg/maps/plugin/build/index")["default"], typeof import("@lugg/maps/app.plugin.js")]>;
-    "@lyrahealth-inc/react-native-orientation-plugin": ConfigPluginOptions<typeof import("@lyrahealth-inc/react-native-orientation-plugin/build/withOrientation")["default"]>;
-    "@mankin/expo-mods-append-build-version-suffix": ConfigPluginOptions<typeof import("@mankin/expo-mods-append-build-version-suffix/build/withSuffix")["default"]>;
-    "@mankin/expo-mods-ble": ConfigPluginOptions<typeof import("@mankin/expo-mods-ble/build/withBLE")["default"]>;
-    "@mankin/expo-mods-jpush": ConfigPluginOptions<typeof import("@mankin/expo-mods-jpush/build/withJPush")["default"]>;
-    "@mankin/expo-mods-localized-name": ConfigPluginOptions<typeof import("@mankin/expo-mods-localized-name/build/withLocalizedName")["default"]>;
+    "@lugg/maps": FirstPluginOptions<[typeof import("@lugg/maps/plugin/build/index")["default"], typeof import("@lugg/maps/app.plugin.js"), typeof import("../../@lugg/maps/plugin/build/index")["default"]]>;
+    "@lyrahealth-inc/react-native-orientation-plugin": FirstPluginOptions<[typeof import("@lyrahealth-inc/react-native-orientation-plugin/build/withOrientation")["default"]]>;
+    "@mankin/expo-mods-append-build-version-suffix": FirstPluginOptions<[typeof import("@mankin/expo-mods-append-build-version-suffix/build/withSuffix")["default"]]>;
+    "@mankin/expo-mods-ble": FirstPluginOptions<[typeof import("@mankin/expo-mods-ble/build/withBLE")["default"]]>;
+    "@mankin/expo-mods-jpush": FirstPluginOptions<[typeof import("@mankin/expo-mods-jpush/build/withJPush")["default"]]>;
+    "@mankin/expo-mods-localized-name": FirstPluginOptions<[typeof import("@mankin/expo-mods-localized-name/build/withLocalizedName")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@maplibre/maplibre-react-native": FirstPluginOptions<
         [
             typeof import("@maplibre/maplibre-react-native/lib/typescript/commonjs/src/plugin/withMapLibre")["default"],
             typeof import("@maplibre/maplibre-react-native/plugin"),
             typeof import("@maplibre/maplibre-react-native/app.plugin.js"),
+            typeof import("../../@maplibre/maplibre-react-native/lib/typescript/commonjs/src/plugin/withMapLibre")["default"],
         ]
     >;
     // This package doesn't ship types for its config plugin:
     "@mapsindoors/react-native-maps-indoors-google-maps": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@mapsindoors/react-native-maps-indoors-mapbox": ConfigPluginOptions<unknown>;
-    "@matthewwarnes/react-native-ble-manager-plugin": ConfigPluginOptions<typeof import("@matthewwarnes/react-native-ble-manager-plugin/build/withBLE")["default"]>;
-    // Invalid types or not exported:
-    "@mikekhristo/expo-tiktok-opensdk": ConfigPluginOptions<typeof import("@mikekhristo/expo-tiktok-opensdk/plugin/build/withTikTokOpenSDK")["default"]>;
+    "@matthewwarnes/react-native-ble-manager-plugin": FirstPluginOptions<[typeof import("@matthewwarnes/react-native-ble-manager-plugin/build/withBLE")["default"]]>;
+    "@mikekhristo/expo-tiktok-opensdk": FirstPluginOptions<[typeof import("@mikekhristo/expo-tiktok-opensdk/plugin/build/withTikTokOpenSDK")]>;
     // This package doesn't ship types for its config plugin:
     "@mj-studio/react-native-naver-map": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@mobione/thermalib-expo": FirstPluginOptions<[typeof import("@mobione/thermalib-expo/plugin/build/index")["default"], typeof import("@mobione/thermalib-expo/app.plugin.js")]>;
+    "@mobione/thermalib-expo": FirstPluginOptions<
+        [typeof import("@mobione/thermalib-expo/plugin/build/index")["default"], typeof import("@mobione/thermalib-expo/app.plugin.js"), typeof import("../../@mobione/thermalib-expo/plugin/build/index")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "@moonetix/react-native-offerwall": ConfigPluginOptions<unknown>;
-    "@morrowdigital/watermelondb-expo-plugin": ConfigPluginOptions<typeof import("@morrowdigital/watermelondb-expo-plugin/build/withWatermelon")["default"]>;
-    "@mykin-ai/expo-audio-stream": ConfigPluginOptions<typeof import("@mykin-ai/expo-audio-stream/plugin/build/index")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@native-ui-org/native-modules": ConfigPluginOptions<typeof import("@native-ui-org/native-modules/app.plugin")["default"]>;
+    "@morrowdigital/watermelondb-expo-plugin": FirstPluginOptions<[typeof import("@morrowdigital/watermelondb-expo-plugin/build/withWatermelon")["default"]]>;
+    "@mykin-ai/expo-audio-stream": FirstPluginOptions<[typeof import("@mykin-ai/expo-audio-stream/plugin/build/index")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@native-ui-org/native-modules": FirstPluginOptions<[typeof import("@native-ui-org/native-modules/app.plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@naveen521kk/react-native-tokenizer": ConfigPluginOptions<unknown>;
-    "@niondigital/cleverpush-expo-config-plugin": ConfigPluginOptions<typeof import("@niondigital/cleverpush-expo-config-plugin/build/withCleverPush")["default"]>;
-    "@niondigital/widgets-expo-config-plugin": ConfigPluginOptions<typeof import("@niondigital/widgets-expo-config-plugin/build/withWidgets")["default"]>;
-    // This package doesn't ship types for its config plugin:
+    "@niondigital/cleverpush-expo-config-plugin": FirstPluginOptions<[typeof import("@niondigital/cleverpush-expo-config-plugin/build/withCleverPush")["default"]]>;
+    "@niondigital/widgets-expo-config-plugin": FirstPluginOptions<[typeof import("@niondigital/widgets-expo-config-plugin/build/withWidgets")["default"]]>;
+    // The latest version has no config plugin:
     "@notifee/react-native": ConfigPluginOptions<unknown>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@novastera-oss/rn-google-signin": FirstPluginOptions<[typeof import("@novastera-oss/rn-google-signin/app.plugin.js"), typeof import("@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@oleg_svetlichnyi/expo-icloud-storage": FirstPluginOptions<[typeof import("@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js"), typeof import("@oleg_svetlichnyi/expo-icloud-storage/app.plugin")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@novastera-oss/rn-google-signin": FirstPluginOptions<[typeof import("@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn")["default"], typeof import("@novastera-oss/rn-google-signin/app.plugin.js")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@oleg_svetlichnyi/expo-icloud-storage": FirstPluginOptions<[typeof import("@oleg_svetlichnyi/expo-icloud-storage/app.plugin")["default"], typeof import("@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@opacity-labs/react-native-opacity": FirstPluginOptions<[typeof import("@opacity-labs/react-native-opacity/expo-plugin/build/index")["default"], typeof import("@opacity-labs/react-native-opacity/app.plugin.js")]>;
+    "@opacity-labs/react-native-opacity": FirstPluginOptions<
+        [
+            typeof import("@opacity-labs/react-native-opacity/expo-plugin/build/index")["default"],
+            typeof import("@opacity-labs/react-native-opacity/app.plugin.js"),
+            typeof import("../../@opacity-labs/react-native-opacity/expo-plugin/build/index")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "@openreplay/react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@orbital-systems/react-native-esp-idf-provisioning": ConfigPluginOptions<unknown>;
-    "@peulda/expo-plugin-channel-io": ConfigPluginOptions<typeof import("@peulda/expo-plugin-channel-io/build/index")["default"]>;
+    "@peulda/expo-plugin-channel-io": FirstPluginOptions<[typeof import("@peulda/expo-plugin-channel-io/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@poilabs-dev/analysis-sdk-plugin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@poilabs-dev/navigation-sdk-plugin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@poilabs-dev/vd-navigation-sdk-plugin": ConfigPluginOptions<unknown>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@portone/react-native-sdk": FirstPluginOptions<[typeof import("@portone/react-native-sdk/plugin"), typeof import("@portone/react-native-sdk/lib/typescript/plugin")["default"]]>;
+    "@prisma/react-native": FirstPluginOptions<[typeof import("@prisma/react-native/plugin/build/index")["default"]]>;
+    "@react-native-ai/mlc": FirstPluginOptions<[typeof import("@react-native-ai/mlc/lib/typescript/expo-plugin")["default"]]>;
+    "@react-native-community/datetimepicker": FirstPluginOptions<[typeof import("@react-native-community/datetimepicker/plugin/build/withDateTimePickerStyles")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@portone/react-native-sdk": FirstPluginOptions<[typeof import("@portone/react-native-sdk/lib/typescript/plugin")["default"], typeof import("@portone/react-native-sdk/plugin")]>;
-    "@prisma/react-native": ConfigPluginOptions<typeof import("@prisma/react-native/plugin/build/index")["default"]>;
-    "@react-native-ai/mlc": ConfigPluginOptions<typeof import("@react-native-ai/mlc/lib/typescript/expo-plugin")["default"]>;
-    "@react-native-community/datetimepicker": ConfigPluginOptions<typeof import("@react-native-community/datetimepicker/plugin/build/withDateTimePickerStyles")["default"]>;
+    "@react-native-firebase/analytics": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/analytics/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/analytics/app.plugin"),
+            typeof import("../../@react-native-firebase/analytics/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/analytics": FirstPluginOptions<[typeof import("@react-native-firebase/analytics/plugin/build/index")["default"], typeof import("@react-native-firebase/analytics/app.plugin")]>;
+    "@react-native-firebase/app": FirstPluginOptions<
+        [typeof import("@react-native-firebase/app/plugin/build/index")["default"], typeof import("@react-native-firebase/app/app.plugin"), typeof import("../../@react-native-firebase/app/plugin/build/index")["default"]]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/app": FirstPluginOptions<[typeof import("@react-native-firebase/app/plugin/build/index")["default"], typeof import("@react-native-firebase/app/app.plugin")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/app-check": FirstPluginOptions<[typeof import("@react-native-firebase/app-check/plugin/build/index")["default"], typeof import("@react-native-firebase/app-check/app.plugin")]>;
+    "@react-native-firebase/app-check": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/app-check/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/app-check/app.plugin"),
+            typeof import("../../@react-native-firebase/app-check/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@react-native-firebase/app-distribution": FirstPluginOptions<
-        [typeof import("@react-native-firebase/app-distribution/plugin/build/index")["default"], typeof import("@react-native-firebase/app-distribution/app.plugin")]
+        [
+            typeof import("@react-native-firebase/app-distribution/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/app-distribution/app.plugin"),
+            typeof import("../../@react-native-firebase/app-distribution/plugin/build/index")["default"],
+        ]
     >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/auth": FirstPluginOptions<[typeof import("@react-native-firebase/auth/plugin/build/index")["default"], typeof import("@react-native-firebase/auth/app.plugin")]>;
+    "@react-native-firebase/auth": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/auth/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/auth/app.plugin"),
+            typeof import("../../@react-native-firebase/auth/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/crashlytics": FirstPluginOptions<[typeof import("@react-native-firebase/crashlytics/plugin/build/index")["default"], typeof import("@react-native-firebase/crashlytics/app.plugin")]>;
+    "@react-native-firebase/crashlytics": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/crashlytics/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/crashlytics/app.plugin"),
+            typeof import("../../@react-native-firebase/crashlytics/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/messaging": FirstPluginOptions<[typeof import("@react-native-firebase/messaging/plugin/build/index")["default"], typeof import("@react-native-firebase/messaging/app.plugin")]>;
+    "@react-native-firebase/messaging": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/messaging/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/messaging/app.plugin"),
+            typeof import("../../@react-native-firebase/messaging/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@react-native-firebase/perf": FirstPluginOptions<[typeof import("@react-native-firebase/perf/plugin/build/index")["default"], typeof import("@react-native-firebase/perf/app.plugin")]>;
+    "@react-native-firebase/perf": FirstPluginOptions<
+        [
+            typeof import("@react-native-firebase/perf/plugin/build/index")["default"],
+            typeof import("@react-native-firebase/perf/app.plugin"),
+            typeof import("../../@react-native-firebase/perf/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@react-native-google-signin/google-signin": FirstPluginOptions<
-        [typeof import("@react-native-google-signin/google-signin/plugin/build/withGoogleSignIn")["default"], typeof import("@react-native-google-signin/google-signin/app.plugin.js")]
+        [
+            typeof import("@react-native-google-signin/google-signin/plugin/build/withGoogleSignIn")["default"],
+            typeof import("@react-native-google-signin/google-signin/app.plugin.js"),
+            typeof import("../../@react-native-google-signin/google-signin/plugin/build/withGoogleSignIn")["default"],
+        ]
     >;
-    "@react-native-kakao/core": ConfigPluginOptions<typeof import("@react-native-kakao/core/expo-config-plugin/build/index")["default"]>;
-    "@react-native-runtimes/core": ConfigPluginOptions<typeof import("@react-native-runtimes/core/plugin/build/index")["default"]>;
-    "@react-native-seoul/kakao-login": ConfigPluginOptions<typeof import("@react-native-seoul/kakao-login/plugins/index")["default"]>;
-    "@react-native-seoul/naver-login": ConfigPluginOptions<typeof import("@react-native-seoul/naver-login/plugin/build/index")["default"]>;
+    "@react-native-kakao/core": FirstPluginOptions<[typeof import("@react-native-kakao/core/expo-config-plugin/build/index")["default"]]>;
+    "@react-native-runtimes/core": FirstPluginOptions<[typeof import("@react-native-runtimes/core/plugin/build/index")["default"]]>;
+    "@react-native-seoul/kakao-login": FirstPluginOptions<[typeof import("@react-native-seoul/kakao-login/plugins/index")["default"]]>;
+    "@react-native-seoul/naver-login": FirstPluginOptions<[typeof import("@react-native-seoul/naver-login/plugin/build/index")["default"]]>;
     "@react-native-swc/core": FirstPluginOptions<
         [typeof import("@react-native-swc/core/expo-plugin")["default"], typeof import("@react-native-swc/core/app.plugin.js"), typeof import("@react-native-swc/core/dist/expo-plugin")["default"]]
     >;
-    "@react-native-tvos/config-tv": ConfigPluginOptions<typeof import("@react-native-tvos/config-tv/build/withTV")["default"]>;
-    "@react-native-voice/voice": ConfigPluginOptions<typeof import("@react-native-voice/voice/plugin/build/withVoice")["default"]>;
-    "@reactvision/react-viro": ConfigPluginOptions<typeof import("@reactvision/react-viro/dist/plugins/withViro")["default"]>;
+    "@react-native-tvos/config-tv": FirstPluginOptions<[typeof import("@react-native-tvos/config-tv/build/withTV")["default"]]>;
+    "@react-native-voice/voice": FirstPluginOptions<[typeof import("@react-native-voice/voice/plugin/build/withVoice")["default"]]>;
+    "@reactvision/react-viro": FirstPluginOptions<[typeof import("@reactvision/react-viro/dist/plugins/withViro")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@reactvision/react-viro-onnx": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@reclaimprotocol/inapp-rn-sdk": FirstPluginOptions<[typeof import("@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index")["default"], typeof import("@reclaimprotocol/inapp-rn-sdk/app.plugin.js")]>;
+    "@reclaimprotocol/inapp-rn-sdk": FirstPluginOptions<
+        [
+            typeof import("@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index")["default"],
+            typeof import("@reclaimprotocol/inapp-rn-sdk/app.plugin.js"),
+            typeof import("../../@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@rnmapbox/maps": FirstPluginOptions<[typeof import("@rnmapbox/maps/plugin/build/withMapbox")["default"], typeof import("@rnmapbox/maps/app.plugin.js")]>;
+    "@rnmapbox/maps": FirstPluginOptions<
+        [typeof import("@rnmapbox/maps/plugin/build/withMapbox")["default"], typeof import("@rnmapbox/maps/app.plugin.js"), typeof import("../../@rnmapbox/maps/plugin/build/withMapbox")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "@rnmapbox/navigation": ConfigPluginOptions<unknown>;
-    "@rokt/react-native-sdk": ConfigPluginOptions<typeof import("@rokt/react-native-sdk/plugin/build/withRoktSDK")["default"]>;
+    "@rokt/react-native-sdk": FirstPluginOptions<[typeof import("@rokt/react-native-sdk/plugin/build/withRoktSDK")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@rollbird/react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@rownd/react-native": ConfigPluginOptions<unknown>;
-    "@sd-tech/rn-camera-face-blur": ConfigPluginOptions<typeof import("@sd-tech/rn-camera-face-blur/lib/typescript/expo-plugin/withVisionCamera")["default"]>;
-    "@sentry/react-native": ConfigPluginOptions<typeof import("@sentry/react-native/plugin/build/index")["default"]>;
-    "@sentry/react-native/expo": ConfigPluginOptions<typeof import("@sentry/react-native/plugin/build/index")["default"]>;
+    "@sd-tech/rn-camera-face-blur": FirstPluginOptions<[typeof import("@sd-tech/rn-camera-face-blur/lib/typescript/expo-plugin/withVisionCamera")["default"]]>;
+    "@sentry/react-native": FirstPluginOptions<[typeof import("@sentry/react-native/plugin/build/index")["default"]]>;
+    "@sentry/react-native/expo": FirstPluginOptions<[typeof import("@sentry/react-native/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@signops/react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@siteed/audio-studio": ConfigPluginOptions<unknown>;
-    // This package doesn't ship types for its config plugin:
+    // The latest version has no config plugin:
     "@siteed/expo-audio-studio": ConfigPluginOptions<unknown>;
-    "@softwhere-uz/react-native-myid": ConfigPluginOptions<typeof import("@softwhere-uz/react-native-myid/plugin/build/index")["default"]>;
+    "@softwhere-uz/react-native-myid": FirstPluginOptions<[typeof import("@softwhere-uz/react-native-myid/plugin/build/index")["default"]]>;
     // This package was removed from npm:
     "@solana-mobile/mobile-wallet-adapter-expo-bottom-sheet": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@solutionforest/android-health-connect": FirstPluginOptions<
-        [typeof import("@solutionforest/android-health-connect/plugin/build/index")["default"], typeof import("@solutionforest/android-health-connect/app.plugin.js")]
+        [
+            typeof import("@solutionforest/android-health-connect/plugin/build/index")["default"],
+            typeof import("@solutionforest/android-health-connect/app.plugin.js"),
+            typeof import("../../@solutionforest/android-health-connect/plugin/build/index")["default"],
+        ]
     >;
     // Invalid types or not exported:
-    "@spreen/ffmpeg-kit-react-native-config": ConfigPluginOptions<typeof import("@spreen/ffmpeg-kit-react-native-config/build/withFFMPEG")["default"]>;
+    "@spreen/ffmpeg-kit-react-native-config": FirstPluginOptions<[typeof import("@spreen/ffmpeg-kit-react-native-config/build/withFFMPEG")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@stonega/expo-google-signin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@stream-io/video-react-native-sdk": ConfigPluginOptions<unknown>;
-    "@stripe/stripe-react-native": ConfigPluginOptions<typeof import("@stripe/stripe-react-native/lib/typescript/src/plugin/withStripe")["default"]>;
-    "@stripe/stripe-terminal-react-native": ConfigPluginOptions<typeof import("@stripe/stripe-terminal-react-native/lib/typescript/src/plugin/withStripeTerminal")["default"]>;
-    "@superfan-app/spotify-auth": ConfigPluginOptions<typeof import("@superfan-app/spotify-auth/plugin/build/index")["default"]>;
-    "@survicate/react-native-survicate": ConfigPluginOptions<typeof import("@survicate/react-native-survicate/lib/typescript/expo/withSurvicate")["default"]>;
-    "@thedev132/expo-widgets": ConfigPluginOptions<typeof import("@thedev132/expo-widgets/plugin/build/index")["default"]>;
+    "@stripe/stripe-react-native": FirstPluginOptions<[typeof import("@stripe/stripe-react-native/lib/typescript/src/plugin/withStripe")["default"]]>;
+    "@stripe/stripe-terminal-react-native": FirstPluginOptions<[typeof import("@stripe/stripe-terminal-react-native/lib/typescript/src/plugin/withStripeTerminal")["default"]]>;
+    "@superfan-app/spotify-auth": FirstPluginOptions<[typeof import("@superfan-app/spotify-auth/plugin/build/index")["default"]]>;
+    "@survicate/react-native-survicate": FirstPluginOptions<[typeof import("@survicate/react-native-survicate/lib/typescript/expo/withSurvicate")["default"]]>;
+    "@thedev132/expo-widgets": FirstPluginOptions<[typeof import("@thedev132/expo-widgets/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@thoughtbot/react-native-social-auth": FirstPluginOptions<
-        [typeof import("@thoughtbot/react-native-social-auth/plugin/build/withSocialAuth")["default"], typeof import("@thoughtbot/react-native-social-auth/app.plugin.js")]
+        [
+            typeof import("@thoughtbot/react-native-social-auth/plugin/build/withSocialAuth")["default"],
+            typeof import("@thoughtbot/react-native-social-auth/app.plugin.js"),
+            typeof import("../../@thoughtbot/react-native-social-auth/plugin/build/withSocialAuth")["default"],
+        ]
     >;
-    "@threls/expo-pusher-beams": ConfigPluginOptions<typeof import("@threls/expo-pusher-beams/plugin/build/withPusherBeams")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
+    "@threls/expo-pusher-beams": FirstPluginOptions<[typeof import("@threls/expo-pusher-beams/plugin/build/withPusherBeams")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
     "@track-asia/trackasia-react-native": FirstPluginOptions<
         [
-            typeof import("@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios")["default"],
             typeof import("@track-asia/trackasia-react-native/plugin"),
             typeof import("@track-asia/trackasia-react-native/app.plugin.js"),
+            typeof import("@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios")["default"],
         ]
     >;
     // This package doesn't ship types for its config plugin:
@@ -301,28 +397,35 @@ export interface ThirdPartyAutomatedPlugins {
     "@tryvital/vital-core-react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@tryvital/vital-health-react-native": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@use-voltra/android-client": FirstPluginOptions<[typeof import("@use-voltra/android-client/expo-plugin/build/types/types")["default"], typeof import("@use-voltra/android-client/app.plugin")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "@use-voltra/ios-client": FirstPluginOptions<[typeof import("@use-voltra/ios-client/expo-plugin/build/types/types")["default"], typeof import("@use-voltra/ios-client/app.plugin")]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@use-voltra/android-client": FirstPluginOptions<[typeof import("@use-voltra/android-client/app.plugin"), typeof import("@use-voltra/android-client/expo-plugin/build/types/types")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "@use-voltra/ios-client": FirstPluginOptions<[typeof import("@use-voltra/ios-client/app.plugin"), typeof import("@use-voltra/ios-client/expo-plugin/build/types/types")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "@vietmap/vietmap-gl-react-native": FirstPluginOptions<
-        [typeof import("@vietmap/vietmap-gl-react-native/plugin/build/withVietmap")["default"], typeof import("@vietmap/vietmap-gl-react-native/plugin"), typeof import("@vietmap/vietmap-gl-react-native/app.plugin.js")]
+        [
+            typeof import("@vietmap/vietmap-gl-react-native/plugin/build/withVietmap")["default"],
+            typeof import("@vietmap/vietmap-gl-react-native/plugin"),
+            typeof import("@vietmap/vietmap-gl-react-native/app.plugin.js"),
+            typeof import("../../@vietmap/vietmap-gl-react-native/plugin/build/withVietmap")["default"],
+        ]
     >;
-    "@vivition/expo-camera": ConfigPluginOptions<typeof import("@vivition/expo-camera/plugin/build/withCamera")["default"]>;
+    "@vivition/expo-camera": FirstPluginOptions<[typeof import("@vivition/expo-camera/plugin/build/withCamera")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "@vonovak/react-native-theme-control": ConfigPluginOptions<unknown>;
-    "@woosmap/expo-plugin-geofencing-batch": ConfigPluginOptions<typeof import("@woosmap/expo-plugin-geofencing-batch/build/index")["default"]>;
-    "@wwdrew/expo-android-account-manager": ConfigPluginOptions<typeof import("@wwdrew/expo-android-account-manager/plugin/build/index")["default"]>;
+    "@woosmap/expo-plugin-geofencing-batch": FirstPluginOptions<[typeof import("@woosmap/expo-plugin-geofencing-batch/build/index")["default"]]>;
+    "@wwdrew/expo-android-account-manager": FirstPluginOptions<[typeof import("@wwdrew/expo-android-account-manager/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "@wwdrew/expo-spotify-sdk": FirstPluginOptions<[typeof import("@wwdrew/expo-spotify-sdk/plugin/build/index")["default"], typeof import("@wwdrew/expo-spotify-sdk/plugin")]>;
+    "@wwdrew/expo-spotify-sdk": FirstPluginOptions<
+        [typeof import("@wwdrew/expo-spotify-sdk/plugin/build/index")["default"], typeof import("@wwdrew/expo-spotify-sdk/plugin"), typeof import("../../@wwdrew/expo-spotify-sdk/plugin/build/index")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "@xmartlabs/react-native-line": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@youssefhenna/expo-enode-link-sdk": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "@youssefhenna/expo-mapbox-navigation": ConfigPluginOptions<unknown>;
-    "@zamplyy/react-native-vector-image-plugin": ConfigPluginOptions<typeof import("@zamplyy/react-native-vector-image-plugin/build/withVectorImage")["default"]>;
+    "@zamplyy/react-native-vector-image-plugin": FirstPluginOptions<[typeof import("@zamplyy/react-native-vector-image-plugin/build/withVectorImage")["default"]]>;
     "@zoontek/react-native-navigation-bar": FirstPluginOptions<
         [
             typeof import("@zoontek/react-native-navigation-bar/expo")["default"],
@@ -330,59 +433,72 @@ export interface ThirdPartyAutomatedPlugins {
             typeof import("@zoontek/react-native-navigation-bar/dist/typescript/expo")["default"],
         ]
     >;
-    "airship-expo-plugin": ConfigPluginOptions<typeof import("airship-expo-plugin/plugin/build/withAirship")["default"]>;
-    "android-glance-widget-expo": ConfigPluginOptions<typeof import("android-glance-widget-expo/plugin/build/index")["default"]>;
+    "airship-expo-plugin": FirstPluginOptions<[typeof import("airship-expo-plugin/plugin/build/withAirship")["default"]]>;
+    "android-glance-widget-expo": FirstPluginOptions<[typeof import("android-glance-widget-expo/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "app-icon-badge": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "apple-health": FirstPluginOptions<[typeof import("apple-health/plugin/build/index")["default"], typeof import("apple-health/app.plugin")]>;
-    "apple-healthkit-export": ConfigPluginOptions<typeof import("apple-healthkit-export/plugin/build/index")["default"]>;
-    "banuba-expo": ConfigPluginOptions<typeof import("banuba-expo/plugin/build/withBanuba")["default"]>;
-    "bitmovin-player-react-native": ConfigPluginOptions<typeof import("bitmovin-player-react-native/plugin/build/index")["default"]>;
-    "bitmovin-player-react-native-analytics-conviva": ConfigPluginOptions<typeof import("bitmovin-player-react-native-analytics-conviva/plugin/build/index")["default"]>;
-    "cleverpush-expo-plugin": ConfigPluginOptions<typeof import("cleverpush-expo-plugin/build/cleverpush/withCleverPush")["default"]>;
+    "apple-health": FirstPluginOptions<[typeof import("apple-health/plugin/build/index")["default"], typeof import("apple-health/app.plugin"), typeof import("../../apple-health/plugin/build/index")["default"]]>;
+    "apple-healthkit-export": FirstPluginOptions<[typeof import("apple-healthkit-export/plugin/build/index")["default"]]>;
+    "banuba-expo": FirstPluginOptions<[typeof import("banuba-expo/plugin/build/withBanuba")["default"]]>;
+    "bitmovin-player-react-native": FirstPluginOptions<[typeof import("bitmovin-player-react-native/plugin/build/index")["default"]]>;
+    "bitmovin-player-react-native-analytics-conviva": FirstPluginOptions<[typeof import("bitmovin-player-react-native-analytics-conviva/plugin/build/index")["default"]]>;
+    "cleverpush-expo-plugin": FirstPluginOptions<[typeof import("cleverpush-expo-plugin/build/cleverpush/withCleverPush")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "dojah-kyc-sdk-react-expo": ConfigPluginOptions<unknown>;
-    "expo-accessory-setup": ConfigPluginOptions<typeof import("expo-accessory-setup/plugin/build/index")["default"]>;
-    "expo-ads-facebook": ConfigPluginOptions<typeof import("expo-ads-facebook/plugin/build/withFacebookAds")["default"]>;
-    "expo-alarm-module": ConfigPluginOptions<typeof import("expo-alarm-module/plugin/build/withExpoAlarmModule")["default"]>;
-    "expo-aliyun-oss": ConfigPluginOptions<typeof import("expo-aliyun-oss/plugin/build/index")["default"]>;
-    "expo-aliyun-push": ConfigPluginOptions<typeof import("expo-aliyun-push/plugin/build/index")["default"]>;
-    "expo-alternate-app-icons": ConfigPluginOptions<typeof import("expo-alternate-app-icons/plugin/build/index")["default"]>;
-    "expo-android-pedometer": ConfigPluginOptions<typeof import("expo-android-pedometer/plugin/build/index")["default"]>;
-    "expo-app-auth": ConfigPluginOptions<typeof import("expo-app-auth/plugin/build/withAppAuth")["default"]>;
+    "expo-accessory-setup": FirstPluginOptions<[typeof import("expo-accessory-setup/plugin/build/index")["default"]]>;
+    "expo-ads-facebook": FirstPluginOptions<[typeof import("expo-ads-facebook/plugin/build/withFacebookAds")["default"]]>;
+    "expo-alarm-module": FirstPluginOptions<[typeof import("expo-alarm-module/plugin/build/withExpoAlarmModule")["default"]]>;
+    "expo-aliyun-oss": FirstPluginOptions<[typeof import("expo-aliyun-oss/plugin/build/index")["default"]]>;
+    "expo-aliyun-push": FirstPluginOptions<[typeof import("expo-aliyun-push/plugin/build/index")["default"]]>;
+    "expo-alternate-app-icons": FirstPluginOptions<[typeof import("expo-alternate-app-icons/plugin/build/index")["default"]]>;
+    "expo-android-pedometer": FirstPluginOptions<[typeof import("expo-android-pedometer/plugin/build/index")["default"]]>;
+    "expo-app-auth": FirstPluginOptions<[typeof import("expo-app-auth/plugin/build/withAppAuth")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-app-functions": FirstPluginOptions<[typeof import("expo-app-functions/plugin/build/index")["default"], typeof import("expo-app-functions/app.plugin.js")]>;
-    "expo-app-intents": ConfigPluginOptions<typeof import("expo-app-intents/plugin/build/withAppIntents")["default"]>;
-    "expo-appcenter": ConfigPluginOptions<typeof import("expo-appcenter/plugin/build/index")["default"]>;
-    "expo-apple-authentication": ConfigPluginOptions<typeof import("expo-apple-authentication/plugin/build/withAppleAuth")["default"]>;
+    "expo-app-functions": FirstPluginOptions<
+        [typeof import("expo-app-functions/plugin/build/index")["default"], typeof import("expo-app-functions/app.plugin.js"), typeof import("../../expo-app-functions/plugin/build/index")["default"]]
+    >;
+    "expo-app-intents": FirstPluginOptions<[typeof import("expo-app-intents/plugin/build/withAppIntents")["default"]]>;
+    "expo-appcenter": FirstPluginOptions<[typeof import("expo-appcenter/plugin/build/index")["default"]]>;
+    "expo-apple-authentication": FirstPluginOptions<[typeof import("expo-apple-authentication/plugin/build/withAppleAuth")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-applovin-ads": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-asset": FirstPluginOptions<[typeof import("expo-asset/plugin/build/withAssets")["default"], typeof import("expo-asset/plugin"), typeof import("expo-asset/app.plugin")]>;
-    "expo-assistant-functions": ConfigPluginOptions<typeof import("expo-assistant-functions/plugin/build/index")["default"]>;
-    "expo-audio": ConfigPluginOptions<typeof import("expo-audio/plugin/build/withAudio")["default"]>;
-    "expo-audio-studio": ConfigPluginOptions<typeof import("expo-audio-studio/plugin/build/withAudio")["default"]>;
-    "expo-av": ConfigPluginOptions<typeof import("expo-av/plugin/build/withAV")["default"]>;
-    "expo-background-fetch": ConfigPluginOptions<typeof import("expo-background-fetch/plugin/build/withBackgroundFetch")["default"]>;
+    "expo-asset": FirstPluginOptions<
+        [typeof import("expo-asset/plugin/build/withAssets")["default"], typeof import("expo-asset/plugin"), typeof import("expo-asset/app.plugin"), typeof import("../../expo-asset/plugin/build/withAssets")["default"]]
+    >;
+    "expo-assistant-functions": FirstPluginOptions<[typeof import("expo-assistant-functions/plugin/build/index")["default"]]>;
+    "expo-audio": FirstPluginOptions<[typeof import("expo-audio/plugin/build/withAudio")["default"]]>;
+    "expo-audio-studio": FirstPluginOptions<[typeof import("expo-audio-studio/plugin/build/withAudio")["default"]]>;
+    "expo-av": FirstPluginOptions<[typeof import("expo-av/plugin/build/withAV")["default"]]>;
+    "expo-background-fetch": FirstPluginOptions<[typeof import("expo-background-fetch/plugin/build/withBackgroundFetch")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-background-recording": ConfigPluginOptions<unknown>;
-    "expo-background-task": ConfigPluginOptions<typeof import("expo-background-task/plugin/build/withBackgroundTask")["default"]>;
-    "expo-banuba": ConfigPluginOptions<typeof import("expo-banuba/plugin/build/withBanuba")["default"]>;
-    "expo-barcode-scanner": ConfigPluginOptions<typeof import("expo-barcode-scanner/plugin/build/withBarcodeScanner")["default"]>;
+    "expo-background-task": FirstPluginOptions<[typeof import("expo-background-task/plugin/build/withBackgroundTask")["default"]]>;
+    "expo-banuba": FirstPluginOptions<[typeof import("expo-banuba/plugin/build/withBanuba")["default"]]>;
+    "expo-barcode-scanner": FirstPluginOptions<[typeof import("expo-barcode-scanner/plugin/build/withBarcodeScanner")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-bare-kit": FirstPluginOptions<[typeof import("expo-bare-kit/plugin/index")["default"], typeof import("expo-bare-kit/app.plugin.js")]>;
+    "expo-bare-kit": FirstPluginOptions<
+        [typeof import("expo-bare-kit/app.plugin"), typeof import("expo-bare-kit/app.plugin.js"), typeof import("../../expo-bare-kit/app.plugin"), typeof import("expo-bare-kit/plugin/index")]
+    >;
     "expo-beacon": FirstPluginOptions<[typeof import("expo-beacon/app.plugin")["default"], typeof import("expo-beacon/plugin")]>;
-    "expo-ble": ConfigPluginOptions<typeof import("expo-ble/plugin/build/index")["default"]>;
+    "expo-ble": FirstPluginOptions<[typeof import("expo-ble/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-ble-kit": FirstPluginOptions<[typeof import("expo-ble-kit/plugin/build/index")["default"], typeof import("expo-ble-kit/app.plugin.js")]>;
-    "expo-bonjour": ConfigPluginOptions<typeof import("expo-bonjour/plugin/build/index")["default"]>;
-    "expo-branch": ConfigPluginOptions<typeof import("expo-branch/plugin/build/withBranch")["default"]>;
-    "expo-brightness": ConfigPluginOptions<typeof import("expo-brightness/plugin/build/withBrightness")["default"]>;
-    "expo-brother-printer-sdk": ConfigPluginOptions<typeof import("expo-brother-printer-sdk/plugin/build/index")["default"]>;
+    "expo-ble-kit": FirstPluginOptions<[typeof import("expo-ble-kit/plugin/build/index")["default"], typeof import("expo-ble-kit/app.plugin.js"), typeof import("../../expo-ble-kit/plugin/build/index")["default"]]>;
+    "expo-bonjour": FirstPluginOptions<[typeof import("expo-bonjour/plugin/build/index")["default"]]>;
+    "expo-branch": FirstPluginOptions<[typeof import("expo-branch/plugin/build/withBranch")["default"]]>;
+    "expo-brightness": FirstPluginOptions<[typeof import("expo-brightness/plugin/build/withBrightness")["default"]]>;
+    "expo-brother-printer-sdk": FirstPluginOptions<[typeof import("expo-brother-printer-sdk/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-brownfield": FirstPluginOptions<[typeof import("expo-brownfield/plugin/build/withBrownfield")["default"], typeof import("expo-brownfield/plugin"), typeof import("expo-brownfield/app.plugin.js")]>;
-    "expo-build-flags": ConfigPluginOptions<typeof import("expo-build-flags/build/config-plugin/index")["default"]>;
+    "expo-brownfield": FirstPluginOptions<
+        [
+            typeof import("expo-brownfield/plugin/build/withBrownfield")["default"],
+            typeof import("expo-brownfield/plugin"),
+            typeof import("expo-brownfield/app.plugin.js"),
+            typeof import("../../expo-brownfield/plugin/build/withBrownfield")["default"],
+        ]
+    >;
+    "expo-build-flags": FirstPluginOptions<[typeof import("expo-build-flags/build/config-plugin/index")["default"]]>;
     "expo-build-properties": FirstPluginOptions<
         [
             typeof import("expo-build-properties")["default"],
@@ -394,84 +510,145 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "expo-cafebazaar-auth": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-calendar": FirstPluginOptions<[typeof import("expo-calendar/plugin/build/withCalendar")["default"], typeof import("expo-calendar/plugin"), typeof import("expo-calendar/app.plugin")]>;
+    "expo-calendar": FirstPluginOptions<
+        [
+            typeof import("expo-calendar/plugin/build/withCalendar")["default"],
+            typeof import("expo-calendar/plugin"),
+            typeof import("expo-calendar/app.plugin"),
+            typeof import("../../expo-calendar/plugin/build/withCalendar")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-callkit-telecom": FirstPluginOptions<[typeof import("expo-callkit-telecom/plugin/build/withExpoCallKitTelecom")["default"], typeof import("expo-callkit-telecom/app.plugin")]>;
-    "expo-camera": ConfigPluginOptions<typeof import("expo-camera/plugin/build/withCamera")["default"]>;
-    "expo-cellular": ConfigPluginOptions<typeof import("expo-cellular/plugin/build/withCellular")["default"]>;
-    "expo-check-installed-apps": ConfigPluginOptions<typeof import("expo-check-installed-apps/plugin/build/index")["default"]>;
+    "expo-callkit-telecom": FirstPluginOptions<
+        [
+            typeof import("expo-callkit-telecom/plugin/build/withExpoCallKitTelecom")["default"],
+            typeof import("expo-callkit-telecom/app.plugin"),
+            typeof import("../../expo-callkit-telecom/plugin/build/withExpoCallKitTelecom")["default"],
+        ]
+    >;
+    "expo-camera": FirstPluginOptions<[typeof import("expo-camera/plugin/build/withCamera")["default"]]>;
+    "expo-cellular": FirstPluginOptions<[typeof import("expo-cellular/plugin/build/withCellular")["default"]]>;
+    "expo-check-installed-apps": FirstPluginOptions<[typeof import("expo-check-installed-apps/plugin/build/index")["default"]]>;
     "expo-clear-keychain": FirstPluginOptions<[typeof import("expo-clear-keychain")["default"], typeof import("expo-clear-keychain/lib/typescript/module/src/index")["default"]]>;
-    "expo-color-space-plugin": ConfigPluginOptions<typeof import("expo-color-space-plugin/build/index")["default"]>;
-    "expo-config-plugin-ios-share-extension": ConfigPluginOptions<typeof import("expo-config-plugin-ios-share-extension/build/index")["default"]>;
+    "expo-color-space-plugin": FirstPluginOptions<[typeof import("expo-color-space-plugin/build/index")["default"]]>;
+    "expo-config-plugin-ios-share-extension": FirstPluginOptions<[typeof import("expo-config-plugin-ios-share-extension/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-contacts": FirstPluginOptions<[typeof import("expo-contacts/plugin/build/withContacts")["default"], typeof import("expo-contacts/plugin"), typeof import("expo-contacts/app.plugin")]>;
-    // This package doesn't ship types for its config plugin:
-    "expo-core-spotlight": ConfigPluginOptions<unknown>;
+    "expo-contacts": FirstPluginOptions<
+        [
+            typeof import("expo-contacts/plugin/build/withContacts")["default"],
+            typeof import("expo-contacts/plugin"),
+            typeof import("expo-contacts/app.plugin"),
+            typeof import("../../expo-contacts/plugin/build/withContacts")["default"],
+        ]
+    >;
+    // The latest version has no config plugin:
+    "expo-core-spotlight": FirstPluginOptions<[typeof import("expo-core-spotlight/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-custom-android-styles-plugin": ConfigPluginOptions<unknown>;
-    "expo-custom-assets": ConfigPluginOptions<typeof import("expo-custom-assets/build/index")["default"]>;
-    "expo-datadog": ConfigPluginOptions<typeof import("expo-datadog/build/plugin/index")["default"]>;
-    "expo-dev-client": ConfigPluginOptions<typeof import("expo-dev-client/plugin/build/withDevClient")["default"]>;
-    "expo-dev-launcher": ConfigPluginOptions<typeof import("expo-dev-launcher/plugin/build/withDevLauncher")["default"]>;
-    "expo-document-picker": ConfigPluginOptions<typeof import("expo-document-picker/plugin/build/withDocumentPicker")["default"]>;
-    "expo-dynamic-app-icon": ConfigPluginOptions<typeof import("expo-dynamic-app-icon/plugin/build/withDynamicIcon")["default"]>;
-    "expo-embed-android-unity-project": ConfigPluginOptions<typeof import("expo-embed-android-unity-project/build/index")["default"]>;
-    "expo-facebook": ConfigPluginOptions<typeof import("expo-facebook/plugin/build/withFacebook")["default"]>;
+    "expo-custom-assets": FirstPluginOptions<[typeof import("expo-custom-assets/build/index")["default"]]>;
+    "expo-datadog": FirstPluginOptions<[typeof import("expo-datadog/build/plugin/index")["default"]]>;
+    "expo-dev-client": FirstPluginOptions<[typeof import("expo-dev-client/plugin/build/withDevClient")["default"]]>;
+    "expo-dev-launcher": FirstPluginOptions<[typeof import("expo-dev-launcher/plugin/build/withDevLauncher")["default"]]>;
+    "expo-document-picker": FirstPluginOptions<[typeof import("expo-document-picker/plugin/build/withDocumentPicker")["default"]]>;
+    "expo-dynamic-app-icon": FirstPluginOptions<[typeof import("expo-dynamic-app-icon/plugin/build/withDynamicIcon")["default"]]>;
+    "expo-embed-android-unity-project": FirstPluginOptions<[typeof import("expo-embed-android-unity-project/build/index")["default"]]>;
+    "expo-facebook": FirstPluginOptions<[typeof import("expo-facebook/plugin/build/withFacebook")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-file-system": FirstPluginOptions<[typeof import("expo-file-system/plugin/build/withFileSystem")["default"], typeof import("expo-file-system/plugin"), typeof import("expo-file-system/app.plugin")]>;
+    "expo-file-system": FirstPluginOptions<
+        [
+            typeof import("expo-file-system/plugin/build/withFileSystem")["default"],
+            typeof import("expo-file-system/plugin"),
+            typeof import("expo-file-system/app.plugin"),
+            typeof import("../../expo-file-system/plugin/build/withFileSystem")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "expo-firebase-app-distribution": ConfigPluginOptions<unknown>;
-    "expo-firebase-core": ConfigPluginOptions<typeof import("expo-firebase-core/plugin/build/withFirebaseCore")["default"]>;
+    "expo-firebase-core": FirstPluginOptions<[typeof import("expo-firebase-core/plugin/build/withFirebaseCore")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-floating-bubble": ConfigPluginOptions<unknown>;
-    "expo-floating-bubble-overlay": ConfigPluginOptions<typeof import("expo-floating-bubble-overlay/plugin/build/index")["default"]>;
+    "expo-floating-bubble-overlay": FirstPluginOptions<[typeof import("expo-floating-bubble-overlay/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-font": FirstPluginOptions<[typeof import("expo-font/plugin/build/withFonts")["default"], typeof import("expo-font/plugin"), typeof import("expo-font/app.plugin")]>;
-    "expo-gaode-map": ConfigPluginOptions<typeof import("expo-gaode-map/plugin/build/withGaodeMap")["default"]>;
-    "expo-gaode-map-navigation": ConfigPluginOptions<typeof import("expo-gaode-map-navigation/plugin/build/withGaodeMap")["default"]>;
+    "expo-font": FirstPluginOptions<
+        [typeof import("expo-font/plugin/build/withFonts")["default"], typeof import("expo-font/plugin"), typeof import("expo-font/app.plugin"), typeof import("../../expo-font/plugin/build/withFonts")["default"]]
+    >;
+    "expo-gaode-map": FirstPluginOptions<[typeof import("expo-gaode-map/plugin/build/withGaodeMap")["default"]]>;
+    "expo-gaode-map-navigation": FirstPluginOptions<[typeof import("expo-gaode-map-navigation/plugin/build/withGaodeMap")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-gbk-converter": ConfigPluginOptions<unknown>;
-    "expo-google-sign-in": ConfigPluginOptions<typeof import("expo-google-sign-in/plugin/build/withGoogleSignIn")["default"]>;
-    "expo-gradle-ext-vars": ConfigPluginOptions<typeof import("expo-gradle-ext-vars/build/index")["default"]>;
-    // Invalid types or not exported:
-    "expo-gradle-jvmargs": ConfigPluginOptions<typeof import("expo-gradle-jvmargs/plugin/build/withGradleJvmArgs")["default"]>;
-    "expo-gradle-properties": ConfigPluginOptions<typeof import("expo-gradle-properties/build/index")["default"]>;
-    "expo-health-connect": ConfigPluginOptions<typeof import("expo-health-connect/build/withHealthConnect")["default"]>;
-    "expo-horizon-core": ConfigPluginOptions<typeof import("expo-horizon-core/plugin/build/withHorizon")["default"]>;
+    "expo-google-sign-in": FirstPluginOptions<[typeof import("expo-google-sign-in/plugin/build/withGoogleSignIn")["default"]]>;
+    "expo-gradle-ext-vars": FirstPluginOptions<[typeof import("expo-gradle-ext-vars/build/index")["default"]]>;
+    "expo-gradle-jvmargs": FirstPluginOptions<[typeof import("expo-gradle-jvmargs/plugin/build/withGradleJvmArgs")["default"]]>;
+    "expo-gradle-properties": FirstPluginOptions<[typeof import("expo-gradle-properties/build/index")["default"]]>;
+    "expo-health-connect": FirstPluginOptions<[typeof import("expo-health-connect/build/withHealthConnect")["default"]]>;
+    "expo-horizon-core": FirstPluginOptions<[typeof import("expo-horizon-core/plugin/build/withHorizon")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "expo-horizon-location": FirstPluginOptions<
-        [typeof import("expo-horizon-location/plugin/build/withLocation")["default"], typeof import("expo-horizon-location/plugin"), typeof import("expo-horizon-location/app.plugin")]
+        [
+            typeof import("expo-horizon-location/plugin/build/withLocation")["default"],
+            typeof import("expo-horizon-location/plugin"),
+            typeof import("expo-horizon-location/app.plugin"),
+            typeof import("../../expo-horizon-location/plugin/build/withLocation")["default"],
+        ]
     >;
-    "expo-horizon-notifications": ConfigPluginOptions<typeof import("expo-horizon-notifications/plugin/build/withNotifications")["default"]>;
-    "expo-iap": ConfigPluginOptions<typeof import("expo-iap/plugin/build/withIAP")["default"]>;
+    "expo-horizon-notifications": FirstPluginOptions<[typeof import("expo-horizon-notifications/plugin/build/withNotifications")["default"]]>;
+    "expo-iap": FirstPluginOptions<[typeof import("expo-iap/plugin/build/withIAP")["default"]]>;
     // Invalid types or not exported:
-    "expo-idnow-auto-ident-config-plugin": ConfigPluginOptions<typeof import("expo-idnow-auto-ident-config-plugin/build/withIdNowAutoIdent")["default"]>;
-    "expo-ignore-battery-optimizations": ConfigPluginOptions<typeof import("expo-ignore-battery-optimizations/plugin/build/withBatteryOptimizationPermissions")["default"]>;
+    "expo-idnow-auto-ident-config-plugin": FirstPluginOptions<[typeof import("expo-idnow-auto-ident-config-plugin/build/withIdNowAutoIdent")["default"]]>;
+    "expo-ignore-battery-optimizations": FirstPluginOptions<[typeof import("expo-ignore-battery-optimizations/plugin/build/withBatteryOptimizationPermissions")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-image": FirstPluginOptions<[typeof import("expo-image/plugin/build/withExpoImage")["default"], typeof import("expo-image/plugin"), typeof import("expo-image/app.plugin.js")]>;
-    "expo-image-picker": ConfigPluginOptions<typeof import("expo-image-picker/plugin/build/withImagePicker")["default"]>;
-    "expo-install-apps": ConfigPluginOptions<typeof import("expo-install-apps/plugin/build/withAppList")["default"]>;
+    "expo-image": FirstPluginOptions<
+        [
+            typeof import("expo-image/plugin/build/withExpoImage")["default"],
+            typeof import("expo-image/plugin"),
+            typeof import("expo-image/app.plugin.js"),
+            typeof import("../../expo-image/plugin/build/withExpoImage")["default"],
+        ]
+    >;
+    "expo-image-picker": FirstPluginOptions<[typeof import("expo-image-picker/plugin/build/withImagePicker")["default"]]>;
+    "expo-install-apps": FirstPluginOptions<[typeof import("expo-install-apps/plugin/build/withAppList")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-instant-app": ConfigPluginOptions<unknown>;
-    "expo-libvlc-player": ConfigPluginOptions<typeof import("expo-libvlc-player/plugin/build/withExpoLibVlcPlayer")["default"]>;
+    "expo-libvlc-player": FirstPluginOptions<[typeof import("expo-libvlc-player/plugin/build/withExpoLibVlcPlayer")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-liquid-glass-native": ConfigPluginOptions<unknown>;
-    "expo-live-activity": ConfigPluginOptions<typeof import("expo-live-activity/plugin/build/index")["default"]>;
+    "expo-live-activity": FirstPluginOptions<[typeof import("expo-live-activity/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-llm-mediapipe": ConfigPluginOptions<unknown>;
-    "expo-local-authentication": ConfigPluginOptions<typeof import("expo-local-authentication/plugin/build/withLocalAuthentication")["default"]>;
-    "expo-localization": ConfigPluginOptions<typeof import("expo-localization/plugin/build/withExpoLocalization")["default"]>;
+    "expo-local-authentication": FirstPluginOptions<[typeof import("expo-local-authentication/plugin/build/withLocalAuthentication")["default"]]>;
+    "expo-localization": FirstPluginOptions<[typeof import("expo-localization/plugin/build/withExpoLocalization")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-location": FirstPluginOptions<[typeof import("expo-location/plugin/build/withLocation")["default"], typeof import("expo-location/plugin"), typeof import("expo-location/app.plugin")]>;
-    "expo-mail-composer": ConfigPluginOptions<typeof import("expo-mail-composer/plugin/build/withMailComposer")["default"]>;
+    "expo-location": FirstPluginOptions<
+        [
+            typeof import("expo-location/plugin/build/withLocation")["default"],
+            typeof import("expo-location/plugin"),
+            typeof import("expo-location/app.plugin"),
+            typeof import("../../expo-location/plugin/build/withLocation")["default"],
+        ]
+    >;
+    "expo-mail-composer": FirstPluginOptions<[typeof import("expo-mail-composer/plugin/build/withMailComposer")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-maps": FirstPluginOptions<[typeof import("expo-maps/plugin/build/withMapsLocation")["default"], typeof import("expo-maps/plugin"), typeof import("expo-maps/app.plugin")]>;
+    "expo-maps": FirstPluginOptions<
+        [
+            typeof import("expo-maps/plugin/build/withMapsLocation")["default"],
+            typeof import("expo-maps/plugin"),
+            typeof import("expo-maps/app.plugin"),
+            typeof import("../../expo-maps/plugin/build/withMapsLocation")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "expo-mds": ConfigPluginOptions<unknown>;
-    "expo-media-control": ConfigPluginOptions<typeof import("expo-media-control/plugin/build/index")["default"]>;
-    "expo-media-control-car": ConfigPluginOptions<typeof import("expo-media-control-car/plugin/build/index")["default"]>;
+    "expo-media-control": FirstPluginOptions<[typeof import("expo-media-control/plugin/build/index")["default"]]>;
+    "expo-media-control-car": FirstPluginOptions<[typeof import("expo-media-control-car/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-media-library": FirstPluginOptions<[typeof import("expo-media-library/plugin/build/withMediaLibrary")["default"], typeof import("expo-media-library/plugin"), typeof import("expo-media-library/app.plugin")]>;
+    "expo-media-library": FirstPluginOptions<
+        [
+            typeof import("expo-media-library/plugin/build/withMediaLibrary")["default"],
+            typeof import("expo-media-library/plugin"),
+            typeof import("expo-media-library/app.plugin"),
+            typeof import("../../expo-media-library/plugin/build/withMediaLibrary")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "expo-motion-detector": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -480,110 +657,151 @@ export interface ThirdPartyAutomatedPlugins {
     "expo-music-picker": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "expo-native-alipay": ConfigPluginOptions<unknown>;
-    "expo-native-asset": ConfigPluginOptions<typeof import("expo-native-asset/build/index")["default"]>;
-    "expo-native-lockfiles": ConfigPluginOptions<typeof import("expo-native-lockfiles/plugin/build/lockfile-plugin")["default"]>;
+    "expo-native-asset": FirstPluginOptions<[typeof import("expo-native-asset/build/index")["default"]]>;
+    "expo-native-lockfiles": FirstPluginOptions<[typeof import("expo-native-lockfiles/plugin/build/lockfile-plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-native-sheet-emojis": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "expo-native-wechat": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "expo-navigation-bar": FirstPluginOptions<
-        [typeof import("expo-navigation-bar/plugin/build/withNavigationBar")["default"], typeof import("expo-navigation-bar/plugin"), typeof import("expo-navigation-bar/app.plugin.js")]
+        [
+            typeof import("expo-navigation-bar/plugin/build/withNavigationBar")["default"],
+            typeof import("expo-navigation-bar/plugin"),
+            typeof import("expo-navigation-bar/app.plugin.js"),
+            typeof import("../../expo-navigation-bar/plugin/build/withNavigationBar")["default"],
+        ]
     >;
-    "expo-notifications": ConfigPluginOptions<typeof import("expo-notifications/plugin/build/withNotifications")["default"]>;
+    "expo-notifications": FirstPluginOptions<[typeof import("expo-notifications/plugin/build/withNotifications")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-numerator": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-observe": FirstPluginOptions<[typeof import("expo-observe/plugin/build/withObserve")["default"], typeof import("expo-observe/app.plugin.js")]>;
-    "expo-payments-stripe": ConfigPluginOptions<typeof import("expo-payments-stripe/plugin/build/withStripe")["default"]>;
+    "expo-observe": FirstPluginOptions<
+        [typeof import("expo-observe/plugin/build/withObserve")["default"], typeof import("expo-observe/app.plugin.js"), typeof import("../../expo-observe/plugin/build/withObserve")["default"]]
+    >;
+    "expo-payments-stripe": FirstPluginOptions<[typeof import("expo-payments-stripe/plugin/build/withStripe")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-picture-in-picture": ConfigPluginOptions<unknown>;
-    "expo-pip": ConfigPluginOptions<typeof import("expo-pip/plugin/build/index")["default"]>;
+    "expo-pip": FirstPluginOptions<[typeof import("expo-pip/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-pod-pinner": ConfigPluginOptions<unknown>;
-    "expo-privacy-image": ConfigPluginOptions<typeof import("expo-privacy-image/plugin/build/index")["default"]>;
-    "expo-privacy-manifest-polyfill-plugin": ConfigPluginOptions<typeof import("expo-privacy-manifest-polyfill-plugin/build/withExpoPrivacyManifestPolyfillPlugin")["default"]>;
-    "expo-qq": ConfigPluginOptions<typeof import("expo-qq/plugin/build/index")["default"]>;
-    "expo-quest-notifications": ConfigPluginOptions<typeof import("expo-quest-notifications/plugin/build/withNotifications")["default"]>;
+    "expo-privacy-image": FirstPluginOptions<[typeof import("expo-privacy-image/plugin/build/index")["default"]]>;
+    "expo-privacy-manifest-polyfill-plugin": FirstPluginOptions<[typeof import("expo-privacy-manifest-polyfill-plugin/build/withExpoPrivacyManifestPolyfillPlugin")["default"]]>;
+    "expo-qq": FirstPluginOptions<[typeof import("expo-qq/plugin/build/index")["default"]]>;
+    "expo-quest-notifications": FirstPluginOptions<[typeof import("expo-quest-notifications/plugin/build/withNotifications")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-quick-actions": FirstPluginOptions<[typeof import("expo-quick-actions/plugin/build/index")["default"], typeof import("expo-quick-actions/app.plugin")]>;
+    "expo-quick-actions": FirstPluginOptions<
+        [typeof import("expo-quick-actions/plugin/build/index")["default"], typeof import("expo-quick-actions/app.plugin"), typeof import("../../expo-quick-actions/plugin/build/index")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "expo-react-native-freshchat": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "expo-release-signing": ConfigPluginOptions<unknown>;
-    "expo-request-more-ram": ConfigPluginOptions<typeof import("expo-request-more-ram/build/index")["default"]>;
-    "expo-required-hardware": ConfigPluginOptions<typeof import("expo-required-hardware/build/withRequiredHardware")["default"]>;
+    "expo-request-more-ram": FirstPluginOptions<[typeof import("expo-request-more-ram/build/index")["default"]]>;
+    "expo-required-hardware": FirstPluginOptions<[typeof import("expo-required-hardware/build/withRequiredHardware")["default"]]>;
     "expo-reverse-tcp": FirstPluginOptions<[typeof import("expo-reverse-tcp")["default"], typeof import("expo-reverse-tcp/dist/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-roomplan": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-router": FirstPluginOptions<[typeof import("expo-router/plugin/build/index")["default"], typeof import("expo-router/plugin"), typeof import("expo-router/app.plugin.js")]>;
-    "expo-ruler": ConfigPluginOptions<typeof import("expo-ruler/build/withRuler")["default"]>;
+    "expo-router": FirstPluginOptions<
+        [typeof import("expo-router/plugin/build/index")["default"], typeof import("expo-router/plugin"), typeof import("expo-router/app.plugin.js"), typeof import("../../expo-router/plugin/build/index")["default"]]
+    >;
+    "expo-ruler": FirstPluginOptions<[typeof import("expo-ruler/build/withRuler")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-saf-scan": ConfigPluginOptions<unknown>;
-    "expo-screen-orientation": ConfigPluginOptions<typeof import("expo-screen-orientation/plugin/build/withScreenOrientation")["default"]>;
-    "expo-screen-time": ConfigPluginOptions<typeof import("expo-screen-time/plugin/build/index")["default"]>;
-    "expo-secure-store": ConfigPluginOptions<typeof import("expo-secure-store/plugin/build/withSecureStore")["default"]>;
-    "expo-sensors": ConfigPluginOptions<typeof import("expo-sensors/plugin/build/withSensors")["default"]>;
-    "expo-share-extension": ConfigPluginOptions<typeof import("expo-share-extension/plugin/build/index")["default"]>;
-    "expo-share-intent": ConfigPluginOptions<typeof import("expo-share-intent/plugin/build/index")["default"]>;
-    "expo-sharing": ConfigPluginOptions<typeof import("expo-sharing/plugin/build/index")["default"]>;
-    "expo-shazamkit": ConfigPluginOptions<typeof import("expo-shazamkit/plugin/build/withShazamKit")["default"]>;
-    "expo-signature": ConfigPluginOptions<typeof import("expo-signature/plugin/build/withLocalAuthentication")["default"]>;
+    "expo-screen-orientation": FirstPluginOptions<[typeof import("expo-screen-orientation/plugin/build/withScreenOrientation")["default"]]>;
+    "expo-screen-time": FirstPluginOptions<[typeof import("expo-screen-time/plugin/build/index")["default"]]>;
+    "expo-secure-store": FirstPluginOptions<[typeof import("expo-secure-store/plugin/build/withSecureStore")["default"]]>;
+    "expo-sensors": FirstPluginOptions<[typeof import("expo-sensors/plugin/build/withSensors")["default"]]>;
+    "expo-share-extension": FirstPluginOptions<[typeof import("expo-share-extension/plugin/build/index")["default"]]>;
+    "expo-share-intent": FirstPluginOptions<[typeof import("expo-share-intent/plugin/build/index")["default"]]>;
+    "expo-sharing": FirstPluginOptions<[typeof import("expo-sharing/plugin/build/index")["default"]]>;
+    "expo-shazamkit": FirstPluginOptions<[typeof import("expo-shazamkit/plugin/build/withShazamKit")["default"]]>;
+    "expo-signature": FirstPluginOptions<[typeof import("expo-signature/plugin/build/withLocalAuthentication")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-speech-recognition": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-splash-screen": FirstPluginOptions<[typeof import("expo-splash-screen/plugin/build/withSplashScreen")["default"], typeof import("expo-splash-screen/plugin"), typeof import("expo-splash-screen/app.plugin.js")]>;
+    "expo-splash-screen": FirstPluginOptions<
+        [
+            typeof import("expo-splash-screen/plugin/build/withSplashScreen")["default"],
+            typeof import("expo-splash-screen/plugin"),
+            typeof import("expo-splash-screen/app.plugin.js"),
+            typeof import("../../expo-splash-screen/plugin/build/withSplashScreen")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-sqlite": FirstPluginOptions<[typeof import("expo-sqlite/plugin/build/withSQLite")["default"], typeof import("expo-sqlite/plugin"), typeof import("expo-sqlite/app.plugin.js")]>;
+    "expo-sqlite": FirstPluginOptions<
+        [
+            typeof import("expo-sqlite/plugin/build/withSQLite")["default"],
+            typeof import("expo-sqlite/plugin"),
+            typeof import("expo-sqlite/app.plugin.js"),
+            typeof import("../../expo-sqlite/plugin/build/withSQLite")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-status-bar": FirstPluginOptions<[typeof import("expo-status-bar/plugin/build/withStatusBar")["default"], typeof import("expo-status-bar/plugin"), typeof import("expo-status-bar/app.plugin.js")]>;
-    "expo-stores-games-services": ConfigPluginOptions<typeof import("expo-stores-games-services/plugin/build/index")["default"]>;
+    "expo-status-bar": FirstPluginOptions<
+        [
+            typeof import("expo-status-bar/plugin/build/withStatusBar")["default"],
+            typeof import("expo-status-bar/plugin"),
+            typeof import("expo-status-bar/app.plugin.js"),
+            typeof import("../../expo-status-bar/plugin/build/withStatusBar")["default"],
+        ]
+    >;
+    "expo-stores-games-services": FirstPluginOptions<[typeof import("expo-stores-games-services/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-stream-audio": ConfigPluginOptions<unknown>;
-    "expo-stt": ConfigPluginOptions<typeof import("expo-stt/plugin/build/withSpeechRecognition")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-superwall": ConfigPluginOptions<typeof import("expo-superwall/plugin/build/index")["default"]>;
-    "expo-system-ui": ConfigPluginOptions<typeof import("expo-system-ui/plugin/build/withSystemUI")["default"]>;
-    "expo-tappay-line-pay": ConfigPluginOptions<typeof import("expo-tappay-line-pay/plugin/build/index")["default"]>;
-    "expo-task-manager": ConfigPluginOptions<typeof import("expo-task-manager/plugin/build/withTaskManager")["default"]>;
-    "expo-tencent-trtc": ConfigPluginOptions<typeof import("expo-tencent-trtc/plugin/build/index")["default"]>;
-    "expo-tracking-transparency": ConfigPluginOptions<typeof import("expo-tracking-transparency/plugin/build/withTrackingTransparency")["default"]>;
-    "expo-truecaller": ConfigPluginOptions<typeof import("expo-truecaller/plugin/build/index")["default"]>;
+    "expo-stt": FirstPluginOptions<[typeof import("expo-stt/plugin/build/withSpeechRecognition")["default"]]>;
+    // The latest version has no config plugin:
+    "expo-superwall": FirstPluginOptions<[typeof import("expo-superwall/plugin/build/index")["default"], typeof import("../../expo-superwall/plugin/build/index")["default"]]>;
+    "expo-system-ui": FirstPluginOptions<[typeof import("expo-system-ui/plugin/build/withSystemUI")["default"]]>;
+    "expo-tappay-line-pay": FirstPluginOptions<[typeof import("expo-tappay-line-pay/plugin/build/index")["default"]]>;
+    "expo-task-manager": FirstPluginOptions<[typeof import("expo-task-manager/plugin/build/withTaskManager")["default"]]>;
+    "expo-tencent-trtc": FirstPluginOptions<[typeof import("expo-tencent-trtc/plugin/build/index")["default"]]>;
+    "expo-tracking-transparency": FirstPluginOptions<[typeof import("expo-tracking-transparency/plugin/build/withTrackingTransparency")["default"]]>;
+    "expo-truecaller": FirstPluginOptions<[typeof import("expo-truecaller/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-umeng": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "expo-umeng-analytics": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-updates": FirstPluginOptions<[typeof import("expo-updates/plugin/build/withUpdates")["default"], typeof import("expo-updates/plugin")]>;
-    "expo-user-identity": ConfigPluginOptions<typeof import("expo-user-identity/plugin/build/index")["default"]>;
+    "expo-updates": FirstPluginOptions<[typeof import("expo-updates/plugin/build/withUpdates")["default"], typeof import("expo-updates/plugin"), typeof import("../../expo-updates/plugin/build/withUpdates")["default"]]>;
+    "expo-user-identity": FirstPluginOptions<[typeof import("expo-user-identity/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-vas-lib": ConfigPluginOptions<unknown>;
-    "expo-video": ConfigPluginOptions<typeof import("expo-video/plugin/build/withExpoVideo")["default"]>;
-    "expo-vision-image-scanner": ConfigPluginOptions<typeof import("expo-vision-image-scanner/plugin/build/index")["default"]>;
+    "expo-video": FirstPluginOptions<[typeof import("expo-video/plugin/build/withExpoVideo")["default"]]>;
+    "expo-vision-image-scanner": FirstPluginOptions<[typeof import("expo-vision-image-scanner/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "expo-web-browser": FirstPluginOptions<[typeof import("expo-web-browser/plugin/build/withWebBrowser")["default"], typeof import("expo-web-browser/plugin"), typeof import("expo-web-browser/app.plugin.js")]>;
-    "expo-wechat": ConfigPluginOptions<typeof import("expo-wechat/plugin/build/index")["default"]>;
-    "expo-whisper": ConfigPluginOptions<typeof import("expo-whisper/plugin/src/index")["default"]>;
-    "expo-widgets": ConfigPluginOptions<typeof import("expo-widgets/plugin/build/withWidgets")["default"]>;
+    "expo-web-browser": FirstPluginOptions<
+        [
+            typeof import("expo-web-browser/plugin/build/withWebBrowser")["default"],
+            typeof import("expo-web-browser/plugin"),
+            typeof import("expo-web-browser/app.plugin.js"),
+            typeof import("../../expo-web-browser/plugin/build/withWebBrowser")["default"],
+        ]
+    >;
+    "expo-wechat": FirstPluginOptions<[typeof import("expo-wechat/plugin/build/index")["default"]]>;
+    "expo-whisper": FirstPluginOptions<[typeof import("expo-whisper/plugin/src/index")["default"]]>;
+    "expo-widgets": FirstPluginOptions<[typeof import("expo-widgets/plugin/build/withWidgets")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-wireguard": ConfigPluginOptions<unknown>;
-    "expo-yandex-mapkit": ConfigPluginOptions<typeof import("expo-yandex-mapkit/plugin/build/index")["default"]>;
+    "expo-yandex-mapkit": FirstPluginOptions<[typeof import("expo-yandex-mapkit/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "expo-zendesk-messaging": ConfigPluginOptions<unknown>;
-    "ez-expo-share": ConfigPluginOptions<typeof import("ez-expo-share/plugin/build/withShareExtension")["default"]>;
-    "ez-zendesk-unified-sdk": ConfigPluginOptions<typeof import("ez-zendesk-unified-sdk/plugin/build/index")["default"]>;
-    "fork-expo-document-picker": ConfigPluginOptions<typeof import("fork-expo-document-picker/plugin/build/withDocumentPicker")["default"]>;
-    "freerasp-react-native": ConfigPluginOptions<typeof import("freerasp-react-native/plugin/build/index")["default"]>;
-    "hypertrack-sdk-expo": ConfigPluginOptions<typeof import("hypertrack-sdk-expo/build/index")["default"]>;
-    "instabug-reactnative": ConfigPluginOptions<typeof import("instabug-reactnative/plugin/src/index")["default"]>;
+    "ez-expo-share": FirstPluginOptions<[typeof import("ez-expo-share/plugin/build/withShareExtension")["default"]]>;
+    "ez-zendesk-unified-sdk": FirstPluginOptions<[typeof import("ez-zendesk-unified-sdk/plugin/build/index")["default"]]>;
+    "fork-expo-document-picker": FirstPluginOptions<[typeof import("fork-expo-document-picker/plugin/build/withDocumentPicker")["default"]]>;
+    "freerasp-react-native": FirstPluginOptions<[typeof import("freerasp-react-native/plugin/build/index")["default"]]>;
+    "hypertrack-sdk-expo": FirstPluginOptions<[typeof import("hypertrack-sdk-expo/build/index")["default"]]>;
+    "instabug-reactnative": FirstPluginOptions<[typeof import("instabug-reactnative/plugin/src/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "jpush-expo-config-plugin": ConfigPluginOptions<unknown>;
-    "karte-expo-plugin": ConfigPluginOptions<typeof import("karte-expo-plugin/build/withKarte")["default"]>;
-    "letro-passport": ConfigPluginOptions<typeof import("letro-passport/plugin/build/index")["default"]>;
-    "llama.rn": ConfigPluginOptions<typeof import("llama.rn/lib/typescript/expo-plugin/withLlamaRN")["default"]>;
+    "karte-expo-plugin": FirstPluginOptions<[typeof import("karte-expo-plugin/build/withKarte")["default"]]>;
+    "letro-passport": FirstPluginOptions<[typeof import("letro-passport/plugin/build/index")["default"]]>;
+    "llama.rn": FirstPluginOptions<[typeof import("llama.rn/lib/typescript/expo-plugin/withLlamaRN")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "mindbox-expo-plugin": FirstPluginOptions<[typeof import("mindbox-expo-plugin/build/withMindbox")["default"], typeof import("mindbox-expo-plugin/app.plugin.js")]>;
+    "mindbox-expo-plugin": FirstPluginOptions<
+        [typeof import("mindbox-expo-plugin/build/withMindbox")["default"], typeof import("mindbox-expo-plugin/app.plugin.js"), typeof import("../../mindbox-expo-plugin/build/withMindbox")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "munim-bluetooth": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -595,90 +813,122 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "munim-wifi": ConfigPluginOptions<unknown>;
     "mx-jpush-expo": FirstPluginOptions<[typeof import("mx-jpush-expo/plugin/build/index")["default"], typeof import("mx-jpush-expo/app.plugin")["default"]]>;
-    "newrelic-react-native-agent": ConfigPluginOptions<typeof import("newrelic-react-native-agent/plugin/build/index")["default"]>;
+    "newrelic-react-native-agent": FirstPluginOptions<[typeof import("newrelic-react-native-agent/plugin/build/index")["default"]]>;
     "onesignal-expo-plugin": FirstPluginOptions<
         [typeof import("onesignal-expo-plugin")["default"], typeof import("onesignal-expo-plugin/plugin"), typeof import("onesignal-expo-plugin/build/onesignal/withOneSignal")["default"]]
     >;
     // This package doesn't ship types for its config plugin:
     "onnxruntime-react-native": ConfigPluginOptions<unknown>;
-    opuslib: ConfigPluginOptions<typeof import("opuslib/plugin/build/withOpuslib")["default"]>;
-    "patch-project": ConfigPluginOptions<typeof import("patch-project/build/withPatchPlugin")["default"]>;
-    "pushwoosh-expo-plugin": ConfigPluginOptions<typeof import("pushwoosh-expo-plugin/plugin/build/withPushwoosh")["default"]>;
+    opuslib: FirstPluginOptions<[typeof import("opuslib/plugin/build/withOpuslib")["default"]]>;
+    "patch-project": FirstPluginOptions<[typeof import("patch-project/build/withPatchPlugin")["default"]]>;
+    "pushwoosh-expo-plugin": FirstPluginOptions<[typeof import("pushwoosh-expo-plugin/plugin/build/withPushwoosh")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "pushy-expo-plugin": ConfigPluginOptions<unknown>;
     "react-native-adapty": FirstPluginOptions<[typeof import("react-native-adapty/plugin/build/index")["default"], typeof import("react-native-adapty/plugin/with-adapty")["default"]]>;
-    "react-native-add-calendar-event": ConfigPluginOptions<typeof import("react-native-add-calendar-event/plugin/build/withAddCalendarEvent")["default"]>;
-    "react-native-admob-native-ads": ConfigPluginOptions<typeof import("react-native-admob-native-ads/plugin/build/withAdmobNativeAds")["default"]>;
+    "react-native-add-calendar-event": FirstPluginOptions<[typeof import("react-native-add-calendar-event/plugin/build/withAddCalendarEvent")["default"]]>;
+    "react-native-admob-native-ads": FirstPluginOptions<[typeof import("react-native-admob-native-ads/plugin/build/withAdmobNativeAds")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-alpr": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-altitude-plugin": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-android-widget": ConfigPluginOptions<unknown>;
-    "react-native-app-auth": ConfigPluginOptions<typeof import("react-native-app-auth/plugin/build/index")["default"]>;
-    "react-native-app-clip": ConfigPluginOptions<typeof import("react-native-app-clip/plugin/build/index")["default"]>;
+    "react-native-app-auth": FirstPluginOptions<[typeof import("react-native-app-auth/plugin/build/index")["default"]]>;
+    "react-native-app-clip": FirstPluginOptions<[typeof import("react-native-app-clip/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-appsflyer": ConfigPluginOptions<unknown>;
-    "react-native-appy": ConfigPluginOptions<typeof import("react-native-appy/plugin/build/index")["default"]>;
+    "react-native-appy": FirstPluginOptions<[typeof import("react-native-appy/plugin/build/index")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-attribution-token": FirstPluginOptions<[typeof import("react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-attribution-token": ConfigPluginOptions<typeof import("react-native-attribution-token/lib/typescript/expo-plugin/withBoringSSLFix")["default"]>;
+    "react-native-audio-api": FirstPluginOptions<
+        [
+            typeof import("react-native-audio-api/lib/typescript/module/plugin/withAudioAPI")["default"],
+            typeof import("react-native-audio-api/app.plugin.js"),
+            typeof import("../../react-native-audio-api/lib/typescript/module/plugin/withAudioAPI")["default"],
+            typeof import("react-native-audio-api/lib/typescript/plugin/withAudioAPI")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-audio-api": FirstPluginOptions<[typeof import("react-native-audio-api/lib/typescript/plugin/withAudioAPI")["default"], typeof import("react-native-audio-api/app.plugin.js")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-audio-recorder-player": ConfigPluginOptions<typeof import("react-native-audio-recorder-player/lib/typescript/plugin/src/index")["default"]>;
-    "react-native-auth0": ConfigPluginOptions<typeof import("react-native-auth0/src/plugin/withAuth0")["default"]>;
+    "react-native-audio-recorder-player": FirstPluginOptions<
+        [typeof import("react-native-audio-recorder-player/lib/typescript/plugin/src/index")["default"], typeof import("../../react-native-audio-recorder-player/lib/typescript/plugin/src/index")["default"]]
+    >;
+    "react-native-auth0": FirstPluginOptions<[typeof import("react-native-auth0/src/plugin/withAuth0")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-auto-skeleton": ConfigPluginOptions<unknown>;
-    "react-native-background-fetch": ConfigPluginOptions<typeof import("react-native-background-fetch/expo/plugin/build/index")["default"]>;
-    "react-native-background-geolocation": ConfigPluginOptions<typeof import("react-native-background-geolocation/expo/plugin/build/index")["default"]>;
+    "react-native-background-fetch": FirstPluginOptions<[typeof import("react-native-background-fetch/expo/plugin/build/index")["default"]]>;
+    "react-native-background-geolocation": FirstPluginOptions<[typeof import("react-native-background-geolocation/expo/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-beacon-kit": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-better-maps": FirstPluginOptions<[typeof import("react-native-better-maps/plugin/build/ios")["default"], typeof import("react-native-better-maps/app.plugin.js")]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-better-maps": FirstPluginOptions<[typeof import("react-native-better-maps/app.plugin.js"), typeof import("react-native-better-maps/plugin/build/ios")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-bg-timer-plus": FirstPluginOptions<
-        [typeof import("react-native-bg-timer-plus/plugin/build/index")["default"], typeof import("react-native-bg-timer-plus/plugin"), typeof import("react-native-bg-timer-plus/app.plugin.js")]
+        [
+            typeof import("react-native-bg-timer-plus/plugin/build/index")["default"],
+            typeof import("react-native-bg-timer-plus/plugin"),
+            typeof import("react-native-bg-timer-plus/app.plugin.js"),
+            typeof import("../../react-native-bg-timer-plus/plugin/build/index")["default"],
+        ]
     >;
     // This package doesn't ship types for its config plugin:
     "react-native-blasted-image": ConfigPluginOptions<unknown>;
-    "react-native-ble-manager": ConfigPluginOptions<typeof import("react-native-ble-manager/plugin/build/withBLE")["default"]>;
-    "react-native-ble-plx": ConfigPluginOptions<typeof import("react-native-ble-plx/plugin/build/withBLE")["default"]>;
+    "react-native-ble-manager": FirstPluginOptions<[typeof import("react-native-ble-manager/plugin/build/withBLE")["default"]]>;
+    "react-native-ble-plx": FirstPluginOptions<[typeof import("react-native-ble-plx/plugin/build/withBLE")["default"]]>;
     "react-native-bootsplash": FirstPluginOptions<
         [typeof import("react-native-bootsplash/expo")["withBootSplash"], typeof import("react-native-bootsplash/app.plugin.js"), typeof import("react-native-bootsplash/dist/typescript/expo")["withBootSplash"]]
     >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-bottom-tabs": FirstPluginOptions<[typeof import("react-native-bottom-tabs/lib/typescript/src/expo")["default"], typeof import("react-native-bottom-tabs/app.plugin.js")]>;
+    "react-native-bottom-tabs": FirstPluginOptions<
+        [
+            typeof import("react-native-bottom-tabs/lib/typescript/src/expo")["default"],
+            typeof import("react-native-bottom-tabs/app.plugin.js"),
+            typeof import("../../react-native-bottom-tabs/lib/typescript/src/expo")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "react-native-cache-video": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-candle": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-capture-protection": ConfigPluginOptions<unknown>;
-    "react-native-cloud-storage": ConfigPluginOptions<typeof import("react-native-cloud-storage/dist/typescript/expo-plugin/index")["default"]>;
+    "react-native-cloud-storage": FirstPluginOptions<[typeof import("react-native-cloud-storage/dist/typescript/expo-plugin/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-cloud-store": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-cloud-sync": ConfigPluginOptions<typeof import("react-native-cloud-sync/plugin/build/index")["default"]>;
+    "react-native-cloud-sync": FirstPluginOptions<[typeof import("react-native-cloud-sync/plugin/build/index")["default"], typeof import("../../react-native-cloud-sync/plugin/build/index")["default"]]>;
     "react-native-compressor": FirstPluginOptions<
         [typeof import("react-native-compressor/lib/typescript/src/expo-plugin/compressor")["default"], typeof import("react-native-compressor/lib/typescript/expo-plugin/compressor")["default"]]
     >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-continued-task": FirstPluginOptions<[typeof import("react-native-continued-task/plugin/build/index")["default"], typeof import("react-native-continued-task/app.plugin.js")]>;
-    "react-native-core-bluetooth": ConfigPluginOptions<typeof import("react-native-core-bluetooth/lib/typescript/src/expo-plugin/withCoreBluetooth")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-credentials-manager": ConfigPluginOptions<typeof import("react-native-credentials-manager/app.plugin")["default"]>;
-    "react-native-crisp-chat-sdk": ConfigPluginOptions<typeof import("react-native-crisp-chat-sdk/plugin/build/withCrispChat")["default"]>;
+    "react-native-continued-task": FirstPluginOptions<
+        [
+            typeof import("react-native-continued-task/plugin/build/index")["default"],
+            typeof import("react-native-continued-task/app.plugin.js"),
+            typeof import("../../react-native-continued-task/plugin/build/index")["default"],
+        ]
+    >;
+    "react-native-core-bluetooth": FirstPluginOptions<[typeof import("react-native-core-bluetooth/lib/typescript/src/expo-plugin/withCoreBluetooth")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-credentials-manager": FirstPluginOptions<[typeof import("react-native-credentials-manager/app.plugin")["default"]]>;
+    "react-native-crisp-chat-sdk": FirstPluginOptions<[typeof import("react-native-crisp-chat-sdk/plugin/build/withCrispChat")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-custom-splash": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-deepgram": FirstPluginOptions<[typeof import("react-native-deepgram/plugin/build/index")["default"], typeof import("react-native-deepgram/app.plugin.js")]>;
+    "react-native-deepgram": FirstPluginOptions<
+        [typeof import("react-native-deepgram/plugin/build/index")["default"], typeof import("react-native-deepgram/app.plugin.js"), typeof import("../../react-native-deepgram/plugin/build/index")["default"]]
+    >;
     // This package doesn't ship types for its config plugin:
     "react-native-device-activity": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-dji-mobile-sdk": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-document-scanner-plugin": FirstPluginOptions<
-        [typeof import("react-native-document-scanner-plugin/expo-plugin/build/withDocumentScanner")["default"], typeof import("react-native-document-scanner-plugin/app.plugin.js")]
+        [
+            typeof import("react-native-document-scanner-plugin/expo-plugin/build/withDocumentScanner")["default"],
+            typeof import("react-native-document-scanner-plugin/app.plugin.js"),
+            typeof import("../../react-native-document-scanner-plugin/expo-plugin/build/withDocumentScanner")["default"],
+        ]
     >;
     // This package doesn't ship types for its config plugin:
     "react-native-dynamic-activities": ConfigPluginOptions<unknown>;
@@ -688,43 +938,67 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "react-native-email-link": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-embedded-httpd": FirstPluginOptions<[typeof import("react-native-embedded-httpd/lib/typescript/module/withoutNettyMeta")["default"], typeof import("react-native-embedded-httpd/app.plugin.js")]>;
-    // This package doesn't ship types for its config plugin:
+    "react-native-embedded-httpd": FirstPluginOptions<
+        [
+            typeof import("react-native-embedded-httpd/lib/typescript/module/withoutNettyMeta")["default"],
+            typeof import("react-native-embedded-httpd/app.plugin.js"),
+            typeof import("../../react-native-embedded-httpd/lib/typescript/module/withoutNettyMeta")["default"],
+        ]
+    >;
+    // The latest version has no config plugin:
     "react-native-enriched-markdown": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-epson-escposprinter": FirstPluginOptions<
-        [typeof import("react-native-epson-escposprinter/lib/typescript/module/withPluginConfigs")["default"], typeof import("react-native-epson-escposprinter/app.plugin.js")]
+        [
+            typeof import("react-native-epson-escposprinter/lib/typescript/module/withPluginConfigs")["default"],
+            typeof import("react-native-epson-escposprinter/app.plugin.js"),
+            typeof import("../../react-native-epson-escposprinter/lib/typescript/module/withPluginConfigs")["default"],
+        ]
     >;
-    "react-native-expo-braintree": ConfigPluginOptions<typeof import("react-native-expo-braintree/lib/typescript/src/plugin/withExpoBraintree")["default"]>;
-    "react-native-expo-metamap-sdk": ConfigPluginOptions<typeof import("react-native-expo-metamap-sdk/plugin/build/index")["default"]>;
+    "react-native-expo-braintree": FirstPluginOptions<[typeof import("react-native-expo-braintree/lib/typescript/src/plugin/withExpoBraintree")["default"]]>;
+    "react-native-expo-metamap-sdk": FirstPluginOptions<[typeof import("react-native-expo-metamap-sdk/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-expo-moengage": ConfigPluginOptions<unknown>;
-    "react-native-face-detector-camera": ConfigPluginOptions<typeof import("react-native-face-detector-camera/plugin/build/withCamera")["default"]>;
+    "react-native-face-detector-camera": FirstPluginOptions<[typeof import("react-native-face-detector-camera/plugin/build/withCamera")["default"]]>;
     "react-native-fast-tflite": FirstPluginOptions<
         [typeof import("react-native-fast-tflite/lib/typescript/expo-plugin/withFastTFLite")["default"], typeof import("react-native-fast-tflite/lib/typescript/src/expo-plugin/withFastTFLite")["default"]]
     >;
-    "react-native-fbads": ConfigPluginOptions<typeof import("react-native-fbads/plugin/build/withReactNativeFbads")["default"]>;
-    "react-native-fbsdk-next": ConfigPluginOptions<typeof import("react-native-fbsdk-next/plugin/build/withFacebook")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
+    "react-native-fbads": FirstPluginOptions<[typeof import("react-native-fbads/plugin/build/withReactNativeFbads")["default"]]>;
+    "react-native-fbsdk-next": FirstPluginOptions<[typeof import("react-native-fbsdk-next/plugin/build/withFacebook")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
     "react-native-file-viewer-turbo": FirstPluginOptions<
-        [typeof import("react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo")["default"], typeof import("react-native-file-viewer-turbo/app.plugin.js")]
+        [typeof import("react-native-file-viewer-turbo/app.plugin.js"), typeof import("react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo")["default"]]
     >;
-    "react-native-flipper-performance-plugin": ConfigPluginOptions<typeof import("react-native-flipper-performance-plugin/plugin/build/index")["default"]>;
-    "react-native-full-screen-notification-incoming-call": ConfigPluginOptions<typeof import("react-native-full-screen-notification-incoming-call/lib/typescript/src/expo")["default"]>;
-    "react-native-gifsicle": ConfigPluginOptions<typeof import("react-native-gifsicle/lib/typescript/src/expo-plugin/gifsicle")["default"]>;
+    "react-native-flipper-performance-plugin": FirstPluginOptions<[typeof import("react-native-flipper-performance-plugin/plugin/build/index")["default"]]>;
+    "react-native-full-screen-notification-incoming-call": FirstPluginOptions<[typeof import("react-native-full-screen-notification-incoming-call/lib/typescript/src/expo")["default"]]>;
+    "react-native-gifsicle": FirstPluginOptions<[typeof import("react-native-gifsicle/lib/typescript/src/expo-plugin/gifsicle")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-glyph-ocr": FirstPluginOptions<[typeof import("react-native-glyph-ocr/plugin/build/index")["default"], typeof import("react-native-glyph-ocr/app.plugin.js")]>;
+    "react-native-glyph-ocr": FirstPluginOptions<
+        [typeof import("react-native-glyph-ocr/plugin/build/index")["default"], typeof import("react-native-glyph-ocr/app.plugin.js"), typeof import("../../react-native-glyph-ocr/plugin/build/index")["default"]]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-google-auth": FirstPluginOptions<[typeof import("react-native-google-auth/plugin/build/withGoogleAuth")["default"], typeof import("react-native-google-auth/app.plugin.js")]>;
-    "react-native-google-cast": ConfigPluginOptions<typeof import("react-native-google-cast/lib/typescript/plugin/withGoogleCast")["default"]>;
+    "react-native-google-auth": FirstPluginOptions<
+        [
+            typeof import("react-native-google-auth/plugin/build/withGoogleAuth")["default"],
+            typeof import("react-native-google-auth/app.plugin.js"),
+            typeof import("../../react-native-google-auth/plugin/build/withGoogleAuth")["default"],
+        ]
+    >;
+    "react-native-google-cast": FirstPluginOptions<[typeof import("react-native-google-cast/lib/typescript/plugin/withGoogleCast")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-google-fit": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-google-maps-plus": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-google-mobile-ads": FirstPluginOptions<[typeof import("react-native-google-mobile-ads/plugin/build/index")["default"], typeof import("react-native-google-mobile-ads/app.plugin")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-haptic-feedback": ConfigPluginOptions<typeof import("react-native-haptic-feedback/app.plugin")["default"]>;
+    "react-native-google-mobile-ads": FirstPluginOptions<
+        [
+            typeof import("react-native-google-mobile-ads/plugin/build/index")["default"],
+            typeof import("react-native-google-mobile-ads/app.plugin"),
+            typeof import("../../react-native-google-mobile-ads/plugin/build/index")["default"],
+        ]
+    >;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-haptic-feedback": FirstPluginOptions<[typeof import("react-native-haptic-feedback/app.plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-health": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -732,53 +1006,73 @@ export interface ThirdPartyAutomatedPlugins {
     // This package doesn't ship types for its config plugin:
     "react-native-helios": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-here-explore": FirstPluginOptions<[typeof import("react-native-here-explore/plugin/build/index")["default"], typeof import("react-native-here-explore/app.plugin")]>;
+    "react-native-here-explore": FirstPluginOptions<
+        [typeof import("react-native-here-explore/plugin/build/index")["default"], typeof import("react-native-here-explore/app.plugin"), typeof import("../../react-native-here-explore/plugin/build/index")["default"]]
+    >;
+    // The latest version has no config plugin:
+    "react-native-iap": FirstPluginOptions<[typeof import("react-native-iap/plugin/build/withIAP")["default"], typeof import("../../react-native-iap/plugin/build/withIAP")["default"]]>;
+    "react-native-icon-converter": FirstPluginOptions<[typeof import("react-native-icon-converter/lib/typescript/module/withIcons")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-iap": ConfigPluginOptions<typeof import("react-native-iap/plugin/build/withIAP")["default"]>;
-    "react-native-icon-converter": ConfigPluginOptions<typeof import("react-native-icon-converter/lib/typescript/module/withIcons")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-image-marker": ConfigPluginOptions<typeof import("react-native-image-marker/lib/typescript/expo-plugin/withImageMarker")["default"]>;
+    "react-native-image-marker": FirstPluginOptions<
+        [
+            typeof import("react-native-image-marker/lib/typescript/module/expo-plugin/withImageMarker")["default"],
+            typeof import("../../react-native-image-marker/lib/typescript/module/expo-plugin/withImageMarker")["default"],
+            typeof import("react-native-image-marker/lib/typescript/expo-plugin/withImageMarker")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "react-native-image-sequence-encoder": ConfigPluginOptions<unknown>;
-    "react-native-intercom-expo-config-plugin": ConfigPluginOptions<typeof import("react-native-intercom-expo-config-plugin/build/withIntercom")["default"]>;
+    "react-native-intercom-expo-config-plugin": FirstPluginOptions<[typeof import("react-native-intercom-expo-config-plugin/build/withIntercom")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-intune": ConfigPluginOptions<unknown>;
-    "react-native-keyevent-expo-config-plugin": ConfigPluginOptions<typeof import("react-native-keyevent-expo-config-plugin/build/withReactNativeKeyevent")["default"]>;
-    "react-native-keys": ConfigPluginOptions<typeof import("react-native-keys/lib/typescript/plugin/src/index")["default"]>;
+    "react-native-keyevent-expo-config-plugin": FirstPluginOptions<[typeof import("react-native-keyevent-expo-config-plugin/build/withReactNativeKeyevent")["default"]]>;
+    "react-native-keys": FirstPluginOptions<[typeof import("react-native-keys/lib/typescript/plugin/src/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-keys-next": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-leap": ConfigPluginOptions<unknown>;
-    "react-native-legal": ConfigPluginOptions<typeof import("react-native-legal/plugin/build/index")["default"]>;
+    "react-native-legal": FirstPluginOptions<[typeof import("react-native-legal/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-libsodium": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-liquid-glassmorphism": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-litert-lm": ConfigPluginOptions<unknown>;
-    "react-native-localization-settings": ConfigPluginOptions<typeof import("react-native-localization-settings/plugin/build/index")["default"]>;
+    "react-native-localization-settings": FirstPluginOptions<[typeof import("react-native-localization-settings/plugin/build/index")["default"]]>;
     "react-native-localize": FirstPluginOptions<
         [typeof import("react-native-localize/expo")["default"], typeof import("react-native-localize/app.plugin.js"), typeof import("react-native-localize/dist/typescript/expo")["default"]]
     >;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-localize-date": FirstPluginOptions<[typeof import("react-native-localize-date/plugin/build/withLocalizations")["default"], typeof import("react-native-localize-date/app.plugin.js")]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-localize-date": FirstPluginOptions<[typeof import("react-native-localize-date/app.plugin.js"), typeof import("react-native-localize-date/plugin/build/withLocalizations")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-long-ping": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-map-link": ConfigPluginOptions<unknown>;
-    "react-native-maps": ConfigPluginOptions<typeof import("react-native-maps/dist/plugin/src/index")["default"]>;
+    "react-native-maps": FirstPluginOptions<[typeof import("react-native-maps/dist/plugin/src/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-media-picker-kit": ConfigPluginOptions<unknown>;
-    "react-native-metamap-sdk": ConfigPluginOptions<typeof import("react-native-metamap-sdk/plugin/build/index")["default"]>;
-    // This package doesn't ship types for its config plugin:
+    "react-native-metamap-sdk": FirstPluginOptions<[typeof import("react-native-metamap-sdk/plugin/build/index")["default"]]>;
+    // The latest version has no config plugin:
     "react-native-mmkv": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-moyasar-apple-pay": ConfigPluginOptions<unknown>;
-    "react-native-msal": ConfigPluginOptions<typeof import("react-native-msal/plugin/build/withReactNativeMSAL")["default"]>;
+    "react-native-msal": FirstPluginOptions<[typeof import("react-native-msal/plugin/build/withReactNativeMSAL")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-nai-timer": FirstPluginOptions<[typeof import("react-native-nai-timer/plugin/build/withNaiTimer")["default"], typeof import("react-native-nai-timer/app.plugin.js")]>;
+    "react-native-nai-timer": FirstPluginOptions<
+        [
+            typeof import("react-native-nai-timer/plugin/build/withNaiTimer")["default"],
+            typeof import("react-native-nai-timer/app.plugin.js"),
+            typeof import("../../react-native-nai-timer/plugin/build/withNaiTimer")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-nano-icons": FirstPluginOptions<[typeof import("react-native-nano-icons/lib/commonjs/plugin/src/index")["default"], typeof import("react-native-nano-icons/app.plugin")]>;
+    "react-native-nano-icons": FirstPluginOptions<
+        [
+            typeof import("react-native-nano-icons/lib/commonjs/plugin/src/index")["default"],
+            typeof import("react-native-nano-icons/app.plugin"),
+            typeof import("../../react-native-nano-icons/lib/commonjs/plugin/src/index")["default"],
+        ]
+    >;
     // This package doesn't ship types for its config plugin:
     "react-native-navigation-mode": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -789,29 +1083,39 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-nitro-auth": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-nitro-compass": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-nitro-device-info": ConfigPluginOptions<typeof import("react-native-nitro-device-info/app.plugin")["default"]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-nitro-device-info": FirstPluginOptions<[typeof import("react-native-nitro-device-info/app.plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-nitro-fetch": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-nitro-google-signin": ConfigPluginOptions<unknown>;
-    "react-native-nitro-inspire-face": ConfigPluginOptions<typeof import("react-native-nitro-inspire-face/lib/typescript/module/src/expo-plugin/withInspireFace")["default"]>;
+    "react-native-nitro-inspire-face": FirstPluginOptions<[typeof import("react-native-nitro-inspire-face/lib/typescript/module/src/expo-plugin/withInspireFace")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-nitro-ota": FirstPluginOptions<[typeof import("react-native-nitro-ota/expo/plugins/dist/index")["default"], typeof import("react-native-nitro-ota/app.plugin.js")]>;
-    "react-native-nitro-readium": ConfigPluginOptions<typeof import("react-native-nitro-readium/plugins/build/index")["default"]>;
+    "react-native-nitro-ota": FirstPluginOptions<
+        [
+            typeof import("react-native-nitro-ota/expo/plugins/dist/index")["default"],
+            typeof import("react-native-nitro-ota/app.plugin.js"),
+            typeof import("../../react-native-nitro-ota/expo/plugins/dist/index")["default"],
+        ]
+    >;
+    "react-native-nitro-readium": FirstPluginOptions<[typeof import("react-native-nitro-readium/plugins/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-nitro-rtmp-publisher": ConfigPluginOptions<unknown>;
-    "react-native-nitro-screen-recorder": ConfigPluginOptions<typeof import("react-native-nitro-screen-recorder/lib/typescript/expo-plugin/withScreenRecorder")["default"]>;
+    "react-native-nitro-screen-recorder": FirstPluginOptions<[typeof import("react-native-nitro-screen-recorder/lib/typescript/expo-plugin/withScreenRecorder")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-nitro-speech-recognition": FirstPluginOptions<
-        [typeof import("react-native-nitro-speech-recognition/plugin/build/withNitroSpeechRecognition")["default"], typeof import("react-native-nitro-speech-recognition/app.plugin.js")]
+        [
+            typeof import("react-native-nitro-speech-recognition/plugin/build/withNitroSpeechRecognition")["default"],
+            typeof import("react-native-nitro-speech-recognition/app.plugin.js"),
+            typeof import("../../react-native-nitro-speech-recognition/plugin/build/withNitroSpeechRecognition")["default"],
+        ]
     >;
-    "react-native-nitro-sync": ConfigPluginOptions<typeof import("react-native-nitro-sync/lib/typescript/plugin/src/index")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-nitro-wakeword": FirstPluginOptions<[typeof import("react-native-nitro-wakeword/app.plugin")["default"], typeof import("react-native-nitro-wakeword/app.plugin.js")]>;
+    "react-native-nitro-sync": FirstPluginOptions<[typeof import("react-native-nitro-sync/lib/typescript/plugin/src/index")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-nitro-wakeword": FirstPluginOptions<[typeof import("react-native-nitro-wakeword/app.plugin.js"), typeof import("react-native-nitro-wakeword/app.plugin")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-nitro-wallpaper": ConfigPluginOptions<unknown>;
-    "react-native-notificare": ConfigPluginOptions<typeof import("react-native-notificare/lib/plugin/withNotificare")["default"]>;
+    "react-native-notificare": FirstPluginOptions<[typeof import("react-native-notificare/lib/plugin/withNotificare")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-notificare-geo": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -824,38 +1128,52 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-notify-kit": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-oauth-essentials": ConfigPluginOptions<unknown>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-object-capture": FirstPluginOptions<[typeof import("react-native-object-capture/app.plugin")["default"]]>;
+    "react-native-ometria": FirstPluginOptions<[typeof import("react-native-ometria/plugin/build/index")["default"]]>;
+    "react-native-omni": FirstPluginOptions<[typeof import("react-native-omni/plugin/build/index")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-object-capture": ConfigPluginOptions<typeof import("react-native-object-capture/app.plugin")["default"]>;
-    "react-native-ometria": ConfigPluginOptions<typeof import("react-native-ometria/plugin/build/index")["default"]>;
-    "react-native-omni": ConfigPluginOptions<typeof import("react-native-omni/plugin/build/index")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-orientation-director": FirstPluginOptions<[typeof import("react-native-orientation-director/plugin/build/index")["default"], typeof import("react-native-orientation-director/app.plugin.js")]>;
+    "react-native-orientation-director": FirstPluginOptions<
+        [
+            typeof import("react-native-orientation-director/lib/plugin/index")["default"],
+            typeof import("react-native-orientation-director/app.plugin.js"),
+            typeof import("../../react-native-orientation-director/lib/plugin/index")["default"],
+            typeof import("react-native-orientation-director/plugin/build/index")["default"],
+        ]
+    >;
     // Invalid types or not exported:
-    "react-native-ota-hot-update": ConfigPluginOptions<typeof import("react-native-ota-hot-update/plugin/src/index.ts")["default"]>;
+    "react-native-ota-hot-update": FirstPluginOptions<[typeof import("react-native-ota-hot-update/plugin/src/index.ts")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-package-checker": ConfigPluginOptions<unknown>;
-    "react-native-pdf-jsi": ConfigPluginOptions<typeof import("react-native-pdf-jsi/plugin/build/index")["default"]>;
+    "react-native-pdf-jsi": FirstPluginOptions<[typeof import("react-native-pdf-jsi/plugin/build/index")["default"]]>;
     "react-native-permissions": FirstPluginOptions<
         [typeof import("react-native-permissions/expo")["default"], typeof import("react-native-permissions/app.plugin.js"), typeof import("react-native-permissions/dist/typescript/expo")["default"]]
     >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-pose-detection": FirstPluginOptions<[typeof import("react-native-pose-detection/plugin/build/index")["default"], typeof import("react-native-pose-detection/app.plugin.js")]>;
+    "react-native-pose-detection": FirstPluginOptions<
+        [
+            typeof import("react-native-pose-detection/plugin/build/index")["default"],
+            typeof import("react-native-pose-detection/app.plugin.js"),
+            typeof import("../../react-native-pose-detection/plugin/build/index")["default"],
+        ]
+    >;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-push-doctor": FirstPluginOptions<[typeof import("react-native-push-doctor/plugin/build/index")["default"], typeof import("react-native-push-doctor/app.plugin.js")]>;
-    // This package doesn't ship types for its config plugin:
-    "react-native-quick-crypto": ConfigPluginOptions<unknown>;
-    "react-native-radar": ConfigPluginOptions<typeof import("react-native-radar/plugin/build/withRadar")["default"]>;
+    "react-native-push-doctor": FirstPluginOptions<
+        [typeof import("react-native-push-doctor/plugin/build/index")["default"], typeof import("react-native-push-doctor/app.plugin.js"), typeof import("../../react-native-push-doctor/plugin/build/index")["default"]]
+    >;
+    "react-native-quick-crypto": FirstPluginOptions<[typeof import("react-native-quick-crypto/lib/typescript/expo-plugin/withRNQC")["createRNQCPlugin"]]>;
+    "react-native-radar": FirstPluginOptions<[typeof import("react-native-radar/plugin/build/withRadar")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-rasterized-widgets": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-rate-app": FirstPluginOptions<[typeof import("react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp")["default"], typeof import("react-native-rate-app/app.plugin.js")]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-rate-app": FirstPluginOptions<[typeof import("react-native-rate-app/app.plugin.js"), typeof import("react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-render-lynx": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-render-swift-ui": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-rfid8500-zebra": ConfigPluginOptions<unknown>;
-    "react-native-safari-extension": ConfigPluginOptions<typeof import("react-native-safari-extension/plugin/build/withSafariExtension")["default"]>;
+    "react-native-safari-extension": FirstPluginOptions<[typeof import("react-native-safari-extension/plugin/build/withSafariExtension")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-safeguard": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -864,91 +1182,106 @@ export interface ThirdPartyAutomatedPlugins {
     "react-native-savanitdev-thermal-printer": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-screenguard": ConfigPluginOptions<unknown>;
-    // Package uses `exports` in `package.json`, which breaks this import:
+    // The latest version has no types for its config plugin, but older ones do:
     "react-native-screenshot-aware": FirstPluginOptions<
-        [typeof import("react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware")["default"], typeof import("react-native-screenshot-aware/app.plugin.js")]
+        [typeof import("react-native-screenshot-aware/app.plugin.js"), typeof import("react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware")["default"]]
     >;
-    "react-native-sensitive-info": ConfigPluginOptions<typeof import("react-native-sensitive-info/app.plugin.js")["default"]>;
-    "react-native-share": ConfigPluginOptions<typeof import("react-native-share/plugin/build/index")["default"]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-splash-motion": ConfigPluginOptions<typeof import("react-native-splash-motion/lib/plugin/index")["default"]>;
+    "react-native-sensitive-info": FirstPluginOptions<[typeof import("react-native-sensitive-info/app.plugin.js")["default"]]>;
+    "react-native-share": FirstPluginOptions<[typeof import("react-native-share/plugin/build/index")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-splash-motion": FirstPluginOptions<[typeof import("react-native-splash-motion/lib/plugin/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-splash-screen-newarch": ConfigPluginOptions<unknown>;
-    "react-native-spotlight-search": ConfigPluginOptions<typeof import("react-native-spotlight-search/plugin/build/withSpotlight")["default"]>;
+    "react-native-spotlight-search": FirstPluginOptions<[typeof import("react-native-spotlight-search/plugin/build/withSpotlight")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-spritestudio": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-ssl-manager": ConfigPluginOptions<unknown>;
-    "react-native-stripe-apple-pay": ConfigPluginOptions<typeof import("react-native-stripe-apple-pay/lib/typescript/src/plugins/withStripe")["default"]>;
-    // This package doesn't ship types for its config plugin:
-    "react-native-theoplayer": ConfigPluginOptions<unknown>;
+    "react-native-stripe-apple-pay": FirstPluginOptions<[typeof import("react-native-stripe-apple-pay/lib/typescript/src/plugins/withStripe")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-theoplayer": FirstPluginOptions<[typeof import("react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-tiktok": FirstPluginOptions<[typeof import("react-native-tiktok/plugin/build/withTiktok")["default"], typeof import("react-native-tiktok/app.plugin.js")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-tuner-engine": FirstPluginOptions<[typeof import("react-native-tuner-engine/app.plugin")["default"], typeof import("react-native-tuner-engine/app.plugin.js")]>;
-    // Package uses `exports` in `package.json`, which breaks this import:
-    "react-native-turbo-preferences": ConfigPluginOptions<typeof import("react-native-turbo-preferences/plugin/withTurboPreferences")["default"]>;
-    "react-native-twilio-video-webrtc": ConfigPluginOptions<typeof import("react-native-twilio-video-webrtc/plugin/build/index")["default"]>;
+    "react-native-tiktok": FirstPluginOptions<
+        [typeof import("react-native-tiktok/plugin/build/withTiktok")["default"], typeof import("react-native-tiktok/app.plugin.js"), typeof import("../../react-native-tiktok/plugin/build/withTiktok")["default"]]
+    >;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-tuner-engine": FirstPluginOptions<[typeof import("react-native-tuner-engine/app.plugin.js"), typeof import("react-native-tuner-engine/app.plugin")["default"]]>;
+    // The latest version has no types for its config plugin, but older ones do:
+    "react-native-turbo-preferences": FirstPluginOptions<[typeof import("react-native-turbo-preferences/plugin/withTurboPreferences")["default"]]>;
+    "react-native-twilio-video-webrtc": FirstPluginOptions<[typeof import("react-native-twilio-video-webrtc/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-uaepass": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-use-health-kit": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-use-qili": ConfigPluginOptions<unknown>;
-    "react-native-v8": ConfigPluginOptions<typeof import("react-native-v8/plugin/build/withV8ExpoAdapter")["default"]>;
-    "react-native-vector-image": ConfigPluginOptions<typeof import("react-native-vector-image/plugin/build/withVectorImage")["default"]>;
-    "react-native-video": ConfigPluginOptions<typeof import("react-native-video/lib/expo-plugins/withRNVideo")["default"]>;
+    "react-native-v8": FirstPluginOptions<[typeof import("react-native-v8/plugin/build/withV8ExpoAdapter")["default"]]>;
+    "react-native-vector-image": FirstPluginOptions<[typeof import("react-native-vector-image/plugin/build/withVectorImage")["default"]]>;
+    "react-native-video": FirstPluginOptions<[typeof import("react-native-video/lib/expo-plugins/withRNVideo")["default"]]>;
+    // The latest version has no config plugin:
+    "react-native-vision-camera": FirstPluginOptions<[typeof import("react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera")["default"]]>;
     // This package doesn't ship types for its config plugin:
-    "react-native-vision-camera": ConfigPluginOptions<unknown>;
-    "react-native-vlc-media-player": ConfigPluginOptions<typeof import("instabug-reactnative/plugin/src/index.ts")["default"]>;
+    "react-native-vlc-media-player": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
     "react-native-voice-activator": FirstPluginOptions<
-        [typeof import("react-native-voice-activator/lib/typescript/src/expo/config-plugin")["default"], typeof import("react-native-voice-activator/plugin"), typeof import("react-native-voice-activator/app.plugin.js")]
+        [
+            typeof import("react-native-voice-activator/lib/typescript/src/expo/config-plugin")["default"],
+            typeof import("react-native-voice-activator/plugin"),
+            typeof import("react-native-voice-activator/app.plugin.js"),
+            typeof import("../../react-native-voice-activator/lib/typescript/src/expo/config-plugin")["default"],
+        ]
     >;
-    "react-native-voice-voice-reworked": ConfigPluginOptions<typeof import("react-native-voice-voice-reworked/plugin/build/withVoice")["default"]>;
-    "react-native-voicekit": ConfigPluginOptions<typeof import("react-native-voicekit/dist/typescript/expo-plugin/index")["default"]>;
-    "react-native-vosk": ConfigPluginOptions<typeof import("react-native-vosk/plugin/build/withVosk")["default"]>;
+    "react-native-voice-voice-reworked": FirstPluginOptions<[typeof import("react-native-voice-voice-reworked/plugin/build/withVoice")["default"]]>;
+    "react-native-voicekit": FirstPluginOptions<[typeof import("react-native-voicekit/dist/typescript/expo-plugin/index")["default"]]>;
+    "react-native-vosk": FirstPluginOptions<[typeof import("react-native-vosk/plugin/build/withVosk")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-webassembly": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "react-native-webp-format": ConfigPluginOptions<unknown>;
-    "react-native-wifi-reborn": ConfigPluginOptions<typeof import("react-native-wifi-reborn/plugin/dist/withWifi")["default"]>;
+    "react-native-wifi-reborn": FirstPluginOptions<[typeof import("react-native-wifi-reborn/plugin/dist/withWifi")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "react-native-yoco": ConfigPluginOptions<unknown>;
-    "react-viro-sw": ConfigPluginOptions<typeof import("react-viro-sw/dist/plugins/withViro")["default"]>;
+    "react-viro-sw": FirstPluginOptions<[typeof import("react-viro-sw/dist/plugins/withViro")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "rexpo-debugger": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "rn-fade-wrapper": ConfigPluginOptions<unknown>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "rn-mlkit-ocr": FirstPluginOptions<[typeof import("rn-mlkit-ocr/plugin/build/index")["default"], typeof import("rn-mlkit-ocr/app.plugin.js")]>;
+    "rn-mlkit-ocr": FirstPluginOptions<[typeof import("rn-mlkit-ocr/plugin/build/index")["default"], typeof import("rn-mlkit-ocr/app.plugin.js"), typeof import("../../rn-mlkit-ocr/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "rn-neo": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "rn-nomba-terminal-sdk": ConfigPluginOptions<unknown>;
-    "rnn-expo-plugin": ConfigPluginOptions<typeof import("rnn-expo-plugin/build/withRNN")["default"]>;
+    "rnn-expo-plugin": FirstPluginOptions<[typeof import("rnn-expo-plugin/build/withRNN")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "rns-webview": ConfigPluginOptions<unknown>;
-    "sentry-expo": ConfigPluginOptions<typeof import("sentry-expo/plugin/build/withSentry")["default"]>;
+    "sentry-expo": FirstPluginOptions<[typeof import("sentry-expo/plugin/build/withSentry")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "singular-react-native": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
     "singular-react-native-kids-sdk": ConfigPluginOptions<unknown>;
-    "square-expo-plugin": ConfigPluginOptions<typeof import("square-expo-plugin/build/index")["default"]>;
+    "square-expo-plugin": FirstPluginOptions<[typeof import("square-expo-plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "swiftui-native": ConfigPluginOptions<unknown>;
-    test12321test: ConfigPluginOptions<typeof import("test12321test/plugin/build/index")["default"]>;
-    "testflight-dev-deploy": ConfigPluginOptions<typeof import("testflight-dev-deploy/build/index")["default"]>;
-    "tinyasr.rn": ConfigPluginOptions<typeof import("tinyasr.rn/app.plugin")["default"]>;
+    test12321test: FirstPluginOptions<[typeof import("test12321test/plugin/build/index")["default"]]>;
+    "testflight-dev-deploy": FirstPluginOptions<[typeof import("testflight-dev-deploy/build/index")["default"]]>;
+    "tinyasr.rn": FirstPluginOptions<[typeof import("tinyasr.rn/app.plugin")["default"]]>;
     // Package uses `exports` in `package.json`, which breaks this import:
-    "unified-ble-manager": FirstPluginOptions<[typeof import("unified-ble-manager/plugin/build/withBLE")["default"], typeof import("unified-ble-manager/expo"), typeof import("unified-ble-manager/app.plugin.js")]>;
-    "vibes-react-native-expo": ConfigPluginOptions<typeof import("vibes-react-native-expo/plugin/build/index")["default"]>;
+    "unified-ble-manager": FirstPluginOptions<
+        [
+            typeof import("unified-ble-manager/plugin/build/withBLE")["default"],
+            typeof import("unified-ble-manager/expo"),
+            typeof import("unified-ble-manager/app.plugin.js"),
+            typeof import("../../unified-ble-manager/plugin/build/withBLE")["default"],
+        ]
+    >;
+    "vibes-react-native-expo": FirstPluginOptions<[typeof import("vibes-react-native-expo/plugin/build/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "webengage-expo-push": ConfigPluginOptions<unknown>;
-    "widget-watchos-expo-plugin": ConfigPluginOptions<typeof import("widget-watchos-expo-plugin/plugin/build/index")["default"]>;
-    "with-react-native-tcp-socket": ConfigPluginOptions<typeof import("with-react-native-tcp-socket/build/withReactNativeTcpSocket")["default"]>;
+    "widget-watchos-expo-plugin": FirstPluginOptions<[typeof import("widget-watchos-expo-plugin/plugin/build/index")["default"]]>;
+    "with-react-native-tcp-socket": FirstPluginOptions<[typeof import("with-react-native-tcp-socket/build/withReactNativeTcpSocket")["default"]]>;
     // Invalid types or not exported:
-    "with-rn-bluetooth-classic": ConfigPluginOptions<typeof import("with-rn-bluetooth-classic/plugin/lib/index")["default"]>;
+    "with-rn-bluetooth-classic": FirstPluginOptions<[typeof import("with-rn-bluetooth-classic/plugin/lib/index")["default"]]>;
     // This package doesn't ship types for its config plugin:
     "with-rn-contacts": ConfigPluginOptions<unknown>;
     // This package doesn't ship types for its config plugin:
@@ -976,7 +1309,9 @@ export interface ThirdPartyAutomatedPlugins {
       "@gfean/react-native-bundle-drop",
       "@giphy/react-native-sdk",
       "@goliapkg/sentori-expo",
+      "@grupalia/react-native-photo-picker",
       "@huddle01/react-native-call-detection",
+      "@huymobile/react-native-sms-retriever-nitro-module",
       "@hyoper/rn-location",
       "@hzblj/kara-ui",
       "@isudaji/react-native-install-apk",
@@ -987,7 +1322,9 @@ export interface ThirdPartyAutomatedPlugins {
       "@mapsindoors/react-native-maps-indoors-mapbox",
       "@mj-studio/react-native-naver-map",
       "@moonetix/react-native-offerwall",
+      "@native-ui-org/native-modules",
       "@naveen521kk/react-native-tokenizer",
+      "@oleg_svetlichnyi/expo-icloud-storage",
       "@openreplay/react-native",
       "@orbital-systems/react-native-esp-idf-provisioning",
       "@poilabs-dev/analysis-sdk-plugin",
@@ -1056,6 +1393,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-candle",
       "react-native-capture-protection",
       "react-native-cloud-store",
+      "react-native-credentials-manager",
       "react-native-custom-splash",
       "react-native-device-activity",
       "react-native-dji-mobile-sdk",
@@ -1064,6 +1402,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-expo-moengage",
       "react-native-google-fit",
       "react-native-google-maps-plus",
+      "react-native-haptic-feedback",
       "react-native-health",
       "react-native-health-connect",
       "react-native-helios",
@@ -1083,9 +1422,11 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-nfc-manager",
       "react-native-nitro-auth",
       "react-native-nitro-compass",
+      "react-native-nitro-device-info",
       "react-native-nitro-fetch",
       "react-native-nitro-google-signin",
       "react-native-nitro-rtmp-publisher",
+      "react-native-nitro-wakeword",
       "react-native-nitro-wallpaper",
       "react-native-notificare-geo",
       "react-native-notificare-push",
@@ -1093,6 +1434,7 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-notificare-scannables",
       "react-native-notify-kit",
       "react-native-oauth-essentials",
+      "react-native-object-capture",
       "react-native-package-checker",
       "react-native-rasterized-widgets",
       "react-native-render-lynx",
@@ -1101,12 +1443,16 @@ export interface ThirdPartyAutomatedPlugins {
       "react-native-safeguard",
       "react-native-salesforce-chat-sdk",
       "react-native-savanitdev-thermal-printer",
+      "react-native-splash-motion",
       "react-native-splash-screen-newarch",
       "react-native-spritestudio",
       "react-native-ssl-manager",
+      "react-native-tuner-engine",
+      "react-native-turbo-preferences",
       "react-native-uaepass",
       "react-native-use-health-kit",
       "react-native-use-qili",
+      "react-native-vlc-media-player",
       "react-native-webassembly",
       "react-native-webp-format",
       "react-native-yoco",
@@ -1131,20 +1477,13 @@ export interface ThirdPartyAutomatedPlugins {
       "@calljmp/react-native",
       "@deeplinknow/react-native",
       "@fourlyn/apple-foundation-models",
-      "@grupalia/react-native-photo-picker",
       "@honeycombio/opentelemetry-react-native",
-      "@hot-updater/react-native",
-      "@huymobile/react-native-sms-retriever-nitro-module",
       "@intercom/intercom-react-native",
       "@lightbase/rn-design-system",
       "@lugg/maps",
       "@maplibre/maplibre-react-native",
       "@mobione/thermalib-expo",
-      "@native-ui-org/native-modules",
-      "@novastera-oss/rn-google-signin",
-      "@oleg_svetlichnyi/expo-icloud-storage",
       "@opacity-labs/react-native-opacity",
-      "@portone/react-native-sdk",
       "@react-native-firebase/analytics",
       "@react-native-firebase/app",
       "@react-native-firebase/app-check",
@@ -1158,9 +1497,6 @@ export interface ThirdPartyAutomatedPlugins {
       "@rnmapbox/maps",
       "@solutionforest/android-health-connect",
       "@thoughtbot/react-native-social-auth",
-      "@track-asia/trackasia-react-native",
-      "@use-voltra/android-client",
-      "@use-voltra/ios-client",
       "@vietmap/vietmap-gl-react-native",
       "@wwdrew/expo-spotify-sdk",
       "apple-health",
@@ -1186,62 +1522,49 @@ export interface ThirdPartyAutomatedPlugins {
       "expo-splash-screen",
       "expo-sqlite",
       "expo-status-bar",
-      "expo-superwall",
       "expo-updates",
       "expo-web-browser",
       "mindbox-expo-plugin",
-      "react-native-attribution-token",
       "react-native-audio-api",
       "react-native-audio-recorder-player",
-      "react-native-better-maps",
       "react-native-bg-timer-plus",
       "react-native-bottom-tabs",
       "react-native-cloud-sync",
       "react-native-continued-task",
-      "react-native-credentials-manager",
       "react-native-deepgram",
       "react-native-document-scanner-plugin",
       "react-native-embedded-httpd",
       "react-native-epson-escposprinter",
-      "react-native-file-viewer-turbo",
       "react-native-glyph-ocr",
       "react-native-google-auth",
       "react-native-google-mobile-ads",
-      "react-native-haptic-feedback",
       "react-native-here-explore",
-      "react-native-iap",
       "react-native-image-marker",
-      "react-native-localize-date",
       "react-native-nai-timer",
       "react-native-nano-icons",
-      "react-native-nitro-device-info",
       "react-native-nitro-ota",
       "react-native-nitro-speech-recognition",
-      "react-native-nitro-wakeword",
-      "react-native-object-capture",
       "react-native-orientation-director",
       "react-native-pose-detection",
       "react-native-push-doctor",
-      "react-native-rate-app",
-      "react-native-screenshot-aware",
-      "react-native-splash-motion",
       "react-native-tiktok",
-      "react-native-tuner-engine",
-      "react-native-turbo-preferences",
       "react-native-voice-activator",
       "rn-mlkit-ocr",
       "unified-ble-manager"
     ]
   ],
   [
-    "Cannot find module or its corresponding type declarations",
+    "The latest version has no config plugin",
     [
       "@batch.com/react-native-plugin",
-      "@journeyapps/react-native-quick-sqlite",
+      "@hot-updater/react-native",
+      "@notifee/react-native",
       "@siteed/expo-audio-studio",
-      "@youssefhenna/expo-mapbox-navigation",
       "expo-core-spotlight",
-      "react-native-theoplayer",
+      "expo-superwall",
+      "react-native-enriched-markdown",
+      "react-native-iap",
+      "react-native-mmkv",
       "react-native-vision-camera"
     ]
   ],
@@ -1255,12 +1578,23 @@ export interface ThirdPartyAutomatedPlugins {
     "Redundant ignore override",
     [
       "@daily-co/config-plugin-rn-daily-js",
-      "@mikekhristo/expo-tiktok-opensdk",
       "@spreen/ffmpeg-kit-react-native-config",
-      "expo-gradle-jvmargs",
       "expo-idnow-auto-ident-config-plugin",
       "react-native-ota-hot-update",
       "with-rn-bluetooth-classic"
+    ]
+  ],
+  [
+    "Cannot find module or its corresponding type declarations",
+    [
+      "@journeyapps/react-native-quick-sqlite",
+      "@portone/react-native-sdk",
+      "@youssefhenna/expo-mapbox-navigation",
+      "react-native-attribution-token",
+      "react-native-localize-date",
+      "react-native-rate-app",
+      "react-native-screenshot-aware",
+      "react-native-theoplayer"
     ]
   ],
   [
@@ -1271,21 +1605,23 @@ export interface ThirdPartyAutomatedPlugins {
     ]
   ],
   [
-    "Package doesn't ship an app.plugin.js file",
+    "Property does not exist on module's type (no matching export)",
     [
-      "@notifee/react-native",
-      "@tripleplaypay/react-native",
-      "expo-custom-android-styles-plugin",
-      "react-native-enriched-markdown",
-      "react-native-mmkv",
-      "react-native-screenguard"
+      "@novastera-oss/rn-google-signin",
+      "@track-asia/trackasia-react-native",
+      "@use-voltra/android-client",
+      "@use-voltra/ios-client",
+      "expo-native-sheet-emojis",
+      "react-native-better-maps",
+      "react-native-file-viewer-turbo"
     ]
   ],
   [
-    "Property does not exist on module's type (no matching export)",
+    "Package doesn't ship an app.plugin.js file",
     [
-      "expo-native-sheet-emojis",
-      "react-native-quick-crypto"
+      "@tripleplaypay/react-native",
+      "expo-custom-android-styles-plugin",
+      "react-native-screenguard"
     ]
   ]
 ]

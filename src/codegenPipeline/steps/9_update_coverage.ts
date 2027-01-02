@@ -2,6 +2,7 @@ import { appendFile } from "node:fs/promises";
 import { difference, partition } from "es-toolkit/array";
 import ts from "typescript";
 import { loadCompilerOptions } from "../searchTypes/verifyExportType";
+import { packageListFile } from "../storage/mainPackageList";
 import { stepLogger } from "../utils/logger";
 import { report } from "../utils/report";
 
@@ -70,7 +71,11 @@ export const compareCoverage = (before: Coverage | undefined, now: Coverage): st
 
 export const updateCoverage = step(async (typedBefore: string[]) => {
     const readme = await Bun.file(README).text();
-    const { typed, nameOnly } = findCoverage(PLUGIN_TYPES);
+    // Packages that dropped their plugin are only listed for older versions, so they say nothing about our coverage.
+    const removed = (await packageListFile.load()).filter((dep) => dep.pluginRemoved).map((dep) => dep.npmPkg);
+    const coverage = findCoverage(PLUGIN_TYPES);
+    const typed = difference(coverage.typed, removed);
+    const nameOnly = difference(coverage.nameOnly, removed);
     const now = { typed: typed.length, nameOnly: nameOnly.length };
     await Bun.write(README, writeCoverage(readme, now));
 
@@ -80,6 +85,6 @@ export const updateCoverage = step(async (typedBefore: string[]) => {
         if (path) await appendFile(path, `${comparison}\n`);
     }
 
-    const lost = difference(typedBefore, typed);
+    const lost = difference(typedBefore, [...typed, ...removed]);
     if (lost.length) await report(`No usable types in the latest version, only the name still autocompletes: ${lost.map((name) => `\`${name}\``).join(", ")}`);
 });

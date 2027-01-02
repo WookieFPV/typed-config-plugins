@@ -22,6 +22,7 @@ const toRnDepPersist = (deps: RnDepPersist[]): RnDepPersist[] =>
         ignore: pkg.ignore,
         unmaintained: pkg.unmaintained,
         unpublished: pkg.unpublished,
+        pluginRemoved: pkg.pluginRemoved,
     }));
 
 const filterPresets = {

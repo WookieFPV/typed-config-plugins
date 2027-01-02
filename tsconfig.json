@@ -10,6 +10,8 @@
 
     // Bundler mode
     "resolveJsonModule": true,
+    // Lets `../../some-plugin/file` in `pluginTypes.d.ts` lead to `node_modules`, like it does once published
+    "rootDirs": [".", "./node_modules"],
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": false,
     "verbatimModuleSyntax": false,
