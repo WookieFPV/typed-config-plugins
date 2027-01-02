@@ -15,7 +15,7 @@ const projectRoot = process.cwd();
 // lookup, tsconfig `include`/`paths`, etc.) behaves identically to the real build.
 const virtualFileName = path.join(projectRoot, "src", "plugin", "__typecheck_virtual__.ts");
 
-const loadCompilerOptions = (): ts.CompilerOptions => {
+export const loadCompilerOptions = (): ts.CompilerOptions => {
     const configPath = ts.findConfigFile(projectRoot, ts.sys.fileExists, "tsconfig.json");
     if (!configPath) return ts.getDefaultCompilerOptions();
     const configFile = ts.readConfigFile(configPath, ts.sys.readFile);

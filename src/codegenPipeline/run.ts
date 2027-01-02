@@ -10,6 +10,7 @@ import { markUnpublishedPackages } from "./steps/5c_mark_unpublished";
 import { findPublicEntries } from "./steps/5d_find_public_entries";
 import { codeGeneration } from "./steps/7_codegen";
 import { typecheck } from "./steps/8_Typecheck";
+import { updateCoverage } from "./steps/9_update_coverage";
 import { promiseStep } from "./utils/logger";
 
 await downloadAndMergeLists();
@@ -39,5 +40,7 @@ await codeGeneration();
 await promiseStep(Bun.$`bun run lint`.quiet(), "Format code");
 
 await typecheck();
+
+await updateCoverage();
 
 process.exit(0);
