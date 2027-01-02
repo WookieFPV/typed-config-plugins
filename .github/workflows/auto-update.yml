@@ -76,7 +76,9 @@ jobs:
     timeout-minutes: 5
 
     permissions:
-      contents: read # The pull request is created with the PAT below.
+      contents: write # Push the branch
+      pull-requests: write # Create the pull request
+      actions: write # Start CI
 
     steps:
       - name: Checkout Repository
@@ -106,10 +108,9 @@ jobs:
           done
 
       - name: Create Pull Request
+        id: pr
         uses: peter-evans/create-pull-request@v6
         with:
-          # Use a PAT so pushes from this workflow can trigger other workflows.
-          token: ${{ secrets.RELEASE_PLEASE_GH_TOKEN }}
           commit-message: "chore(plugins): Automated update of config plugins"
           title: "chore(plugins): Automated update of config plugins"
           body-path: ${{ runner.temp }}/update/pr-body.md
@@ -118,6 +119,14 @@ jobs:
           labels: |
             automated
             config-plugins
+
+      # GitHub doesn't start workflows for pull requests created with the built-in token.
+      - name: Start CI
+        if: steps.pr.outputs.pull-request-operation == 'created' || steps.pr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run ci.yml --ref auto-update-plugins
 
   # A scheduled run that fails notifies nobody, so keep one issue open for as long as it's broken.
   report:

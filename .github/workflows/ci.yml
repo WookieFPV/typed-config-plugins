@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - "**"
+  workflow_dispatch: # Started by auto-update.yml for its pull request
 
 permissions:
   contents: read
