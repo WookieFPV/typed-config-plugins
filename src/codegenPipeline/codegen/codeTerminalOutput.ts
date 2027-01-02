@@ -4,10 +4,11 @@ import type { RnDep } from "../utils/types";
 
 // `name` empty means the module uses `export = ConfigPlugin<...>` (see `checkValidity`'s bare
 // module retry) - the whole module type IS the plugin, so there's no property to index into.
-const line = (pkgName: string, importPath: string, name: string, publicEntries: string[] = []) => {
-    const plugin = `typeof import("${importPath}")${name ? `["${name}"]` : ""}`;
-    if (!publicEntries.length) return `"${pkgName}": ConfigPluginOptions<${plugin}>;`;
-    return `"${pkgName}": FirstPluginOptions<[${[plugin, ...publicEntries.map((entry) => `typeof import("${entry}")`)].join(", ")}]>;`;
+const line = (pkgName: string, importPath: string, name: string, { publicEntries = [], previousPath }: Partial<NonNullable<RnDep["types"]>> = {}) => {
+    const pluginAt = (path: string) => `typeof import("${path}")${name ? `["${name}"]` : ""}`;
+    const fallbacks = [...publicEntries.map((entry) => `typeof import("${entry}")`), ...(previousPath ? [pluginAt(previousPath)] : [])];
+    if (!fallbacks.length) return `"${pkgName}": ConfigPluginOptions<${pluginAt(importPath)}>;`;
+    return `"${pkgName}": FirstPluginOptions<[${[pluginAt(importPath), ...fallbacks].join(", ")}]>;`;
 };
 const linesUntyped = (pkgName: string, reason = "This package doesn't ship types for its config plugin") => [`// ${reason}:`, `"${pkgName}": ConfigPluginOptions<unknown>;`];
 
@@ -79,7 +80,7 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         const comment = problemComment(types, npmPkg);
         for (const name of [npmPkg, ...(override.alias ?? [])]) {
             if (comment) lines.push(comment);
-            lines.push(line(name, path, exportName, types?.publicEntries));
+            lines.push(line(name, path, exportName, types));
         }
     }
 

@@ -47,6 +47,8 @@ type TypePath = {
     exportName?: string;
     // Public entries of the newest version, used when `path` can't be imported - see 5d_find_public_entries.ts
     publicEntries?: string[];
+    // Where an update moved the types away from. Still works for users of older versions.
+    previousPath?: string;
 };
 
 export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained" | "unpublished">;

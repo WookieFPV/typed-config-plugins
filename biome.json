@@ -7,7 +7,14 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!**/dist", "!**/package.json", "!.tsup"]
+    "includes": [
+      "**/*.ts",
+      "**/*.js",
+      "**/*.json",
+      "!**/dist",
+      "!**/package.json",
+      "!.tsup"
+    ]
   },
   "formatter": {
     "enabled": true,

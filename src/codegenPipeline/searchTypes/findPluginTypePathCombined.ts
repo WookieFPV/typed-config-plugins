@@ -1,6 +1,7 @@
 import path from "node:path";
 import { cleanupPath } from "../codegen/cleanupPath";
 import { findBestConfigPluginTypePath } from "./findConfigPluginTypePath";
+import { findExportedPath } from "./findExportedPath";
 import { isUsingExportPackageJson } from "./isUsingExportPackageJson";
 import { resolveAppPluginExportPath } from "./resolveAppPluginExportPath";
 import { findModuleImplementation } from "./resolveDefaultExportPath";
@@ -42,6 +43,8 @@ export const findBestConfigPluginTypePathCombined = async (packageName: string):
     if (appPluginExportPath && verifyExportType(appPluginExportPath, "default").valid) return appPluginExportPath;
 
     const traced = await findTracedImplementationPath(packageName);
+    const exportedPath = findExportedPath(packageName, traced.path);
+    if (exportedPath && verifyExportType(exportedPath, "default").valid) return exportedPath;
     if (traced.hasTypes) return traced.path;
 
     return appPluginExportPath ?? traced.path;
