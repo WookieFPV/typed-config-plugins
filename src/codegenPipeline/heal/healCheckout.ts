@@ -7,16 +7,9 @@ import { report } from "./report";
 // weekly update has dealt with it. This drops the affected types from the checkout only, nothing is
 // committed. It acts solely on packages npm confirms are gone, so real mistakes still fail CI.
 
-const findMissing = (source: string) => [...importedPackages(source)].filter(([npmPkg]) => !isInstalled(npmPkg));
-
 const source = await Bun.file(GENERATED_FILE).text();
 
-if (findMissing(source).length) {
-    // Optional dependencies that fail to download don't fail the install, so try those once more.
-    await Bun.$`bun install --frozen-lockfile --ignore-scripts`.quiet().nothrow();
-}
-
-const missing = findMissing(source);
+const missing = [...importedPackages(source)].filter(([npmPkg]) => !isInstalled(npmPkg));
 const locked = await loadLockedVersions();
 const checked = await Promise.all(missing.map(async ([npmPkg, lines]) => ({ npmPkg, lines, ...(await lockedVersionStatus(npmPkg, locked.get(npmPkg))) })));
 const gone = checked.filter(({ status }) => status === "versionRemoved" || status === "packageRemoved");

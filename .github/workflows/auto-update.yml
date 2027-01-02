@@ -28,12 +28,7 @@ jobs:
           bun-version: "latest"
 
       - name: Install dependencies
-        run: |
-          for attempt in 1 2 3; do
-            bun install --filter './' --ignore-scripts && exit 0
-            sleep 10
-          done
-          exit 1
+        run: bun install --filter './' --ignore-scripts
 
       - name: Run update script
         run: bun run update

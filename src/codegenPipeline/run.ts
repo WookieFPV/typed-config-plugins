@@ -1,4 +1,3 @@
-import { retry } from "es-toolkit";
 import { ingestGithubInputJson } from "./githubSearch/ingestGithubInputJson";
 import { downloadAndMergeLists } from "./steps/1_merge_package_lists";
 import { addNpmPackageName } from "./steps/2_add_npmPkg";
@@ -22,10 +21,7 @@ await detectConfigPlugins("onlyNew");
 
 await updatePackagesPackageJsonFile();
 
-await promiseStep(
-    retry(() => Bun.$`bun i --ignore-scripts`.quiet(), { retries: 3, delay: 5000 }),
-    "Bun install --ignore-scripts",
-);
+await promiseStep(Bun.$`bun i --ignore-scripts`.quiet(), "Bun install --ignore-scripts");
 
 await repairInstalls();
 

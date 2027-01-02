@@ -1,4 +1,4 @@
-import { retry, toMerged } from "es-toolkit";
+import { toMerged } from "es-toolkit";
 import { cleanupGitHubUrl } from "../githubSearch/cleanupGitHubUrl";
 import { report } from "../heal/report";
 import { jsonPersistorFactory } from "../storage/jsonFileHelper";
@@ -18,7 +18,7 @@ const inputFile = jsonPersistorFactory<RnDep>({
 
 export const downloadAndMergeLists = step(async () => {
     try {
-        await retry(() => downloadFile(URL, inputFile.path), { retries: 3, delay: 5000 });
+        await downloadFile(URL, inputFile.path);
     } catch (error) {
         // Only new packages come from here, everything else can still be updated without it.
         logger.warn(`- ${error instanceof Error ? error.message : error}, continuing with the previous list`);
