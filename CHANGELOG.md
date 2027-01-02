@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.8
+
+### Patch Changes
+
+- 1a028a0: check the options of 50 more plugins, including `expo-sharing`, `expo-observe`, `react-native-google-mobile-ads` and `@rnmapbox/maps`, and keep the types of plugins like `react-native-vision-camera` for older versions that still have them
+- 893bcd3: check options again for plugins that moved their types in newer versions, including Expo SDK 58 packages like `expo-build-properties`, `expo-font` and `expo-splash-screen`
+
 ## 0.5.7
 
 ### Patch Changes
