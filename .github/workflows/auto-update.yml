@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0 # We need to fetch all branches for creating a new branch
           persist-credentials: false # Uses the token provided by the 'permissions' block
@@ -57,7 +57,7 @@ jobs:
           } > "$BODY_PATH"
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           # Use a PAT so pushes from this workflow can trigger other workflows.
           token: ${{ secrets.RELEASE_PLEASE_GH_TOKEN }}
