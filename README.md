@@ -21,13 +21,13 @@ These config plugins are recognized out of the box — install the package, star
 
 | What you get | Plugins |
 | --- | ---: |
-| Autocomplete for the plugin name _and_ its options | 300 |
-| Autocomplete for the plugin name only[^1] | 275 |
-| **Total** | **575** |
+| Autocomplete for the plugin name _and_ its options | 350 |
+| Autocomplete for the plugin name only[^1] | 215 |
+| **Total** | **565** |
 
 <!-- coverage:end -->
 
-[^1]: These packages ship a config plugin but no usable types for its options. `plugin("name", { … })` still autocompletes the name and accepts your options, they just aren't checked. You can add the missing types yourself — see [Extend Missing Plugin Types](#extend-missing-plugin-types).
+[^1]: These packages ship a config plugin but no usable types for its options. `plugin("name", { … })` still autocompletes the name and accepts your options, they just aren't checked. You can add the missing types yourself — see [Extend Missing Plugin Types](#extend-missing-plugin-types). With pnpm's default layout this also affects plugins whose types are blocked by their own `exports`.
 
 More plugins are added with every release, so upgrading widens the coverage. Missing one you need? [Open an issue](https://github.com/WookieFPV/typed-config-plugins/issues) or use module augmentation in the meantime.
 
