@@ -38,15 +38,14 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         errors.set(error, [...(errors.get(error) ?? []), pkg]);
     };
 
-    // The `@ts-expect-error` comment (if any) that has to precede every emitted line for this
-    // package. Also records why, once per package - not once per emitted alias.
-    const suppressionComment = (types: RnDep["types"], npmPkg: string): string | undefined => {
+    // The comment (if any) explaining why this package's import doesn't resolve. Also records why, once per package - not once per emitted alias.
+    const problemComment = (types: RnDep["types"], npmPkg: string): string | undefined => {
         if (types?.packageExport) {
             addError(npmPkg, PACKAGE_EXPORT_ERROR);
-            return `// @ts-expect-error [${PACKAGE_EXPORT_ERROR}]`;
+            return `// ${PACKAGE_EXPORT_ERROR}:`;
         }
         if (types?.override?.ignore || (!types?.valid && !types?.override?.path)) {
-            return "// @ts-expect-error [Invalid types or not exported]";
+            return "// Invalid types or not exported:";
         }
         return undefined;
     };
@@ -74,7 +73,7 @@ export const getConfigPluginTypeCode = async (): Promise<string> => {
         }
 
         const exportName = override.name ?? types?.exportName ?? "default";
-        const comment = suppressionComment(types, npmPkg);
+        const comment = problemComment(types, npmPkg);
         for (const name of [npmPkg, ...(override.alias ?? [])]) {
             if (comment) lines.push(comment);
             lines.push(line(name, path, exportName));

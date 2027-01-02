@@ -3,6 +3,7 @@ import { downloadAndMergeLists } from "./steps/1_merge_package_lists";
 import { addNpmPackageName } from "./steps/2_add_npmPkg";
 import { detectConfigPlugins } from "./steps/3_has_config_plugin";
 import { updatePackagesPackageJsonFile } from "./steps/4_write_package_json_file";
+import { repairInstalls } from "./steps/4b_repair_installs";
 import { findConfigPluginTypePath } from "./steps/5_find_plugin_types";
 import { revalidatePluginTypes } from "./steps/5b_revalidate_plugin_types";
 import { markUnpublishedPackages } from "./steps/5c_mark_unpublished";
@@ -21,6 +22,8 @@ await detectConfigPlugins("onlyNew");
 await updatePackagesPackageJsonFile();
 
 await promiseStep(Bun.$`bun i --ignore-scripts`.quiet(), "Bun install --ignore-scripts");
+
+await repairInstalls();
 
 const newlyCheckedTypes = await findConfigPluginTypePath("onlyNew");
 

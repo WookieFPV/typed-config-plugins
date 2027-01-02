@@ -4,6 +4,7 @@ import { verifyExportType } from "../searchTypes/verifyExportType";
 import { packageListFile } from "../storage/mainPackageList";
 import { stepLogger } from "../utils/logger";
 import type { RnDepPersist } from "../utils/types";
+import { isInstalled } from "./5c_mark_unpublished";
 
 const { logger, step } = stepLogger("Revalidate Plugin Types");
 
@@ -42,13 +43,13 @@ export const revalidate = (dep: RnDepPersist): RnDepPersist => {
         return { ...dep, types: { ...types, packageExport, valid: true, error: undefined } };
     }
 
-    // A missing module on a package that ISN'T reaching past its own `exports` map is often just
+    // A missing module on a package that isn't installed is often just
     // this run's `bun i` failing to fetch an optional dependency (registry hiccup, rate limit,
     // transient network error) rather than the package actually disappearing or being renamed.
     // Don't let that flip valid -> invalid, and don't let it churn the recorded error message on
-    // an already-invalid entry either - only a confirmed shape mismatch (the module resolved but
-    // the export didn't) should change either field.
-    if (!result.valid && result.moduleNotFound) {
+    // an already-invalid entry either. If the package IS installed, the file really moved or was
+    // dropped, and nothing else would notice: `tsc` doesn't check the generated `.d.ts`.
+    if (!result.valid && result.moduleNotFound && !isInstalled(dep.npmPkg)) {
         if (packageExport === types.packageExport) return dep;
         return { ...dep, types: { ...types, packageExport } };
     }

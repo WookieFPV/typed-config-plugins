@@ -9,7 +9,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     # Give it a bit more time, especially if updates can be extensive or Bun is slow sometimes.
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     permissions:
       contents: write # Needed for checkout and creating a commit
@@ -34,6 +34,27 @@ jobs:
         run: bun run update
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
+
+      - name: Write pull request description
+        env:
+          UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
+          BODY_PATH: ${{ runner.temp }}/pr-body.md
+        run: |
+          {
+            echo "This PR updates the list of config plugins automatically."
+            echo
+            echo "**Changes include:**"
+            echo "- Updates to plugin configurations"
+            echo "- Any new plugins discovered"
+            if [ -s "$UPDATE_REPORT_PATH" ]; then
+              echo
+              echo "**Problems found during this update:**"
+              cat "$UPDATE_REPORT_PATH"
+            fi
+            echo
+            echo "Please review the changes carefully."
+          } > "$BODY_PATH"
 
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v6
@@ -42,15 +63,7 @@ jobs:
           token: ${{ secrets.RELEASE_PLEASE_GH_TOKEN }}
           commit-message: "chore(plugins): Automated update of config plugins"
           title: "chore(plugins): Automated update of config plugins"
-          body: |
-            This PR updates the list of config plugins automatically.
-
-            **Changes include:**
-            - Updates to plugin configurations
-            - Any new plugins discovered
-            - (Possible manual cleanup may be required for breaking changes or conflicts)
-
-            Please review the changes carefully.
+          body-path: ${{ runner.temp }}/pr-body.md
           branch: "auto-update-plugins"
           base: main
           labels: |
