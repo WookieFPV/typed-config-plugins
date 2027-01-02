@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
@@ -57,7 +57,7 @@ jobs:
 
       # Only these files are handed over, so nothing else can end up in the pull request.
       - name: Upload changes
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: update
           path: |
@@ -82,12 +82,12 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
       - name: Download changes
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: update
           path: ${{ runner.temp }}/update
@@ -109,7 +109,7 @@ jobs:
 
       - name: Create Pull Request
         id: pr
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           commit-message: "chore(plugins): Automated update of config plugins"
           title: "chore(plugins): Automated update of config plugins"
