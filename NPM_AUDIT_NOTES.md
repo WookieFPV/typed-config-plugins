@@ -1,9 +1,8 @@
 # npm/bun audit notes
 
 This repo uses Bun (`bun.lock`), so `bun audit` was used as the equivalent of
-`npm audit` (there is no `package-lock.json`, and the workspace's
-`patchedDependencies`/exact-pinned optional dependency tree is not resolvable
-by npm at all).
+`npm audit` (there is no `package-lock.json`, and the workspace's optional
+dependency tree is not resolvable by npm at all).
 
 All vulnerable packages listed below are **transitive dependencies of the
 `packageList` workspace's `optionalDependencies`** — a list of several

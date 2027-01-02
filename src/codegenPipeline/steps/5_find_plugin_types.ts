@@ -7,6 +7,7 @@ import { packageListFile } from "../storage/mainPackageList";
 import { stepLogger } from "../utils/logger";
 import { normalizeErrorPaths } from "../utils/normalizeErrorPaths";
 import type { RnDepPersist } from "../utils/types";
+import { isInstalled } from "./5c_mark_unpublished";
 
 const { logger, step } = stepLogger("Find Config Plugin Type Path");
 
@@ -85,4 +86,32 @@ export const findConfigPluginTypePath = step(async (type: "onlyNew" | "full" = "
     await packageListFile.save(merged);
 
     return fulfilled;
+});
+
+// An update can move a plugin's types, which leaves the recorded path (or a pinned `override.path`)
+// broken or blocked by the package's `exports`. Search again without that pin, and only switch if the
+// result really resolves, so an entry can get better here but never worse.
+export const rediscover = async (dep: RnDepPersist, search: (dep: RnDepPersist) => Promise<RnDepPersist> = mapPluginTypes): Promise<RnDepPersist> => {
+    const { types } = dep;
+    if (!types?.path || types.override?.ignore || types.override?.valid !== undefined) return dep;
+    if (types.valid && !types.packageExport) return dep;
+
+    const { path: _path, ...rest } = types.override ?? {};
+    const override = Object.keys(rest).length ? rest : undefined;
+    const found = await search({ ...dep, types: { ...types, override } });
+    if (!found.types?.valid || found.types.packageExport) return dep;
+
+    const previousPath = types.override?.path ?? types.path;
+    return previousPath === found.types.path ? found : { ...found, types: { ...found.types, previousPath } };
+};
+
+export const rediscoverPluginTypes = step(async () => {
+    const packages = await packageListFile.load();
+    const isCandidate = (dep: RnDepPersist) => !!dep.npmPkg && !dep.ignore && !!dep.hasConfigPlugin && isInstalled(dep.npmPkg);
+    const checked = await mapAsync(packages, async (dep) => (isCandidate(dep) ? rediscover(dep) : dep), { concurrency: 20 });
+
+    const changed = checked.filter((dep, i) => dep !== packages[i]);
+    if (!changed.length) return;
+    logger.log(`Found new type paths: ${changed.map((dep) => dep.npmPkg).join(", ")}`);
+    await packageListFile.save(checked);
 });

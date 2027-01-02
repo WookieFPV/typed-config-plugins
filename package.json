@@ -51,7 +51,7 @@
     "lint": "bunx biome check --fix --unsafe",
     "lint:CI": "bunx biome check",
     "release": "changeset publish",
-    "typecheck": "tsc",
+    "typecheck": "bun src/codegenPipeline/typecheck.ts",
     "version-packages": "changeset version",
     "prepublishOnly": "bun run lint:CI && bun run typecheck && bun test && bun run build"
   },
@@ -74,13 +74,6 @@
     "resolve": "1.22.12",
     "tsup": "8.5.1",
     "typescript": "~6.0.3"
-  },
-  "patchedDependencies": {
-    "onesignal-expo-plugin@2.0.3": "patches/onesignal-expo-plugin@2.0.3.patch",
-    "instabug-reactnative@16.0.3": "patches/instabug-reactnative@16.0.3.patch",
-    "react-native-spotlight-search@2.2.0": "patches/react-native-spotlight-search@2.2.0.patch",
-    "react-native-ota-hot-update@2.3.4": "patches/react-native-ota-hot-update@2.3.4.patch",
-    "expo-whisper@1.0.10": "patches/expo-whisper@1.0.10.patch"
   },
   "overrides": {
     "@babel/types": "8.0.5",

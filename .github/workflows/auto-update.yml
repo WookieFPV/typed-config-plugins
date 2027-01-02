@@ -34,10 +34,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
+          UPDATE_COVERAGE_PATH: ${{ runner.temp }}/update-coverage.md
 
       - name: Write pull request description
         env:
           UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
+          UPDATE_COVERAGE_PATH: ${{ runner.temp }}/update-coverage.md
           BODY_PATH: pr-body.md
         run: |
           {
@@ -46,6 +48,8 @@ jobs:
             echo "**Changes include:**"
             echo "- Updates to plugin configurations"
             echo "- Any new plugins discovered"
+            echo
+            cat "$UPDATE_COVERAGE_PATH"
             if [ -s "$UPDATE_REPORT_PATH" ]; then
               echo
               echo "**Problems found during this update:**"
@@ -61,6 +65,7 @@ jobs:
         with:
           name: update
           path: |
+            README.md
             bun.lock
             packageList/package.json
             src/codegenPipeline/data/input-rn-packages.json
@@ -98,6 +103,7 @@ jobs:
           UPDATE_DIR: ${{ runner.temp }}/update
         run: |
           for file in \
+            README.md \
             bun.lock \
             packageList/package.json \
             src/codegenPipeline/data/input-rn-packages.json \

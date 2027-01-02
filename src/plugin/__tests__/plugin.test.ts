@@ -1,100 +1,40 @@
 import { describe, expect, it } from "bun:test";
 import { plugin } from "../plugin";
 
+// Our own sample plugins instead of real ones: those change their options whenever they want, which
+// would break these tests without anything being wrong here.
+declare module "../plugin" {
+    interface ThirdPartyPlugins {
+        "sample-optional": { enabled?: boolean };
+        "sample-required": { id: string; enabled?: boolean };
+    }
+}
+
 describe("plugin", () => {
-    describe("without overrides", () => {
-        describe("expo-build-properties", () => {
-            plugin("expo-build-properties", { ios: { ccacheEnabled: false } });
-
-            plugin("expo-build-properties");
-            plugin("expo-build-properties", {});
-
-            // @ts-expect-error this should fail
-            plugin("expo-build-properties", { ios: { ccacheEnabled22: false } });
-        });
-
-        describe("react-native-ble-manager", () => {
-            plugin("react-native-ble-manager");
-            plugin("react-native-ble-manager", { neverForLocation: true });
-
-            // @ts-expect-error this should fail
-            plugin("react-native-ble-manager", { invalidProperty: true });
-
-            // @ts-expect-error this should fail
-            plugin("react-native-ble-manager", { neverForLocation: "wrong" });
-        });
-
-        describe("react-native-bootsplash", () => {
-            plugin("react-native-bootsplash");
-            plugin("react-native-bootsplash", {});
-
-            // @ts-expect-error this should fail
-            plugin("react-native-bootsplash", { invalidProperty: true });
-
-            // @ts-expect-error this should fail
-            plugin("react-native-bootsplash", { neverForLocation: "wrong" });
-        });
-
-        describe("@bitdrift/react-native", () => {
-            plugin("@bitdrift/react-native");
-            plugin("@bitdrift/react-native", { networkInstrumentation: true });
-
-            // @ts-expect-error this should fail
-            plugin("@bitdrift/react-native", { foo: true });
-
-            // @ts-expect-error this should fail
-            plugin("@bitdrift/react-native", { networkInstrumentation: 1 });
-        });
-
-        describe("@stripe/stripe-react-native", () => {
-            plugin("@stripe/stripe-react-native");
-            plugin("@stripe/stripe-react-native", { merchantIdentifier: "", enableGooglePay: true });
-            // @ts-expect-error this should fail
-            plugin("@stripe/stripe-react-native", {}); // mandatory properties
-
-            // @ts-expect-error this should fail
-            plugin("@stripe/stripe-react-native", { invalidProperty: true });
-
-            // @ts-expect-error this should fail
-            plugin("@stripe/stripe-react-native", { merchantIdentifier: "", enableGooglePay: "example" });
-        });
+    it("returns the name, and the options if there are any", () => {
+        expect(plugin("sample-optional")).toEqual(["sample-optional"]);
+        expect(plugin("sample-optional", { enabled: true })).toEqual(["sample-optional", { enabled: true }]);
     });
 
-    describe("override", () => {
-        describe("instabug-reactnative", () => {
-            plugin("instabug-reactnative", { addBugReportingIosMediaPermission: true });
-            plugin("instabug-reactnative", { forceUploadSourceMaps: false });
-            plugin("instabug-reactnative");
+    it("checks the options", () => {
+        plugin("sample-optional", {});
+        plugin("sample-required", { id: "" });
 
-            // @ts-expect-error this should fail
-            plugin("instabug-reactnative", { foo: true });
-        });
+        // @ts-expect-error unknown option
+        plugin("sample-optional", { foo: true });
+
+        // @ts-expect-error wrong type
+        plugin("sample-optional", { enabled: "yes" });
+
+        // @ts-expect-error missing option
+        plugin("sample-required", {});
     });
 
-    describe("without app.plugin.js file", () => {
-        it("expo-color-space-plugin", () => {
-            plugin("expo-color-space-plugin", { colorSpace: "SRGB" });
-            plugin("expo-color-space-plugin");
-            expect(plugin("expo-color-space-plugin", { colorSpace: "displayP3" })).toEqual(["expo-color-space-plugin", { colorSpace: "displayP3" }]);
-            expect(plugin("expo-color-space-plugin")).toEqual(["expo-color-space-plugin"]);
+    it("knows the generated plugins and their aliases", () => {
+        expect(plugin("expo-build-properties")).toEqual(["expo-build-properties"]);
+        expect(plugin("@sentry/react-native/expo")).toEqual(["@sentry/react-native/expo"]);
 
-            // @ts-expect-error this should fail
-            expect(plugin("expo-color-space-plugin", { foo: true })).toEqual(["expo-color-space-plugin", { foo: true }]);
-        });
-    });
-
-    describe("with alias", () => {
-        it("sentry", () => {
-            plugin("@sentry/react-native");
-            plugin("@sentry/react-native/expo");
-
-            plugin("@sentry/react-native", { project: "foo" });
-            expect(plugin("@sentry/react-native/expo", { project: "foo" })).toEqual(["@sentry/react-native/expo", { project: "foo" }]);
-
-            // @ts-expect-error this should fail
-            plugin("@sentry/react-native", { project: 42 });
-            // @ts-expect-error this should fail
-            plugin("@sentry/react-native/expo", { project: 42 });
-        });
+        // @ts-expect-error unknown plugin
+        plugin("sample-unknown");
     });
 });

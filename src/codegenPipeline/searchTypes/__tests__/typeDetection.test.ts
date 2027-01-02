@@ -1,62 +1,100 @@
 import { describe, expect, it } from "bun:test";
+import { computePackageExportFlag } from "../computePackageExportFlag";
 import { findBestConfigPluginTypePath } from "../findConfigPluginTypePath";
 import { findBestConfigPluginTypePathCombined } from "../findPluginTypePathCombined";
 import { findModuleImplementation } from "../resolveDefaultExportPath";
+import { fixturePackage, PLUGIN_TYPES } from "./fixturePackage";
 
-describe("typeDetection", () => {
-    describe("findModuleImplementation", () => {
-        it("resolve react-native-app-auth", () => {
-            expect(findModuleImplementation("react-native-app-auth")).resolves.toEqual("react-native-app-auth/plugin/build/index");
-        });
+const reExport = (target: string) => `module.exports = require("${target}");\n`;
+const IMPLEMENTATION = "exports.default = (config) => config;\n";
 
-        it.failing("resolve react-native-bootsplash", () => {
-            expect(findModuleImplementation("react-native-bootsplash")).resolves.toEqual("react-native-bootsplash/dist/typescript/expo");
-        });
+// No `exports` map, `app.plugin.js` leads to a file with types next to it.
+const plain = fixturePackage("plain", {
+    "app.plugin.js": reExport("./plugin/build"),
+    "plugin/build/index.js": IMPLEMENTATION,
+    "plugin/build/index.d.ts": PLUGIN_TYPES,
+    "plugin/build/types.d.ts": PLUGIN_TYPES,
+});
+
+// The types are in a different folder than the implementation.
+const separateTypes = fixturePackage("separate-types", {
+    "app.plugin.js": reExport("./dist/commonjs/expo"),
+    "dist/commonjs/expo.js": IMPLEMENTATION,
+    "dist/typescript/expo.d.ts": PLUGIN_TYPES,
+});
+
+const untyped = fixturePackage("untyped", { "app.plugin.js": reExport("./plugins/withPlugin.js"), "plugins/withPlugin.js": IMPLEMENTATION });
+
+const typedEntry = fixturePackage(
+    "typed-entry",
+    { "app.plugin.js": reExport("./plugin/build"), "plugin/build/index.js": IMPLEMENTATION, "plugin/build/index.d.ts": PLUGIN_TYPES },
+    { exports: { "./app.plugin": { types: "./plugin/build/index.d.ts", default: "./app.plugin.js" }, "./app.plugin.js": "./app.plugin.js" } },
+);
+
+// `exports` blocks the file with the types, and nothing that can be imported leads to it.
+const blocked = fixturePackage(
+    "blocked",
+    { "app.plugin.js": reExport("./plugin/build"), "plugin/build/index.js": IMPLEMENTATION, "plugin/build/index.d.ts": PLUGIN_TYPES },
+    { exports: { "./app.plugin.js": "./app.plugin.js" } },
+);
+
+// Like `expo-build-properties` since SDK 58.
+const exportedAsRoot = fixturePackage(
+    "exported-as-root",
+    { "app.plugin.js": reExport("./build/withPlugin"), "build/withPlugin.js": IMPLEMENTATION, "build/withPlugin.d.ts": PLUGIN_TYPES },
+    { exports: { ".": { source: "./src/withPlugin.ts", default: "./build/withPlugin.js" }, "./app.plugin.js": "./app.plugin.js" } },
+);
+
+describe("findModuleImplementation", () => {
+    it("follows app.plugin.js to the implementation", async () => {
+        expect(await findModuleImplementation(plain)).toBe(`${plain}/plugin/build/index`);
+        expect(await findModuleImplementation(separateTypes)).toBe(`${separateTypes}/dist/commonjs/expo`);
+    });
+});
+
+describe("findBestConfigPluginTypePath", () => {
+    it("breaks ties between equally short paths alphabetically", async () => {
+        expect(await findBestConfigPluginTypePath(plain)).toBe(`${plain}/plugin/build/index.d.ts`);
+    });
+});
+
+describe("findBestConfigPluginTypePathCombined", () => {
+    it("uses the types next to the implementation", async () => {
+        expect(await findBestConfigPluginTypePathCombined(plain)).toBe(`${plain}/plugin/build/index`);
     });
 
-    describe("findBestConfigPluginTypePath", () => {
-        it("resolve react-native-app-auth", () => {
-            // index.d.ts and types.d.ts are both candidates (same length, both mention
-            // ConfigPlugin); the alphabetical tiebreaker deterministically picks index.d.ts.
-            expect(findBestConfigPluginTypePath("react-native-app-auth")).resolves.toEqual("react-native-app-auth/plugin/build/index.d.ts");
-        });
-
-        it("resolve react-native-bootsplash", () => {
-            expect(findBestConfigPluginTypePath("react-native-bootsplash")).resolves.toBeOneOf(["react-native-bootsplash/dist/typescript/expo", "react-native-bootsplash/dist/typescript/expo.d.ts"]);
-        });
+    it("finds types in a different folder than the implementation", async () => {
+        expect(await findBestConfigPluginTypePathCombined(separateTypes)).toBe(`${separateTypes}/dist/typescript/expo`);
     });
 
-    describe("findBestConfigPluginTypePathCombined", () => {
-        it("resolve react-native-app-auth", () => {
-            expect(findBestConfigPluginTypePathCombined("react-native-app-auth")).resolves.toEqual("react-native-app-auth/plugin/build/index");
-        });
+    it("returns the implementation when there are no types", async () => {
+        expect(await findBestConfigPluginTypePathCombined(untyped)).toBe(`${untyped}/plugins/withPlugin`);
+    });
 
-        it("resolve react-native-bootsplash", () => {
-            expect(findBestConfigPluginTypePathCombined("react-native-bootsplash")).resolves.toEqual("react-native-bootsplash/dist/typescript/expo");
-        });
+    it("prefers the exports-declared app.plugin entry when it actually type-checks", async () => {
+        expect(await findBestConfigPluginTypePathCombined(typedEntry)).toBe(`${typedEntry}/app.plugin`);
+    });
 
-        it("@survicate/react-native-survicate", () => {
-            expect(findBestConfigPluginTypePathCombined("@survicate/react-native-survicate")).resolves.toEqual("@survicate/react-native-survicate/lib/typescript/expo/withSurvicate");
-        });
+    it("falls back to the internal path when the exports-declared app.plugin entry has no types", async () => {
+        expect(await findBestConfigPluginTypePathCombined(blocked)).toBe(`${blocked}/plugin/build/index`);
+    });
 
-        it("react-native-capture-protection", () => {
-            expect(findBestConfigPluginTypePathCombined("react-native-capture-protection")).resolves.toEqual("react-native-capture-protection/plugins/withPlugin");
-        });
+    it("uses another declared export that leads to the same file", async () => {
+        expect(await findBestConfigPluginTypePathCombined(exportedAsRoot)).toBe(exportedAsRoot);
+    });
+});
 
-        it("prefers the exports-declared app.plugin entry when it actually type-checks", () => {
-            // expo-beacon's `exports` map attaches a `types` condition to `./app.plugin`, pointing at
-            // its real `plugin/build/index.d.ts` - TypeScript resolves that automatically, so this
-            // entry is both externally reachable *and* fully typed.
-            expect(findBestConfigPluginTypePathCombined("expo-beacon")).resolves.toEqual("expo-beacon/app.plugin");
-        });
+describe("computePackageExportFlag", () => {
+    it("is undefined for paths the package declares itself", () => {
+        expect(computePackageExportFlag(blocked, `${blocked}/app.plugin.js`)).toBeUndefined();
+        expect(computePackageExportFlag(exportedAsRoot, exportedAsRoot)).toBeUndefined();
+    });
 
-        it("falls back to the internal path when the exports-declared app.plugin entry has no types", () => {
-            // @react-native-firebase/app's `exports` map only whitelists `./app.plugin.js`, with no
-            // `types` condition - it resolves, but TypeScript can't derive a type for it. Its real
-            // implementation at `plugin/build/index` (which does ship a `.d.ts`) isn't externally
-            // importable, so its import does not resolve inside this repo -
-            // still strictly better than discarding real types in favor of `unknown`.
-            expect(findBestConfigPluginTypePathCombined("@react-native-firebase/app")).resolves.toEqual("@react-native-firebase/app/plugin/build/index");
-        });
+    it("is true when the path reaches into package internals", () => {
+        expect(computePackageExportFlag(blocked, `${blocked}/plugin/build/index`)).toBe(true);
+    });
+
+    it("is undefined for a package without an `exports` map, regardless of path", () => {
+        expect(computePackageExportFlag(plain, `${plain}/plugin/build/index`)).toBeUndefined();
     });
 });
