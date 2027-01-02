@@ -7,6 +7,7 @@ import { repairInstalls } from "./steps/4b_repair_installs";
 import { findConfigPluginTypePath } from "./steps/5_find_plugin_types";
 import { revalidatePluginTypes } from "./steps/5b_revalidate_plugin_types";
 import { markUnpublishedPackages } from "./steps/5c_mark_unpublished";
+import { findPublicEntries } from "./steps/5d_find_public_entries";
 import { codeGeneration } from "./steps/7_codegen";
 import { typecheck } from "./steps/8_Typecheck";
 import { promiseStep } from "./utils/logger";
@@ -30,6 +31,8 @@ const newlyCheckedTypes = await findConfigPluginTypePath("onlyNew");
 await revalidatePluginTypes(new Set(newlyCheckedTypes.map((dep) => dep.githubUrl)));
 
 await markUnpublishedPackages();
+
+await findPublicEntries();
 
 await codeGeneration();
 
