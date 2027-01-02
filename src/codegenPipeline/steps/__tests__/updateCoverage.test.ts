@@ -1,9 +1,9 @@
 import { describe, expect, it } from "bun:test";
-import { compareCoverage, countCoverage, readCoverage, writeCoverage } from "../9_update_coverage";
+import { compareCoverage, findCoverage, readCoverage, writeCoverage } from "../9_update_coverage";
 
 describe("coverage", () => {
-    it("counts imports that don't resolve as name only", () => {
-        expect(countCoverage("src/codegenPipeline/steps/__tests__/fixtures/coverage.d.ts")).toEqual({ typed: 2, nameOnly: 2 });
+    it("treats imports that don't resolve as name only", () => {
+        expect(findCoverage("src/codegenPipeline/steps/__tests__/fixtures/coverage.d.ts")).toEqual({ typed: ["typed", "withoutOptions"], nameOnly: ["unresolved", "untyped"] });
     });
 
     it("updates the README and reads the numbers back", async () => {

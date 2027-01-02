@@ -10,7 +10,7 @@ import { markUnpublishedPackages } from "./steps/5c_mark_unpublished";
 import { findPublicEntries } from "./steps/5d_find_public_entries";
 import { codeGeneration } from "./steps/7_codegen";
 import { typecheck } from "./steps/8_Typecheck";
-import { updateCoverage } from "./steps/9_update_coverage";
+import { findTypedPlugins, updateCoverage } from "./steps/9_update_coverage";
 import { promiseStep } from "./utils/logger";
 
 await downloadAndMergeLists();
@@ -20,6 +20,11 @@ await addNpmPackageName();
 await ingestGithubInputJson();
 
 await detectConfigPlugins("onlyNew");
+
+// The workflow starts without any plugins, but finding out which ones lose their types needs the old
+// versions. Without them the list is only incomplete, so a failure here doesn't matter.
+await promiseStep(Bun.$`bun install --frozen-lockfile --ignore-scripts`.quiet().nothrow(), "Install current versions");
+const typedBefore = findTypedPlugins();
 
 const restoreVersions = await rememberVersions();
 
@@ -43,6 +48,6 @@ await promiseStep(Bun.$`bun run lint`.quiet(), "Format code");
 
 await typecheck();
 
-await updateCoverage();
+await updateCoverage(typedBefore);
 
 process.exit(0);

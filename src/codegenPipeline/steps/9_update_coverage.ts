@@ -1,21 +1,24 @@
 import { appendFile } from "node:fs/promises";
+import { difference, partition } from "es-toolkit/array";
 import ts from "typescript";
 import { loadCompilerOptions } from "../searchTypes/verifyExportType";
 import { stepLogger } from "../utils/logger";
+import { report } from "../utils/report";
 
 const { logger, step } = stepLogger("Update Coverage");
 
 export type Coverage = { typed: number; nameOnly: number };
 
 const README = "README.md";
+const PLUGIN_TYPES = "src/plugin/pluginTypes.d.ts";
 const ROWS = { typed: "Autocomplete for the plugin name _and_ its options", nameOnly: "Autocomplete for the plugin name only[^1]" };
 const BLOCK = /(<!-- coverage:start[^>]*-->\n)[\s\S]*?(<!-- coverage:end -->)/;
 
 /**
- * Counts with the type checker instead of looking at the generated code: an import that can't be
- * resolved looks typed there, but ends up as `any` and accepts every option.
+ * Uses the type checker instead of looking at the generated code: an import that can't be resolved
+ * looks typed there, but ends up as `any` and accepts every option.
  */
-export const countCoverage = (fileName: string): Coverage => {
+export const findCoverage = (fileName: string): { typed: string[]; nameOnly: string[] } => {
     const program = ts.createProgram([fileName], loadCompilerOptions());
     const checker = program.getTypeChecker();
     const members =
@@ -23,9 +26,13 @@ export const countCoverage = (fileName: string): Coverage => {
             .getSourceFile(fileName)
             ?.statements.filter(ts.isInterfaceDeclaration)
             .flatMap((declaration) => [...declaration.members]) ?? [];
-    const nameOnly = members.filter((member) => checker.getTypeAtLocation(member).flags & (ts.TypeFlags.Any | ts.TypeFlags.Unknown)).length;
-    return { typed: members.length - nameOnly, nameOnly };
+    const nameOf = ({ name }: ts.TypeElement) => (name && (ts.isStringLiteral(name) || ts.isIdentifier(name)) ? name.text : "unknown");
+    const [nameOnly, typed] = partition(members, (member) => (checker.getTypeAtLocation(member).flags & (ts.TypeFlags.Any | ts.TypeFlags.Unknown)) !== 0);
+    return { typed: typed.map(nameOf), nameOnly: nameOnly.map(nameOf) };
 };
+
+/** The plugins that have types with the versions installed right now. Missing ones count as untyped. */
+export const findTypedPlugins = (): string[] => findCoverage(PLUGIN_TYPES).typed;
 
 export const writeCoverage = (readme: string, { typed, nameOnly }: Coverage): string => {
     const table = ["| What you get | Plugins |", "| --- | ---: |", `| ${ROWS.typed} | ${typed} |`, `| ${ROWS.nameOnly} | ${nameOnly} |`, `| **Total** | **${typed + nameOnly}** |`];
@@ -61,9 +68,10 @@ export const compareCoverage = (before: Coverage | undefined, now: Coverage): st
     ].join("\n");
 };
 
-export const updateCoverage = step(async () => {
+export const updateCoverage = step(async (typedBefore: string[]) => {
     const readme = await Bun.file(README).text();
-    const now = countCoverage("src/plugin/pluginTypes.d.ts");
+    const { typed, nameOnly } = findCoverage(PLUGIN_TYPES);
+    const now = { typed: typed.length, nameOnly: nameOnly.length };
     await Bun.write(README, writeCoverage(readme, now));
 
     const comparison = compareCoverage(readCoverage(readme), now);
@@ -71,4 +79,7 @@ export const updateCoverage = step(async () => {
     for (const path of [process.env.UPDATE_COVERAGE_PATH, process.env.GITHUB_STEP_SUMMARY]) {
         if (path) await appendFile(path, `${comparison}\n`);
     }
+
+    const lost = difference(typedBefore, typed);
+    if (lost.length) await report(`No usable types in the latest version, only the name still autocompletes: ${lost.map((name) => `\`${name}\``).join(", ")}`);
 });
