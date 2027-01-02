@@ -566,7 +566,8 @@
       "path": "rn-mlkit-ocr/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["rn-mlkit-ocr/app.plugin.js"]
     }
   },
   {
@@ -598,7 +599,8 @@
       "path": "react-native-here-explore/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-here-explore/app.plugin"]
     }
   },
   {
@@ -3203,7 +3205,8 @@
       "path": "@calljmp/react-native/lib/withCalljmp",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@calljmp/react-native/app.plugin.js"]
     }
   },
   {
@@ -3227,7 +3230,8 @@
       "path": "react-native-bottom-tabs/lib/typescript/src/expo",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-bottom-tabs/app.plugin.js"]
     }
   },
   {
@@ -3374,7 +3378,8 @@
       "path": "react-native-bottom-tabs/lib/typescript/src/expo",
       "valid": true,
       "packageExport": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-bottom-tabs/app.plugin.js"]
     }
   },
   {
@@ -3433,7 +3438,8 @@
       "path": "@use-voltra/android-client/expo-plugin/build/types/types",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@use-voltra/android-client/app.plugin"]
     }
   },
   {
@@ -3451,7 +3457,8 @@
       "path": "@use-voltra/ios-client/expo-plugin/build/types/types",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@use-voltra/ios-client/app.plugin"]
     }
   },
   {
@@ -4708,7 +4715,8 @@
       "path": "@novastera-oss/rn-google-signin/expo-plugin/build/withGoogleSignIn",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@novastera-oss/rn-google-signin/app.plugin.js"]
     }
   },
   {
@@ -5014,7 +5022,8 @@
       "path": "@deeplinknow/react-native/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@deeplinknow/react-native/app.plugin.js"]
     }
   },
   {
@@ -5032,7 +5041,8 @@
       "path": "react-native-tuner-engine/app.plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-tuner-engine/app.plugin.js"]
     }
   },
   {
@@ -6249,7 +6259,8 @@
       "path": "apple-health/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["apple-health/app.plugin"]
     }
   },
   {
@@ -6300,7 +6311,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["expo-quick-actions/app.plugin"]
     }
   },
   {
@@ -6634,7 +6646,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["expo-asset/plugin", "expo-asset/app.plugin"]
     }
   },
   {
@@ -6719,7 +6732,11 @@
       "path": "expo-brownfield/plugin/build/withBrownfield",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-brownfield/plugin",
+        "expo-brownfield/app.plugin.js"
+      ]
     }
   },
   {
@@ -6730,7 +6747,11 @@
     "types": {
       "path": "expo-build-properties/build/withBuildProperties",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-build-properties/plugin",
+        "expo-build-properties/app.plugin.js"
+      ]
     }
   },
   {
@@ -6741,7 +6762,8 @@
     "types": {
       "path": "expo-calendar/plugin/build/withCalendar",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-calendar/plugin", "expo-calendar/app.plugin"]
     }
   },
   {
@@ -6792,7 +6814,8 @@
     "types": {
       "path": "expo-contacts/plugin/build/withContacts",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-contacts/plugin", "expo-contacts/app.plugin"]
     }
   },
   {
@@ -6838,7 +6861,11 @@
       "path": "expo-file-system/plugin/build/withFileSystem",
       "valid": true,
       "exportName": "default",
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": [
+        "expo-file-system/plugin",
+        "expo-file-system/app.plugin"
+      ]
     }
   },
   {
@@ -6852,7 +6879,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["expo-font/plugin", "expo-font/app.plugin"]
     }
   },
   {
@@ -6972,7 +7000,8 @@
     "types": {
       "path": "expo-location/plugin/build/withLocation",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"]
     }
   },
   {
@@ -7000,7 +7029,8 @@
     "types": {
       "path": "expo-maps/plugin/build/withMapsLocation",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-maps/plugin", "expo-maps/app.plugin"]
     }
   },
   {
@@ -7011,7 +7041,11 @@
     "types": {
       "path": "expo-media-library/plugin/build/withMediaLibrary",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-media-library/plugin",
+        "expo-media-library/app.plugin"
+      ]
     }
   },
   {
@@ -7034,7 +7068,11 @@
     "types": {
       "path": "expo-navigation-bar/plugin/build/withNavigationBar",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-navigation-bar/plugin",
+        "expo-navigation-bar/app.plugin.js"
+      ]
     }
   },
   {
@@ -7078,7 +7116,8 @@
     "types": {
       "path": "expo-router/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-router/plugin", "expo-router/app.plugin.js"]
     }
   },
   {
@@ -7151,7 +7190,11 @@
     "types": {
       "path": "expo-splash-screen/plugin/build/withSplashScreen",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-splash-screen/plugin",
+        "expo-splash-screen/app.plugin.js"
+      ]
     }
   },
   {
@@ -7165,7 +7208,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["expo-sqlite/plugin", "expo-sqlite/app.plugin.js"]
     }
   },
   {
@@ -7177,7 +7221,11 @@
       "path": "expo-status-bar/plugin/build/withStatusBar",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-status-bar/plugin",
+        "expo-status-bar/app.plugin.js"
+      ]
     }
   },
   {
@@ -7239,7 +7287,8 @@
     "types": {
       "path": "expo-updates/plugin/build/withUpdates",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-updates/plugin"]
     }
   },
   {
@@ -7267,7 +7316,11 @@
     "types": {
       "path": "expo-web-browser/plugin/build/withWebBrowser",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-web-browser/plugin",
+        "expo-web-browser/app.plugin.js"
+      ]
     }
   },
   {
@@ -7370,7 +7423,8 @@
     "types": {
       "path": "expo-location/plugin/build/withLocation",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"]
     }
   },
   {
@@ -7391,7 +7445,8 @@
       "path": "expo-observe/plugin/build/withObserve",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-observe/app.plugin.js"]
     }
   },
   {
@@ -7763,7 +7818,11 @@
       "path": "react-native-bg-timer-plus/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "react-native-bg-timer-plus/plugin",
+        "react-native-bg-timer-plus/app.plugin.js"
+      ]
     }
   },
   {
@@ -7778,7 +7837,8 @@
       "path": "react-native-push-doctor/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-push-doctor/app.plugin.js"]
     }
   },
   {
@@ -7834,7 +7894,8 @@
       "path": "react-native-nitro-wakeword/app.plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-nitro-wakeword/app.plugin.js"]
     }
   },
   {
@@ -8248,7 +8309,8 @@
       "path": "@fourlyn/apple-foundation-models/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@fourlyn/apple-foundation-models/app.plugin.js"]
     }
   },
   {
@@ -8898,7 +8960,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["react-native-orientation-director/app.plugin.js"]
     }
   },
   {
@@ -8975,7 +9038,8 @@
       "path": "react-native-better-maps/plugin/build/ios",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-better-maps/app.plugin.js"]
     }
   },
   {
@@ -9815,7 +9879,8 @@
       "path": "@honeycombio/opentelemetry-react-native/lib/typescript/module/src/plugin/withUUIDIosPlugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@honeycombio/opentelemetry-react-native/app.plugin.js"]
     }
   },
   {
@@ -9984,7 +10049,8 @@
     "types": {
       "valid": true,
       "path": "react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp",
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-rate-app/app.plugin.js"]
     }
   },
   {
@@ -9995,7 +10061,8 @@
     "types": {
       "valid": true,
       "path": "react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware",
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-screenshot-aware/app.plugin.js"]
     }
   },
   {
@@ -10205,7 +10272,11 @@
       "path": "@hzblj/expo-app-icons/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@hzblj/expo-app-icons/plugin",
+        "@hzblj/expo-app-icons/app.plugin.js"
+      ]
     }
   },
   {
@@ -10229,7 +10300,11 @@
       "path": "@hzblj/expo-native-icons/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@hzblj/expo-native-icons/plugin",
+        "@hzblj/expo-native-icons/app.plugin.js"
+      ]
     }
   },
   {
@@ -10241,7 +10316,11 @@
       "path": "@hzblj/expo-paypal/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@hzblj/expo-paypal/plugin",
+        "@hzblj/expo-paypal/app.plugin.js"
+      ]
     }
   },
   {
@@ -10259,7 +10338,11 @@
       "path": "@hzblj/expo-speech/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@hzblj/expo-speech/plugin",
+        "@hzblj/expo-speech/app.plugin.js"
+      ]
     }
   },
   {
@@ -10271,7 +10354,11 @@
       "path": "@hzblj/expo-translation/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@hzblj/expo-translation/plugin",
+        "@hzblj/expo-translation/app.plugin.js"
+      ]
     }
   },
   {
@@ -10740,7 +10827,8 @@
       "path": "@intercom/intercom-react-native/lib/typescript/module/expo-plugins/index",
       "valid": true,
       "packageExport": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@intercom/intercom-react-native/app.plugin.js"]
     }
   },
   {
@@ -10780,7 +10868,8 @@
       "path": "@react-native-firebase/analytics/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/analytics/app.plugin"]
     }
   },
   {
@@ -10792,7 +10881,8 @@
       "path": "@react-native-firebase/app/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/app/app.plugin"]
     }
   },
   {
@@ -10804,7 +10894,8 @@
       "path": "@react-native-firebase/app-check/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/app-check/app.plugin"]
     }
   },
   {
@@ -10816,7 +10907,8 @@
       "path": "@react-native-firebase/app-distribution/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/app-distribution/app.plugin"]
     }
   },
   {
@@ -10828,7 +10920,8 @@
       "path": "@react-native-firebase/auth/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/auth/app.plugin"]
     }
   },
   {
@@ -10840,7 +10933,8 @@
       "path": "@react-native-firebase/crashlytics/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/crashlytics/app.plugin"]
     }
   },
   {
@@ -10882,7 +10976,8 @@
       "path": "@react-native-firebase/messaging/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/messaging/app.plugin"]
     }
   },
   {
@@ -10900,7 +10995,8 @@
       "path": "@react-native-firebase/perf/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-firebase/perf/app.plugin"]
     }
   },
   {
@@ -10923,7 +11019,8 @@
     "types": {
       "path": "react-native-google-mobile-ads/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-google-mobile-ads/app.plugin"]
     }
   },
   {
@@ -10934,7 +11031,8 @@
     "types": {
       "path": "react-native-google-mobile-ads/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-google-mobile-ads/app.plugin"]
     }
   },
   {
@@ -11077,7 +11175,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["react-native-deepgram/app.plugin.js"]
     }
   },
   {
@@ -11719,7 +11818,8 @@
     "types": {
       "path": "react-native-localize-date/plugin/build/withLocalizations",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-localize-date/app.plugin.js"]
     }
   },
   {
@@ -12288,7 +12388,8 @@
       "path": "react-native-pose-detection/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-pose-detection/app.plugin.js"]
     }
   },
   {
@@ -13163,7 +13264,8 @@
       "override": {
         "ignore": true
       },
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["react-native-tiktok/app.plugin.js"]
     }
   },
   {
@@ -13187,7 +13289,8 @@
       "path": "@lightbase/rn-design-system/lib/typescript/module/src/expo",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@lightbase/rn-design-system/app.plugin.js"]
     }
   },
   {
@@ -13809,7 +13912,8 @@
       "path": "@lugg/maps/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@lugg/maps/app.plugin.js"]
     }
   },
   {
@@ -14161,7 +14265,8 @@
       "path": "react-native-continued-task/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-continued-task/app.plugin.js"]
     }
   },
   {
@@ -14346,7 +14451,11 @@
       "override": {
         "path": "@maplibre/maplibre-react-native/lib/typescript/commonjs/src/plugin/withMapLibre"
       },
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@maplibre/maplibre-react-native/plugin",
+        "@maplibre/maplibre-react-native/app.plugin.js"
+      ]
     }
   },
   {
@@ -14358,7 +14467,11 @@
       "path": "@maplibre/maplibre-react-native/lib/typescript/module/src/plugin/ios",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@maplibre/maplibre-react-native/plugin",
+        "@maplibre/maplibre-react-native/app.plugin.js"
+      ]
     }
   },
   {
@@ -14715,7 +14828,8 @@
     "types": {
       "path": "expo-beacon/app.plugin",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-beacon/plugin"]
     }
   },
   {
@@ -15162,7 +15276,8 @@
       "path": "expo-callkit-telecom/plugin/build/withExpoCallKitTelecom",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-callkit-telecom/app.plugin"]
     }
   },
   {
@@ -15400,7 +15515,8 @@
       "path": "mindbox-expo-plugin/build/withMindbox",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["mindbox-expo-plugin/app.plugin.js"]
     }
   },
   {
@@ -15547,7 +15663,8 @@
     "types": {
       "path": "@mobione/thermalib-expo/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@mobione/thermalib-expo/app.plugin.js"]
     }
   },
   {
@@ -17290,7 +17407,8 @@
       "path": "@oleg_svetlichnyi/expo-icloud-storage/app.plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@oleg_svetlichnyi/expo-icloud-storage/app.plugin.js"]
     }
   },
   {
@@ -17427,7 +17545,8 @@
       "path": "@react-native-swc/core/dist/expo-plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@react-native-swc/core/app.plugin.js"]
     }
   },
   {
@@ -17694,7 +17813,8 @@
       "path": "@opacity-labs/react-native-opacity/expo-plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@opacity-labs/react-native-opacity/app.plugin.js"]
     }
   },
   {
@@ -18145,7 +18265,8 @@
       "path": "react-native-glyph-ocr/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-glyph-ocr/app.plugin.js"]
     }
   },
   {
@@ -18661,7 +18782,8 @@
       "path": "@portone/react-native-sdk/lib/typescript/plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@portone/react-native-sdk/plugin"]
     }
   },
   {
@@ -18804,7 +18926,11 @@
       "path": "react-native-voice-activator/lib/typescript/src/expo/config-plugin",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "react-native-voice-activator/plugin",
+        "react-native-voice-activator/app.plugin.js"
+      ]
     }
   },
   {
@@ -19723,7 +19849,10 @@
         "ignore": true
       },
       "path": "@react-native-google-signin/google-signin/plugin/build/withGoogleSignIn",
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": [
+        "@react-native-google-signin/google-signin/app.plugin.js"
+      ]
     }
   },
   {
@@ -20134,7 +20263,8 @@
       "path": "@reclaimprotocol/inapp-rn-sdk/expo-plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@reclaimprotocol/inapp-rn-sdk/app.plugin.js"]
     }
   },
   {
@@ -20512,7 +20642,8 @@
       "path": "react-native-nitro-ota/expo/plugins/dist/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-nitro-ota/app.plugin.js"]
     }
   },
   {
@@ -20655,7 +20786,8 @@
         "ignore": true
       },
       "path": "@rnmapbox/maps/plugin/build/withMapbox",
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["@rnmapbox/maps/app.plugin.js"]
     }
   },
   {
@@ -21536,7 +21668,8 @@
       "path": "expo-ble-kit/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-ble-kit/app.plugin.js"]
     }
   },
   {
@@ -21568,7 +21701,8 @@
         "ignore": true
       },
       "path": "react-native-google-auth/plugin/build/withGoogleAuth",
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["react-native-google-auth/app.plugin.js"]
     }
   },
   {
@@ -21803,7 +21937,11 @@
       "path": "unified-ble-manager/plugin/build/withBLE",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "unified-ble-manager/expo",
+        "unified-ble-manager/app.plugin.js"
+      ]
     }
   },
   {
@@ -22486,7 +22624,11 @@
     "types": {
       "path": "expo-horizon-location/plugin/build/withLocation",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "expo-horizon-location/plugin",
+        "expo-horizon-location/app.plugin"
+      ]
     }
   },
   {
@@ -22580,7 +22722,8 @@
       "path": "react-native-nano-icons/lib/commonjs/plugin/src/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-nano-icons/app.plugin"]
     }
   },
   {
@@ -22643,7 +22786,8 @@
     "types": {
       "path": "react-native-audio-api/lib/typescript/plugin/withAudioAPI",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-audio-api/app.plugin.js"]
     }
   },
   {
@@ -22849,7 +22993,8 @@
       "path": "@solutionforest/android-health-connect/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@solutionforest/android-health-connect/app.plugin.js"]
     }
   },
   {
@@ -24162,7 +24307,8 @@
       "path": "@thoughtbot/react-native-social-auth/plugin/build/withSocialAuth",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@thoughtbot/react-native-social-auth/app.plugin.js"]
     }
   },
   {
@@ -24512,7 +24658,11 @@
       "path": "@track-asia/trackasia-react-native/lib/typescript/module/src/plugin/ios",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@track-asia/trackasia-react-native/plugin",
+        "@track-asia/trackasia-react-native/app.plugin.js"
+      ]
     }
   },
   {
@@ -24764,7 +24914,8 @@
       "path": "expo-app-functions/plugin/build/index",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["expo-app-functions/app.plugin.js"]
     }
   },
   {
@@ -24998,7 +25149,8 @@
       "path": "react-native-file-viewer-turbo/lib/typescript/module/src/plugin/withFilePreviewTurbo",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-file-viewer-turbo/app.plugin.js"]
     }
   },
   {
@@ -25121,7 +25273,8 @@
       "path": "react-native-embedded-httpd/lib/typescript/module/withoutNettyMeta",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-embedded-httpd/app.plugin.js"]
     }
   },
   {
@@ -25133,7 +25286,8 @@
       "path": "react-native-epson-escposprinter/lib/typescript/module/withPluginConfigs",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-epson-escposprinter/app.plugin.js"]
     }
   },
   {
@@ -25178,7 +25332,11 @@
       "path": "@vietmap/vietmap-gl-react-native/plugin/build/withVietmap",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@vietmap/vietmap-gl-react-native/plugin",
+        "@vietmap/vietmap-gl-react-native/app.plugin.js"
+      ]
     }
   },
   {
@@ -25675,7 +25833,8 @@
         "ignore": true
       },
       "path": "react-native-document-scanner-plugin/expo-plugin/build/withDocumentScanner",
-      "packageExport": true
+      "packageExport": true,
+      "publicEntries": ["react-native-document-scanner-plugin/app.plugin.js"]
     }
   },
   {
@@ -26085,7 +26244,8 @@
     "types": {
       "path": "@wwdrew/expo-spotify-sdk/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["@wwdrew/expo-spotify-sdk/plugin"]
     }
   },
   {
@@ -26419,7 +26579,11 @@
     "types": {
       "path": "react-native-permissions/dist/typescript/expo",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "react-native-permissions/expo",
+        "react-native-permissions/app.plugin.js"
+      ]
     }
   },
   {
@@ -26556,7 +26720,8 @@
       "path": "react-native-nai-timer/plugin/build/withNaiTimer",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-nai-timer/app.plugin.js"]
     }
   },
   {
@@ -26568,7 +26733,8 @@
       "path": "react-native-nitro-speech-recognition/plugin/build/withNitroSpeechRecognition",
       "packageExport": true,
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": ["react-native-nitro-speech-recognition/app.plugin.js"]
     }
   },
   {
@@ -26690,7 +26856,11 @@
       "override": {
         "name": "withBootSplash"
       },
-      "exportName": "withBootSplash"
+      "exportName": "withBootSplash",
+      "publicEntries": [
+        "react-native-bootsplash/expo",
+        "react-native-bootsplash/app.plugin.js"
+      ]
     }
   },
   {
@@ -26701,7 +26871,11 @@
     "types": {
       "path": "react-native-edge-to-edge/dist/typescript/expo",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "react-native-edge-to-edge/expo",
+        "react-native-edge-to-edge/app.plugin.js"
+      ]
     }
   },
   {
@@ -26718,7 +26892,11 @@
     "types": {
       "path": "react-native-localize/dist/typescript/expo",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "react-native-localize/expo",
+        "react-native-localize/app.plugin.js"
+      ]
     }
   },
   {
@@ -26729,7 +26907,11 @@
     "types": {
       "path": "@zoontek/react-native-navigation-bar/dist/typescript/expo",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "publicEntries": [
+        "@zoontek/react-native-navigation-bar/expo",
+        "@zoontek/react-native-navigation-bar/app.plugin.js"
+      ]
     }
   },
   {

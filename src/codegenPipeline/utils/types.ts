@@ -45,6 +45,8 @@ type TypePath = {
     // `export =` module). Auto-detected in step 5 - distinct from `override.name`, which is a
     // human-set pin. Absent on legacy entries, which default to "default".
     exportName?: string;
+    // Public entries of the newest version, used when `path` can't be imported - see 5d_find_public_entries.ts
+    publicEntries?: string[];
 };
 
 export type RnDepPersist = Pick<RnDep, "githubUrl" | "npmPkg" | "hasConfigPlugin" | "types" | "ignore" | "origin" | "unmaintained" | "unpublished">;
