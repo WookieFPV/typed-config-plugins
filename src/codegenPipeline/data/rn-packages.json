@@ -320,10 +320,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "react-native-adapty/plugin/with-adapty",
-      "valid": false,
-      "error": "Could not find a declaration file for module 'react-native-adapty/plugin/with-adapty'. 'node_modules/react-native-adapty/plugin/with-adapty.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-adapty` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-adapty/plugin/with-adapty';`",
-      "exportName": "default"
+      "path": "react-native-adapty/plugin/build/index",
+      "valid": true,
+      "exportName": "default",
+      "previousPath": "react-native-adapty/plugin/with-adapty"
     }
   },
   {
@@ -338,10 +338,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@dbkable/react-native-speech-to-text/app.plugin",
-      "packageExport": true,
+      "path": "@dbkable/react-native-speech-to-text/plugin/build/index",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "@dbkable/react-native-speech-to-text/app.plugin"
     }
   },
   {
@@ -405,9 +405,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "@adyen/react-native/plugin/build/withAdyen",
+      "path": "@adyen/react-native/lib/typescript/src/plugin/withAdyen",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "@adyen/react-native/plugin/build/withAdyen"
     }
   },
   {
@@ -1606,8 +1607,7 @@
     "origin": "gitHub",
     "types": {
       "path": "@appzung/expo-config-code-push/build/withReactNativeCodePush",
-      "valid": false,
-      "error": "Could not find a declaration file for module '@appzung/expo-config-code-push/build/withReactNativeCodePush'. 'node_modules/@appzung/expo-config-code-push/build/withReactNativeCodePush.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/appzung__expo-config-code-push` if it exists or add a new declaration (.d.ts) file containing `declare module '@appzung/expo-config-code-push/build/withReactNativeCodePush';`",
+      "valid": true,
       "exportName": "default"
     }
   },
@@ -2503,8 +2503,9 @@
     "origin": "directory",
     "types": {
       "path": "@batch.com/react-native-plugin/plugin/build/withReactNativeBatch",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module '@batch.com/react-native-plugin/plugin/build/withReactNativeBatch' or its corresponding type declarations."
     }
   },
   {
@@ -4524,9 +4525,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "@crossmint/client-sdk-react-native-ui/dist/plugin/withGooglePay",
+      "path": "@crossmint/client-sdk-react-native-ui/dist/plugin/withCrossmintUI",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "@crossmint/client-sdk-react-native-ui/dist/plugin/withGooglePay"
     }
   },
   {
@@ -5017,7 +5019,7 @@
       "path": "@siteed/expo-audio-studio/app.plugin",
       "valid": false,
       "exportName": "default",
-      "error": "Could not find a declaration file for module '@siteed/expo-audio-studio/app.plugin'. 'node_modules/@siteed/expo-audio-studio/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/siteed__expo-audio-studio` if it exists or add a new declaration (.d.ts) file containing `declare module '@siteed/expo-audio-studio/app.plugin';`"
+      "error": "Cannot find module '@siteed/expo-audio-studio/app.plugin' or its corresponding type declarations."
     }
   },
   {
@@ -6830,13 +6832,14 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "expo-build-properties/build/withBuildProperties",
+      "path": "expo-build-properties",
       "valid": true,
       "exportName": "default",
       "publicEntries": [
         "expo-build-properties/plugin",
         "expo-build-properties/app.plugin.js"
-      ]
+      ],
+      "previousPath": "expo-build-properties/build/withBuildProperties"
     }
   },
   {
@@ -6848,7 +6851,8 @@
       "path": "expo-calendar/plugin/build/withCalendar",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-calendar/plugin", "expo-calendar/app.plugin"]
+      "publicEntries": ["expo-calendar/plugin", "expo-calendar/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -6900,7 +6904,8 @@
       "path": "expo-contacts/plugin/build/withContacts",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-contacts/plugin", "expo-contacts/app.plugin"]
+      "publicEntries": ["expo-contacts/plugin", "expo-contacts/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -6998,8 +7003,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file"
+      "valid": true,
+      "path": "expo-image/plugin/build/withExpoImage",
+      "packageExport": true,
+      "exportName": "default",
+      "publicEntries": ["expo-image/plugin", "expo-image/app.plugin.js"]
     }
   },
   {
@@ -7086,7 +7094,8 @@
       "path": "expo-location/plugin/build/withLocation",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"]
+      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -7115,7 +7124,8 @@
       "path": "expo-maps/plugin/build/withMapsLocation",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-maps/plugin", "expo-maps/app.plugin"]
+      "publicEntries": ["expo-maps/plugin", "expo-maps/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -7130,7 +7140,8 @@
       "publicEntries": [
         "expo-media-library/plugin",
         "expo-media-library/app.plugin"
-      ]
+      ],
+      "packageExport": true
     }
   },
   {
@@ -7157,7 +7168,8 @@
       "publicEntries": [
         "expo-navigation-bar/plugin",
         "expo-navigation-bar/app.plugin.js"
-      ]
+      ],
+      "packageExport": true
     }
   },
   {
@@ -7202,7 +7214,8 @@
       "path": "expo-router/plugin/build/index",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-router/plugin", "expo-router/app.plugin.js"]
+      "publicEntries": ["expo-router/plugin", "expo-router/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -7279,7 +7292,8 @@
       "publicEntries": [
         "expo-splash-screen/plugin",
         "expo-splash-screen/app.plugin.js"
-      ]
+      ],
+      "packageExport": true
     }
   },
   {
@@ -7373,7 +7387,8 @@
       "path": "expo-updates/plugin/build/withUpdates",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-updates/plugin"]
+      "publicEntries": ["expo-updates/plugin"],
+      "packageExport": true
     }
   },
   {
@@ -7405,7 +7420,8 @@
       "publicEntries": [
         "expo-web-browser/plugin",
         "expo-web-browser/app.plugin.js"
-      ]
+      ],
+      "packageExport": true
     }
   },
   {
@@ -7509,7 +7525,8 @@
       "path": "expo-location/plugin/build/withLocation",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"]
+      "publicEntries": ["expo-location/plugin", "expo-location/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -9161,8 +9178,7 @@
     "origin": "directory",
     "types": {
       "path": "@gmisoftware/react-native-pay/lib/plugin/index",
-      "error": "Could not find a declaration file for module '@gmisoftware/react-native-pay/lib/plugin/index'. 'node_modules/@gmisoftware/react-native-pay/lib/plugin/index.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/gmisoftware__react-native-pay` if it exists or add a new declaration (.d.ts) file containing `declare module '@gmisoftware/react-native-pay/lib/plugin/index';`",
-      "valid": false,
+      "valid": true,
       "exportName": "default"
     }
   },
@@ -9394,10 +9410,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": false,
+      "valid": true,
       "path": "@hot-updater/react-native/app.plugin.js",
-      "error": "Could not find a declaration file for module '@hot-updater/react-native/app.plugin.js'. 'node_modules/@hot-updater/react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/hot-updater__react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@hot-updater/react-native/app.plugin.js';`",
-      "exportName": "default"
+      "exportName": "default",
+      "packageExport": true
     }
   },
   {
@@ -9953,9 +9969,10 @@
     "origin": "gitHub",
     "types": {
       "path": "expo-bare-kit/plugin/index",
-      "valid": false,
-      "error": "Could not find a declaration file for module 'expo-bare-kit/plugin/index'. 'node_modules/expo-bare-kit/plugin/index.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/expo-bare-kit` if it exists or add a new declaration (.d.ts) file containing `declare module 'expo-bare-kit/plugin/index';`",
-      "exportName": "default"
+      "valid": true,
+      "exportName": "default",
+      "packageExport": true,
+      "publicEntries": ["expo-bare-kit/app.plugin.js"]
     }
   },
   {
@@ -10112,9 +10129,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "valid": true,
+      "valid": false,
       "path": "expo-core-spotlight/plugin/build/index",
-      "exportName": "default"
+      "exportName": "default",
+      "error": "Cannot find module 'expo-core-spotlight/plugin/build/index' or its corresponding type declarations."
     }
   },
   {
@@ -10156,7 +10174,8 @@
       "valid": true,
       "path": "react-native-rate-app/lib/typescript/plugin/withReactNativeRateApp",
       "exportName": "default",
-      "publicEntries": ["react-native-rate-app/app.plugin.js"]
+      "publicEntries": ["react-native-rate-app/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -10168,7 +10187,8 @@
       "valid": true,
       "path": "react-native-screenshot-aware/lib/typescript/plugin/withReactNativeScreenshotAware",
       "exportName": "default",
-      "publicEntries": ["react-native-screenshot-aware/app.plugin.js"]
+      "publicEntries": ["react-native-screenshot-aware/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -10375,14 +10395,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@hzblj/expo-app-icons/plugin/build/index",
-      "packageExport": true,
+      "path": "@hzblj/expo-app-icons/plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@hzblj/expo-app-icons/plugin",
-        "@hzblj/expo-app-icons/app.plugin.js"
-      ]
+      "publicEntries": ["@hzblj/expo-app-icons/app.plugin.js"],
+      "previousPath": "@hzblj/expo-app-icons/plugin/build/index"
     }
   },
   {
@@ -10403,14 +10420,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@hzblj/expo-native-icons/plugin/build/index",
-      "packageExport": true,
+      "path": "@hzblj/expo-native-icons/plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@hzblj/expo-native-icons/plugin",
-        "@hzblj/expo-native-icons/app.plugin.js"
-      ]
+      "publicEntries": ["@hzblj/expo-native-icons/app.plugin.js"],
+      "previousPath": "@hzblj/expo-native-icons/plugin/build/index"
     }
   },
   {
@@ -10419,14 +10433,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@hzblj/expo-paypal/plugin/build/index",
-      "packageExport": true,
+      "path": "@hzblj/expo-paypal/plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@hzblj/expo-paypal/plugin",
-        "@hzblj/expo-paypal/app.plugin.js"
-      ]
+      "publicEntries": ["@hzblj/expo-paypal/app.plugin.js"],
+      "previousPath": "@hzblj/expo-paypal/plugin/build/index"
     }
   },
   {
@@ -10441,14 +10452,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@hzblj/expo-speech/plugin/build/index",
-      "packageExport": true,
+      "path": "@hzblj/expo-speech/plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@hzblj/expo-speech/plugin",
-        "@hzblj/expo-speech/app.plugin.js"
-      ]
+      "publicEntries": ["@hzblj/expo-speech/app.plugin.js"],
+      "previousPath": "@hzblj/expo-speech/plugin/build/index"
     }
   },
   {
@@ -10457,14 +10465,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@hzblj/expo-translation/plugin/build/index",
-      "packageExport": true,
+      "path": "@hzblj/expo-translation/plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@hzblj/expo-translation/plugin",
-        "@hzblj/expo-translation/app.plugin.js"
-      ]
+      "publicEntries": ["@hzblj/expo-translation/app.plugin.js"],
+      "previousPath": "@hzblj/expo-translation/plugin/build/index"
     }
   },
   {
@@ -11126,7 +11131,8 @@
       "path": "react-native-google-mobile-ads/plugin/build/index",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["react-native-google-mobile-ads/app.plugin"]
+      "publicEntries": ["react-native-google-mobile-ads/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -11138,7 +11144,8 @@
       "path": "react-native-google-mobile-ads/plugin/build/index",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["react-native-google-mobile-ads/app.plugin"]
+      "publicEntries": ["react-native-google-mobile-ads/app.plugin"],
+      "packageExport": true
     }
   },
   {
@@ -11230,7 +11237,6 @@
     "origin": "directory",
     "types": {
       "path": "tinyasr.rn/app.plugin",
-      "packageExport": true,
       "valid": true,
       "exportName": "default"
     }
@@ -11801,7 +11807,8 @@
     "types": {
       "path": "react-native-image-marker/lib/typescript/expo-plugin/withImageMarker",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "packageExport": true
     }
   },
   {
@@ -11823,10 +11830,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "expo-clear-keychain/lib/typescript/module/src/index",
-      "packageExport": true,
+      "path": "expo-clear-keychain",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "expo-clear-keychain/lib/typescript/module/src/index"
     }
   },
   {
@@ -11943,7 +11950,8 @@
       "path": "react-native-localize-date/plugin/build/withLocalizations",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["react-native-localize-date/app.plugin.js"]
+      "publicEntries": ["react-native-localize-date/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -12941,10 +12949,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "mx-jpush-expo/app.plugin",
-      "valid": false,
-      "error": "Could not find a declaration file for module 'mx-jpush-expo/app.plugin'. 'node_modules/mx-jpush-expo/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/mx-jpush-expo` if it exists or add a new declaration (.d.ts) file containing `declare module 'mx-jpush-expo/app.plugin';`",
-      "exportName": "default"
+      "path": "mx-jpush-expo/plugin/build/index",
+      "valid": true,
+      "exportName": "default",
+      "previousPath": "mx-jpush-expo/app.plugin"
     }
   },
   {
@@ -13268,7 +13276,9 @@
     "origin": "gitHub",
     "types": {
       "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file"
+      "error": "Could not find a declaration file for module 'react-native-use-qili/expo-plugins/pod-patches/index'. 'node_modules/react-native-use-qili/expo-plugins/pod-patches/index.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-use-qili` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-use-qili/expo-plugins/pod-patches/index';`",
+      "path": "react-native-use-qili/expo-plugins/pod-patches/index",
+      "exportName": "default"
     }
   },
   {
@@ -14768,9 +14778,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "react-native-fast-tflite/lib/typescript/src/expo-plugin/withFastTFLite",
+      "path": "react-native-fast-tflite/lib/typescript/expo-plugin/withFastTFLite",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "react-native-fast-tflite/lib/typescript/src/expo-plugin/withFastTFLite"
     }
   },
   {
@@ -14848,7 +14859,9 @@
     "origin": "gitHub",
     "types": {
       "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file"
+      "error": "Property 'default' does not exist on type 'typeof import(\"node_modules/react-native-quick-crypto/lib/typescript/expo-plugin/withRNQC\")'.",
+      "path": "react-native-quick-crypto/lib/typescript/expo-plugin/withRNQC",
+      "exportName": "default"
     }
   },
   {
@@ -14915,8 +14928,9 @@
     "origin": "directory",
     "types": {
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
     }
   },
   {
@@ -14952,8 +14966,9 @@
     "hasConfigPlugin": true,
     "types": {
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
     }
   },
   {
@@ -15286,8 +15301,9 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file"
+      "valid": true,
+      "path": "react-native-sensitive-info/app.plugin.js",
+      "exportName": "default"
     }
   },
   {
@@ -15849,7 +15865,8 @@
       "path": "@mobione/thermalib-expo/plugin/build/index",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["@mobione/thermalib-expo/app.plugin.js"]
+      "publicEntries": ["@mobione/thermalib-expo/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -16134,9 +16151,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-fast-tflite/lib/typescript/src/expo-plugin/withFastTFLite",
+      "path": "react-native-fast-tflite/lib/typescript/expo-plugin/withFastTFLite",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "react-native-fast-tflite/lib/typescript/src/expo-plugin/withFastTFLite"
     }
   },
   {
@@ -16194,8 +16212,9 @@
     "origin": "directory",
     "types": {
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
     }
   },
   {
@@ -16205,8 +16224,9 @@
     "origin": "directory",
     "types": {
       "path": "react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module 'react-native-vision-camera/lib/typescript/expo-plugin/withVisionCamera' or its corresponding type declarations."
     }
   },
   {
@@ -16621,7 +16641,15 @@
   },
   {
     "githubUrl": "https://github.com/nagarjunavs/nfclocatorreactnative/tree/main/packages/react-native-nfc-locator",
-    "origin": "directory"
+    "npmPkg": "react-native-nfc-locator",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-nfc-locator/plugin/withNfcLocator",
+      "error": "Could not find a declaration file for module 'react-native-nfc-locator/plugin/withNfcLocator'. 'node_modules/react-native-nfc-locator/plugin/withNfcLocator.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/react-native-nfc-locator` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-native-nfc-locator/plugin/withNfcLocator';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/nagarjunavs/nfclocatorreactnative/tree/master/packages/react-native-nfc-locator",
@@ -17533,9 +17561,10 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-compressor/lib/typescript/expo-plugin/compressor",
+      "path": "react-native-compressor/lib/typescript/src/expo-plugin/compressor",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "react-native-compressor/lib/typescript/expo-plugin/compressor"
     }
   },
   {
@@ -17727,11 +17756,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@react-native-swc/core/dist/expo-plugin",
-      "packageExport": true,
+      "path": "@react-native-swc/core/expo-plugin",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["@react-native-swc/core/app.plugin.js"]
+      "publicEntries": ["@react-native-swc/core/app.plugin.js"],
+      "previousPath": "@react-native-swc/core/dist/expo-plugin"
     }
   },
   {
@@ -17948,10 +17977,11 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "valid": false,
-      "path": "onesignal-expo-plugin/build/onesignal/withOneSignal",
+      "valid": true,
+      "path": "onesignal-expo-plugin",
       "exportName": "default",
-      "error": "Could not find a declaration file for module 'onesignal-expo-plugin/build/onesignal/withOneSignal'. 'node_modules/onesignal-expo-plugin/build/onesignal/withOneSignal.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/onesignal-expo-plugin` if it exists or add a new declaration (.d.ts) file containing `declare module 'onesignal-expo-plugin/build/onesignal/withOneSignal';`"
+      "previousPath": "onesignal-expo-plugin/build/onesignal/withOneSignal",
+      "publicEntries": ["onesignal-expo-plugin/plugin"]
     }
   },
   {
@@ -18743,7 +18773,9 @@
     "origin": "directory",
     "types": {
       "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file"
+      "error": "Could not find a declaration file for module 'rn-fade-wrapper/src/expo-plugins/withFadeWrapper'. 'node_modules/rn-fade-wrapper/src/expo-plugins/withFadeWrapper.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/rn-fade-wrapper` if it exists or add a new declaration (.d.ts) file containing `declare module 'rn-fade-wrapper/src/expo-plugins/withFadeWrapper';`",
+      "path": "rn-fade-wrapper/src/expo-plugins/withFadeWrapper",
+      "exportName": "default"
     }
   },
   {
@@ -22837,7 +22869,8 @@
       "publicEntries": [
         "expo-horizon-location/plugin",
         "expo-horizon-location/app.plugin"
-      ]
+      ],
+      "packageExport": true
     }
   },
   {
@@ -22996,7 +23029,8 @@
       "path": "react-native-audio-api/lib/typescript/plugin/withAudioAPI",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["react-native-audio-api/app.plugin.js"]
+      "publicEntries": ["react-native-audio-api/app.plugin.js"],
+      "packageExport": true
     }
   },
   {
@@ -23224,11 +23258,13 @@
     "origin": "directory",
     "types": {
       "valid": false,
-      "error": "Package doesn't ship an app.plugin.js file",
+      "error": "Could not find a declaration file for module '@bravemobile/react-native-code-push/expo/plugin/withCodePush'. 'node_modules/@bravemobile/react-native-code-push/expo/plugin/withCodePush.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/bravemobile__react-native-code-push` if it exists or add a new declaration (.d.ts) file containing `declare module '@bravemobile/react-native-code-push/expo/plugin/withCodePush';`",
       "override": {
         "path": "@bravemobile/react-native-code-push/expo/plugin/withCodePush",
         "ignore": true
-      }
+      },
+      "path": "@bravemobile/react-native-code-push/expo/plugin/withCodePush",
+      "exportName": "default"
     }
   },
   {
@@ -24375,10 +24411,10 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "expo-reverse-tcp/dist/index",
-      "packageExport": true,
+      "path": "expo-reverse-tcp",
       "valid": true,
-      "exportName": "default"
+      "exportName": "default",
+      "previousPath": "expo-reverse-tcp/dist/index"
     }
   },
   {
@@ -24405,8 +24441,9 @@
     "origin": "gitHub",
     "types": {
       "path": "react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer",
-      "valid": true,
-      "exportName": "default"
+      "valid": false,
+      "exportName": "default",
+      "error": "Cannot find module 'react-native-theoplayer/lib/typescript/plugins/expo/withTHEOplayer' or its corresponding type declarations."
     }
   },
   {
@@ -26474,7 +26511,8 @@
       "path": "@wwdrew/expo-spotify-sdk/plugin/build/index",
       "valid": true,
       "exportName": "default",
-      "publicEntries": ["@wwdrew/expo-spotify-sdk/plugin"]
+      "publicEntries": ["@wwdrew/expo-spotify-sdk/plugin"],
+      "packageExport": true
     }
   },
   {
@@ -26806,13 +26844,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "react-native-permissions/dist/typescript/expo",
+      "path": "react-native-permissions/expo",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "react-native-permissions/expo",
-        "react-native-permissions/app.plugin.js"
-      ]
+      "publicEntries": ["react-native-permissions/app.plugin.js"],
+      "previousPath": "react-native-permissions/dist/typescript/expo"
     }
   },
   {
@@ -27086,16 +27122,14 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-bootsplash/dist/typescript/expo",
+      "path": "react-native-bootsplash/expo",
       "valid": true,
       "override": {
         "name": "withBootSplash"
       },
       "exportName": "withBootSplash",
-      "publicEntries": [
-        "react-native-bootsplash/expo",
-        "react-native-bootsplash/app.plugin.js"
-      ]
+      "publicEntries": ["react-native-bootsplash/app.plugin.js"],
+      "previousPath": "react-native-bootsplash/dist/typescript/expo"
     }
   },
   {
@@ -27104,13 +27138,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "react-native-edge-to-edge/dist/typescript/expo",
+      "path": "react-native-edge-to-edge/expo",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "react-native-edge-to-edge/expo",
-        "react-native-edge-to-edge/app.plugin.js"
-      ]
+      "publicEntries": ["react-native-edge-to-edge/app.plugin.js"],
+      "previousPath": "react-native-edge-to-edge/dist/typescript/expo"
     }
   },
   {
@@ -27125,13 +27157,11 @@
     "hasConfigPlugin": true,
     "origin": "gitHub",
     "types": {
-      "path": "react-native-localize/dist/typescript/expo",
+      "path": "react-native-localize/expo",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "react-native-localize/expo",
-        "react-native-localize/app.plugin.js"
-      ]
+      "publicEntries": ["react-native-localize/app.plugin.js"],
+      "previousPath": "react-native-localize/dist/typescript/expo"
     }
   },
   {
@@ -27140,13 +27170,11 @@
     "hasConfigPlugin": true,
     "origin": "directory",
     "types": {
-      "path": "@zoontek/react-native-navigation-bar/dist/typescript/expo",
+      "path": "@zoontek/react-native-navigation-bar/expo",
       "valid": true,
       "exportName": "default",
-      "publicEntries": [
-        "@zoontek/react-native-navigation-bar/expo",
-        "@zoontek/react-native-navigation-bar/app.plugin.js"
-      ]
+      "publicEntries": ["@zoontek/react-native-navigation-bar/app.plugin.js"],
+      "previousPath": "@zoontek/react-native-navigation-bar/dist/typescript/expo"
     }
   },
   {
