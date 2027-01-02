@@ -345,6 +345,18 @@
     }
   },
   {
+    "githubUrl": "https://github.com/adithyavis/react-native-canvas-kit",
+    "npmPkg": "react-native-canvas-kit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/adithyavis/reanimated-tab-view",
+    "npmPkg": "reanimated-tab-view",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/adjust/react_native_sdk",
     "npmPkg": "react-native-adjust",
     "hasConfigPlugin": false,
@@ -573,6 +585,12 @@
   {
     "githubUrl": "https://github.com/aidin36/react-native-pie-chart",
     "npmPkg": "react-native-pie-chart",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/ainovaty/react-native-foldable-layout",
+    "npmPkg": "react-native-foldable-layout",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1001,6 +1019,36 @@
     }
   },
   {
+    "githubUrl": "https://github.com/amir9eng/expo-audio-route",
+    "npmPkg": "expo-audio-route",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/amir9eng/expo-contacts-picker",
+    "npmPkg": "expo-contacts-picker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/amir9eng/expo-embedded-photo-picker",
+    "npmPkg": "expo-embedded-photo-picker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/amir9eng/expo-now-playing",
+    "npmPkg": "expo-now-playing",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/amir9eng/expo-vision-documents",
+    "npmPkg": "expo-vision-documents",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/amitferman/with-rn-bluetooth-classic",
     "npmPkg": "with-rn-bluetooth-classic",
     "hasConfigPlugin": true,
@@ -1057,6 +1105,12 @@
   {
     "githubUrl": "https://github.com/amplitude/experiment-react-native-client",
     "npmPkg": "@amplitude/experiment-react-native-client",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/anaarsonist/ruido/tree/main/packages/ruido",
+    "npmPkg": "@anaarsonist/ruido",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -1320,6 +1374,12 @@
     "githubUrl": "https://github.com/ankitrijal2054/unilang",
     "origin": "gitHub",
     "ignore": true
+  },
+  {
+    "githubUrl": "https://github.com/ankushdhimanvashist/react-native-live-marker",
+    "npmPkg": "react-native-live-marker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/anna1901/test12321",
@@ -2682,6 +2742,18 @@
     "hasConfigPlugin": false,
     "origin": "directory",
     "unmaintained": true
+  },
+  {
+    "githubUrl": "https://github.com/bipopush/react-native",
+    "npmPkg": "@bipopush/react-native",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@bipopush/react-native/app.plugin.js",
+      "error": "Could not find a declaration file for module '@bipopush/react-native/app.plugin.js'. 'node_modules/@bipopush/react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/bipopush__react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@bipopush/react-native/app.plugin.js';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/birdofpreyru/react-native-audio",
@@ -4478,6 +4550,12 @@
       "valid": true,
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/crumbsdk/crumb/tree/main/packages/react-native",
+    "npmPkg": "@crumbsdk/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/csark0812/expo-targets/tree/main/packages/expo-targets",
@@ -6616,7 +6694,14 @@
   },
   {
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-app-intents",
-    "origin": "directory"
+    "npmPkg": "expo-app-intents",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "expo-app-intents/plugin/build/withAppIntents",
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/expo/expo/tree/main/packages/expo-apple-authentication",
@@ -7827,7 +7912,16 @@
   },
   {
     "githubUrl": "https://github.com/farisbasha/react-native-push-doctor/tree/main/packages/react-native-push-doctor",
-    "origin": "directory"
+    "npmPkg": "react-native-push-doctor",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "react-native-push-doctor/plugin/build/index",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default",
+      "publicEntries": ["react-native-push-doctor/app.plugin.js"]
+    }
   },
   {
     "githubUrl": "https://github.com/farisbasha/react-native-push-doctor/tree/master/packages/react-native-push-doctor",
@@ -7956,6 +8050,12 @@
       "error": "Could not find a declaration file for module '@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js'. 'node_modules/@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/fingerprintjs__fingerprintjs-pro-react-native` if it exists or add a new declaration (.d.ts) file containing `declare module '@fingerprintjs/fingerprintjs-pro-react-native/app.plugin.js';`",
       "exportName": "default"
     }
+  },
+  {
+    "githubUrl": "https://github.com/finogeeks/react-native-mopsdk",
+    "npmPkg": "react-native-mopsdk",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/firashmedi/afterdb",
@@ -8297,6 +8397,12 @@
   {
     "githubUrl": "https://github.com/founden-bot/muscle-map",
     "npmPkg": "muscle-map",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/founden-bot/snapapp-annotate/tree/main/react-native",
+    "npmPkg": "react-native-image-markup",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -11084,6 +11190,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/isaaholic/ioon-rn/tree/main/dynamicInput",
+    "npmPkg": "ioon-rn-dynamicinput",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/isaced/react-native-cupertino-list",
     "npmPkg": "react-native-cupertino-list",
     "hasConfigPlugin": false,
@@ -11110,6 +11222,18 @@
     "npmPkg": "react-native-idata-scanner",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/israr002/tinyasr.rn",
+    "npmPkg": "tinyasr.rn",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "tinyasr.rn/app.plugin",
+      "packageExport": true,
+      "valid": true,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/iterable/iterable-expo-plugin",
@@ -12185,6 +12309,18 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/kantiai/kanti-sdk/tree/main/phones/react-native",
+    "npmPkg": "@kantiai/react-native-kanti-tts",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@kantiai/react-native-kanti-tts/app.plugin",
+      "error": "Could not find a declaration file for module '@kantiai/react-native-kanti-tts/app.plugin'. 'node_modules/@kantiai/react-native-kanti-tts/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/kantiai__react-native-kanti-tts` if it exists or add a new declaration (.d.ts) file containing `declare module '@kantiai/react-native-kanti-tts/app.plugin';`",
+      "valid": false,
+      "exportName": "default"
+    }
+  },
+  {
     "githubUrl": "https://github.com/kanzitelli/rn-bounceable",
     "npmPkg": "rn-bounceable",
     "hasConfigPlugin": false,
@@ -12193,6 +12329,12 @@
   {
     "githubUrl": "https://github.com/kapilislive/react-native-esc-tsc-printer",
     "npmPkg": "react-native-esc-tsc-printer",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/kapilpau/expo-onnx-asr",
+    "npmPkg": "expo-onnx-asr",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -12591,6 +12733,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/kirt22/swipeui/tree/main/packages/cli",
+    "npmPkg": "@swipeui/cli",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/kishanjvaghela/react-native-cardview",
     "npmPkg": "react-native-cardview",
     "hasConfigPlugin": false,
@@ -12924,6 +13072,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/kubacienciala/react-native-photo-crop/tree/main/package",
+    "npmPkg": "react-native-photo-crop",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/kubessandra/react-native-dji-mobile-sdk",
     "npmPkg": "react-native-dji-mobile-sdk",
     "hasConfigPlugin": true,
@@ -13056,6 +13210,12 @@
   {
     "githubUrl": "https://github.com/kyrylokap/react-native-ease-ticker",
     "npmPkg": "react-native-ease-ticker",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/l2hyunwoo/nitro-webview",
+    "npmPkg": "nitro-webview",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -14552,6 +14712,27 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/margelo/graph/tree/main/packages/react-native-graph",
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/margelo/graph/tree/main/packages/react-native-graph-skia",
+    "npmPkg": "react-native-graph-skia",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/margelo/graph/tree/main/packages/react-native-graph-tgfx",
+    "npmPkg": "react-native-graph-tgfx",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/margelo/graph/tree/master/packages/react-native-graph",
+    "npmPkg": "react-native-graph",
+    "hasConfigPlugin": false
+  },
+  {
     "githubUrl": "https://github.com/margelo/nitro/tree/main/packages/nitrogen",
     "npmPkg": "nitrogen",
     "hasConfigPlugin": false,
@@ -14707,10 +14888,14 @@
   },
   {
     "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx",
+    "npmPkg": "react-native-tgfx",
+    "hasConfigPlugin": false,
     "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/margelo/react-native-tgfx/tree/main/packages/react-native-tgfx-vision-camera",
+    "npmPkg": "react-native-tgfx-vision-camera",
+    "hasConfigPlugin": false,
     "origin": "directory"
   },
   {
@@ -18140,6 +18325,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/patine-ui/patine/tree/master/packages/ui",
+    "npmPkg": "patine-ui",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/patlux/react-native-bluetooth-state-manager/tree/master/packages/react-native-bluetooth-state-manager",
     "npmPkg": "react-native-bluetooth-state-manager",
     "hasConfigPlugin": false,
@@ -20210,6 +20401,18 @@
     "npmPkg": "react-native-web-swiper",
     "hasConfigPlugin": false,
     "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/reactvision/react-viro-onnx",
+    "npmPkg": "@reactvision/react-viro-onnx",
+    "hasConfigPlugin": true,
+    "origin": "directory",
+    "types": {
+      "path": "@reactvision/react-viro-onnx/app.plugin",
+      "error": "Could not find a declaration file for module '@reactvision/react-viro-onnx/app.plugin'. 'node_modules/@reactvision/react-viro-onnx/app.plugin.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/reactvision__react-viro-onnx` if it exists or add a new declaration (.d.ts) file containing `declare module '@reactvision/react-viro-onnx/app.plugin';`",
+      "valid": false,
+      "exportName": "default"
+    }
   },
   {
     "githubUrl": "https://github.com/reactvision/viro",
@@ -22442,6 +22645,12 @@
     "ignore": true
   },
   {
+    "githubUrl": "https://github.com/singh29gurman/react-native-nitro-linear-gradient",
+    "npmPkg": "react-native-nitro-linear-gradient",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/singular-labs/react-native-sdk",
     "npmPkg": "singular-react-native",
     "hasConfigPlugin": true,
@@ -23638,6 +23847,12 @@
       "valid": false,
       "error": "Package doesn't ship an app.plugin.js file"
     }
+  },
+  {
+    "githubUrl": "https://github.com/syntum/phosphor",
+    "npmPkg": "@syntum/phosphor",
+    "hasConfigPlugin": false,
+    "origin": "directory"
   },
   {
     "githubUrl": "https://github.com/syrusakbary/react-native-refresher",
@@ -25093,6 +25308,12 @@
     "origin": "directory"
   },
   {
+    "githubUrl": "https://github.com/usomnia/react-native-attachment-kit",
+    "npmPkg": "react-native-attachment-kit",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/usomnia/react-native-turbo-image-picker",
     "npmPkg": "react-native-turbo-image-picker",
     "hasConfigPlugin": false,
@@ -25107,6 +25328,12 @@
   {
     "githubUrl": "https://github.com/uxcam/react-native-ux-cam/tree/master/uxcam-react-wrapper",
     "npmPkg": "react-native-ux-cam",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
+    "githubUrl": "https://github.com/uxderrick/navii/tree/main/packages/react-native",
+    "npmPkg": "@usenavii/react-native",
     "hasConfigPlugin": false,
     "origin": "directory"
   },
@@ -25155,6 +25382,8 @@
   },
   {
     "githubUrl": "https://github.com/valeriobelli/react-native-use-dom/tree/main/packages/react-native-use-dom",
+    "npmPkg": "react-native-use-dom",
+    "hasConfigPlugin": false,
     "origin": "directory"
   },
   {
@@ -26612,6 +26841,12 @@
     }
   },
   {
+    "githubUrl": "https://github.com/youasked/youasked-react-native",
+    "npmPkg": "@youasked/react-native",
+    "hasConfigPlugin": false,
+    "origin": "directory"
+  },
+  {
     "githubUrl": "https://github.com/youssefhenna/expo-enode-link-sdk",
     "npmPkg": "@youssefhenna/expo-enode-link-sdk",
     "hasConfigPlugin": true,
@@ -26631,7 +26866,7 @@
     "types": {
       "path": "@youssefhenna/expo-mapbox-navigation/plugin/withIosConfig",
       "valid": false,
-      "error": "Could not find a declaration file for module '@youssefhenna/expo-mapbox-navigation/plugin/withIosConfig'. 'node_modules/@youssefhenna/expo-mapbox-navigation/plugin/withIosConfig.js' implicitly has an 'any' type.   Try `npm i --save-dev @types/youssefhenna__expo-mapbox-navigation` if it exists or add a new declaration (.d.ts) file containing `declare module '@youssefhenna/expo-mapbox-navigation/plugin/withIosConfig';`",
+      "error": "Cannot find module '@youssefhenna/expo-mapbox-navigation/plugin/withIosConfig' or its corresponding type declarations.",
       "exportName": "default"
     }
   },
