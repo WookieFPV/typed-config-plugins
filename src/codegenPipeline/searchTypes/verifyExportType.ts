@@ -4,7 +4,7 @@ import ts from "typescript";
 import { normalizeErrorPaths } from "../utils/normalizeErrorPaths";
 
 // Verifies that `typeof import(importPath)[exportName]` actually type-checks the same way
-// it will once written into the generated `src/plugin/pluginTypes.ts`. A `.d.ts` file can
+// it will once written into the generated `src/plugin/pluginTypes.d.ts`. A `.d.ts` file can
 // exist on disk (satisfying a plain "does the file exist" check) while shipping no matching
 // export at all (e.g. an empty declaration file, or a named export instead of a default one).
 // Using the real TypeScript checker instead of a heuristic is the only way to catch that

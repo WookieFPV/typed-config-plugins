@@ -42,7 +42,6 @@
   "scripts": {
     "build": "tsup",
     "update": "bun src/codegenPipeline/run.ts",
-    "heal": "bun src/codegenPipeline/heal/healCheckout.ts",
     "find": "bun run src/codegenPipeline/searchTypes/findTypesCli.ts",
     "github": "bun run src/codegenPipeline/githubSearch/findRepos.ts",
     "build:dev": "tsup --watch",

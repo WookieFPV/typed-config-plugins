@@ -1,6 +1,6 @@
-import { loadLockedVersions, lockedVersionStatus } from "../heal/lockedVersion";
-import { report } from "../heal/report";
+import { loadLockedVersions, lockedVersionStatus } from "../npmRegistry/lockedVersion";
 import { stepLogger } from "../utils/logger";
+import { report } from "../utils/report";
 import { isInstalled } from "./5c_mark_unpublished";
 
 const { logger, step } = stepLogger("Repair Missing Packages");

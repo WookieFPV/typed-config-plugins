@@ -40,9 +40,6 @@ jobs:
         # No install scripts: nothing here needs them, and some download binaries from flaky servers.
         run: bun install --frozen-lockfile --ignore-scripts
 
-      - name: Work around packages removed from npm
-        run: bun run heal
-
       - name: Run typecheck
         run: bun run typecheck
 

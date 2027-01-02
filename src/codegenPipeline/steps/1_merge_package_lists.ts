@@ -1,10 +1,10 @@
 import { toMerged } from "es-toolkit";
 import { cleanupGitHubUrl } from "../githubSearch/cleanupGitHubUrl";
-import { report } from "../heal/report";
 import { jsonPersistorFactory } from "../storage/jsonFileHelper";
 import { packageListFile } from "../storage/mainPackageList";
 import { downloadFile } from "../utils/downloadFile";
 import { stepLogger } from "../utils/logger";
+import { report } from "../utils/report";
 import type { RnDep } from "../utils/types";
 
 const URL = "https://raw.githubusercontent.com/react-native-community/directory/refs/heads/main/react-native-libraries.json";

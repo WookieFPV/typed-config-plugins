@@ -20,6 +20,11 @@ describe("revalidate", () => {
         expect(revalidate(dep)).toBe(dep);
     });
 
+    it("downgrades an entry when the package is installed but its type file is gone", () => {
+        const dep = { ...baseDep({ path: "resolve/doesNotExist", valid: true }), npmPkg: "resolve" };
+        expect(revalidate(dep).types?.valid).toBe(false);
+    });
+
     it("downgrades a previously-valid entry to invalid on a confirmed shape mismatch", () => {
         const dep = baseDep({ path: fixture("emptyExport"), valid: true });
         const result = revalidate(dep);

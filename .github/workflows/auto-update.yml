@@ -34,11 +34,11 @@ jobs:
         run: bun run update
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          HEAL_REPORT_PATH: ${{ runner.temp }}/heal-report.md
+          UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
 
       - name: Write pull request description
         env:
-          HEAL_REPORT_PATH: ${{ runner.temp }}/heal-report.md
+          UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
           BODY_PATH: ${{ runner.temp }}/pr-body.md
         run: |
           {
@@ -47,10 +47,10 @@ jobs:
             echo "**Changes include:**"
             echo "- Updates to plugin configurations"
             echo "- Any new plugins discovered"
-            if [ -s "$HEAL_REPORT_PATH" ]; then
+            if [ -s "$UPDATE_REPORT_PATH" ]; then
               echo
               echo "**Problems found during this update:**"
-              cat "$HEAL_REPORT_PATH"
+              cat "$UPDATE_REPORT_PATH"
             fi
             echo
             echo "Please review the changes carefully."

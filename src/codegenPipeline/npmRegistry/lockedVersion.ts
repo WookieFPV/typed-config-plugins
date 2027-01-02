@@ -1,5 +1,5 @@
 import { json } from "npm-registry-fetch";
-import { npmQueue } from "../npmRegistry/npmQueue";
+import { npmQueue } from "./npmQueue";
 
 type Packument = { versions?: Record<string, unknown>; "dist-tags"?: { latest?: string } };
 type Fetcher = (packageName: string) => Promise<unknown>;

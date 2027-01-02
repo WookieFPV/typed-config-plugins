@@ -35,7 +35,7 @@ export const findBestConfigPluginTypePathCombined = async (packageName: string):
     // package that attaches a `types` condition to it, like `expo-beacon`) - otherwise it resolves
     // to a plain, undeclared JS file (`TS7016: implicitly has an 'any' type`), which is strictly
     // worse than the real `.d.ts` the internal tracing below can usually still find. In that case,
-    // reach for the internal path anyway (suppressed with `@ts-expect-error`, the convention this
+    // reach for the internal path anyway (marked with a comment, the convention this
     // file already relies on elsewhere) instead of surfacing an honest-but-needlessly-typeless
     // `unknown` for a package that does ship real types, just not through this specific entry.
     const appPluginExportPath = resolveAppPluginExportPath(packageName);
