@@ -6,21 +6,20 @@ on:
   workflow_dispatch: # Allows manual trigger
 
 jobs:
+  # Downloads packages nobody has reviewed yet, so this job must never get write access or secrets.
   update:
     runs-on: ubuntu-latest
     # Give it a bit more time, especially if updates can be extensive or Bun is slow sometimes.
     timeout-minutes: 15
 
     permissions:
-      contents: write # Needed for checkout and creating a commit
-      pull-requests: write # Needed for creating a pull request
+      contents: read
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # We need to fetch all branches for creating a new branch
-          persist-credentials: false # Uses the token provided by the 'permissions' block
+          persist-credentials: false
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -39,7 +38,7 @@ jobs:
       - name: Write pull request description
         env:
           UPDATE_REPORT_PATH: ${{ runner.temp }}/update-report.md
-          BODY_PATH: ${{ runner.temp }}/pr-body.md
+          BODY_PATH: pr-body.md
         run: |
           {
             echo "This PR updates the list of config plugins automatically."
@@ -56,6 +55,56 @@ jobs:
             echo "Please review the changes carefully."
           } > "$BODY_PATH"
 
+      # Only these files are handed over, so nothing else can end up in the pull request.
+      - name: Upload changes
+        uses: actions/upload-artifact@v4
+        with:
+          name: update
+          path: |
+            bun.lock
+            packageList/package.json
+            src/codegenPipeline/data/input-rn-packages.json
+            src/codegenPipeline/data/rn-packages.json
+            src/plugin/pluginTypes.d.ts
+            pr-body.md
+          if-no-files-found: error
+          retention-days: 7
+
+  pull-request:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    permissions:
+      contents: read # The pull request is created with the PAT below.
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Download changes
+        uses: actions/download-artifact@v4
+        with:
+          name: update
+          path: ${{ runner.temp }}/update
+
+      # The files come from a job that handled untrusted packages, so copy them one by one.
+      - name: Apply changes
+        env:
+          UPDATE_DIR: ${{ runner.temp }}/update
+        run: |
+          for file in \
+            bun.lock \
+            packageList/package.json \
+            src/codegenPipeline/data/input-rn-packages.json \
+            src/codegenPipeline/data/rn-packages.json \
+            src/plugin/pluginTypes.d.ts
+          do
+            cp --no-dereference "$UPDATE_DIR/$file" "$file"
+          done
+
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v6
         with:
@@ -63,7 +112,7 @@ jobs:
           token: ${{ secrets.RELEASE_PLEASE_GH_TOKEN }}
           commit-message: "chore(plugins): Automated update of config plugins"
           title: "chore(plugins): Automated update of config plugins"
-          body-path: ${{ runner.temp }}/pr-body.md
+          body-path: ${{ runner.temp }}/update/pr-body.md
           branch: "auto-update-plugins"
           base: main
           labels: |
@@ -72,7 +121,7 @@ jobs:
 
   # A scheduled run that fails notifies nobody, so keep one issue open for as long as it's broken.
   report:
-    needs: update
+    needs: [update, pull-request]
     if: always() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 2
@@ -85,7 +134,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          RESULT: ${{ needs.update.result }}
+          RESULT: ${{ needs.update.result == 'success' && needs.pull-request.result || needs.update.result }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           TITLE: "Auto Update Plugins is failing"
         run: |

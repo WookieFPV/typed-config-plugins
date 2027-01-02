@@ -42,6 +42,7 @@
   "scripts": {
     "build": "tsup",
     "update": "bun src/codegenPipeline/run.ts",
+    "check:commands": "bun src/codegenPipeline/checkCommands.ts",
     "find": "bun run src/codegenPipeline/searchTypes/findTypesCli.ts",
     "github": "bun run src/codegenPipeline/githubSearch/findRepos.ts",
     "build:dev": "tsup --watch",
